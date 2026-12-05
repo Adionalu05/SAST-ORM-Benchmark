@@ -1,0 +1,34 @@
+executing /workspace/configs/tuned/joern/joern_tuned.sc with params=Map(cpgFile -> /workspace/workspace/benchmark-java-cpg.bin, language -> java, output -> /workspace/results/repetitions/joern/tuned_run3_java.txt)
+Creating project `benchmark-java-cpg.bin` for CPG at `/workspace/workspace/benchmark-java-cpg.bin`
+Creating working copy of CPG to be safe
+Loading base CPG from: /tmp/workspace/benchmark-java-cpg.bin/cpg.bin.tmp
+Overlay dataflowOss already exists - skipping
+The graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit
+Language: java
+Detected files: 25
+hibernate/B121_unsafe.java
+hibernate/B127_unsafe.java
+hibernate/B129_unsafe.java
+hibernate/B131_unsafe.java
+hibernate/B132_safe.java
+hibernate/B133_unsafe.java
+hibernate/B134_safe.java
+hibernate/B135_unsafe.java
+hibernate/B136_safe.java
+hibernate/B137_unsafe.java
+hibernate/B149_unsafe.java
+hibernate/B150_safe.java
+spring_jdbc/B151_unsafe.java
+spring_jdbc/B157_unsafe.java
+spring_jdbc/B159_unsafe.java
+spring_jdbc/B161_unsafe.java
+spring_jdbc/B162_safe.java
+spring_jdbc/B163_unsafe.java
+spring_jdbc/B164_safe.java
+spring_jdbc/B165_unsafe.java
+spring_jdbc/B166_safe.java
+spring_jdbc/B167_unsafe.java
+spring_jdbc/B168_safe.java
+spring_jdbc/B179_unsafe.java
+spring_jdbc/B180_safe.java
+closing/saving project `benchmark-java-cpg.bin`

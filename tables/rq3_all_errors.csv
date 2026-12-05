@@ -1,0 +1,530 @@
+tool,mode,case_id,language,framework,pattern,ground_truth,prediction,classification
+Semgrep,default,B002,Python,Django,string_concatenation,safe,unsafe,FP
+Semgrep,default,B011,Python,Django,dynamic_where,unsafe,safe,FN
+Semgrep,default,B014,Python,Django,dynamic_order_by,safe,unsafe,FP
+Semgrep,default,B016,Python,Django,dynamic_table_name,safe,unsafe,FP
+Semgrep,default,B018,Python,Django,dynamic_column_name,safe,unsafe,FP
+Semgrep,default,B022,Python,Django,in_clause,safe,unsafe,FP
+Semgrep,default,B024,Python,Django,query_builder,safe,unsafe,FP
+Semgrep,default,B028,Python,Django,indirect_data_flow,safe,unsafe,FP
+Semgrep,default,B030,Python,Django,input_validation,safe,unsafe,FP
+Semgrep,default,B037,Python,SQLAlchemy,positional_parameters,unsafe,safe,FN
+Semgrep,default,B046,Python,SQLAlchemy,dynamic_table_name,safe,unsafe,FP
+Semgrep,default,B057,Python,SQLAlchemy,indirect_data_flow,unsafe,safe,FN
+Semgrep,default,B060,Python,SQLAlchemy,input_validation,safe,unsafe,FP
+Semgrep,default,B065,JavaScript,Sequelize,string_formatting,unsafe,safe,FN
+Semgrep,default,B072,JavaScript,Sequelize,order_by,safe,unsafe,FP
+Semgrep,default,B074,JavaScript,Sequelize,dynamic_column,safe,unsafe,FP
+Semgrep,default,B076,JavaScript,Sequelize,dynamic_table,safe,unsafe,FP
+Semgrep,default,B083,JavaScript,Sequelize,query_builder,unsafe,safe,FN
+Semgrep,default,B088,JavaScript,Sequelize,indirect_data_flow,safe,unsafe,FP
+Semgrep,default,B090,JavaScript,Sequelize,input_validation,safe,unsafe,FP
+Semgrep,default,B091,JavaScript,Knex.js,string_concatenation,unsafe,safe,FN
+Semgrep,default,B093,JavaScript,Knex.js,template_interpolation,unsafe,safe,FN
+Semgrep,default,B095,JavaScript,Knex.js,string_formatting,unsafe,safe,FN
+Semgrep,default,B097,JavaScript,Knex.js,numeric_input,unsafe,safe,FN
+Semgrep,default,B099,JavaScript,Knex.js,like_query,unsafe,safe,FN
+Semgrep,default,B101,JavaScript,Knex.js,order_by,unsafe,safe,FN
+Semgrep,default,B103,JavaScript,Knex.js,dynamic_column,unsafe,safe,FN
+Semgrep,default,B105,JavaScript,Knex.js,dynamic_table,unsafe,safe,FN
+Semgrep,default,B107,JavaScript,Knex.js,in_clause,unsafe,safe,FN
+Semgrep,default,B109,JavaScript,Knex.js,update_query,unsafe,safe,FN
+Semgrep,default,B111,JavaScript,Knex.js,delete_query,unsafe,safe,FN
+Semgrep,default,B113,JavaScript,Knex.js,query_builder,unsafe,safe,FN
+Semgrep,default,B115,JavaScript,Knex.js,conditional_query,unsafe,safe,FN
+Semgrep,default,B117,JavaScript,Knex.js,indirect_data_flow,unsafe,safe,FN
+Semgrep,default,B119,JavaScript,Knex.js,input_validation,unsafe,safe,FN
+Semgrep,default,B121,Java,Hibernate,string_concatenation,unsafe,safe,FN
+Semgrep,default,B123,Java,Hibernate,string_interpolation,unsafe,safe,FN
+Semgrep,default,B125,Java,Hibernate,string_formatting,unsafe,safe,FN
+Semgrep,default,B127,Java,Hibernate,numeric_input,unsafe,safe,FN
+Semgrep,default,B129,Java,Hibernate,like_query,unsafe,safe,FN
+Semgrep,default,B131,Java,Hibernate,order_by,unsafe,safe,FN
+Semgrep,default,B133,Java,Hibernate,dynamic_column,unsafe,safe,FN
+Semgrep,default,B135,Java,Hibernate,dynamic_table,unsafe,safe,FN
+Semgrep,default,B137,Java,Hibernate,in_clause,unsafe,safe,FN
+Semgrep,default,B139,Java,Hibernate,update_query,unsafe,safe,FN
+Semgrep,default,B141,Java,Hibernate,delete_query,unsafe,safe,FN
+Semgrep,default,B145,Java,Hibernate,conditional_query,unsafe,safe,FN
+Semgrep,default,B147,Java,Hibernate,indirect_data_flow,unsafe,safe,FN
+Semgrep,default,B149,Java,Hibernate,input_validation,unsafe,safe,FN
+Semgrep,default,B153,Java,Spring JDBC,string_interpolation,unsafe,safe,FN
+Semgrep,default,B155,Java,Spring JDBC,string_formatting,unsafe,safe,FN
+Semgrep,default,B157,Java,Spring JDBC,numeric_input,unsafe,safe,FN
+Semgrep,default,B161,Java,Spring JDBC,order_by,unsafe,safe,FN
+Semgrep,default,B163,Java,Spring JDBC,dynamic_column,unsafe,safe,FN
+Semgrep,default,B165,Java,Spring JDBC,dynamic_table,unsafe,safe,FN
+Semgrep,default,B167,Java,Spring JDBC,in_clause,unsafe,safe,FN
+Semgrep,default,B169,Java,Spring JDBC,update_query,unsafe,safe,FN
+Semgrep,default,B171,Java,Spring JDBC,delete_query,unsafe,safe,FN
+Semgrep,default,B173,Java,Spring JDBC,query_builder,unsafe,safe,FN
+Semgrep,default,B175,Java,Spring JDBC,conditional_query,unsafe,safe,FN
+Semgrep,default,B177,Java,Spring JDBC,indirect_data_flow,unsafe,safe,FN
+Semgrep,default,B179,Java,Spring JDBC,input_validation,unsafe,safe,FN
+Semgrep,tuned,B003,Python,Django,string_interpolation,unsafe,safe,FN
+Semgrep,tuned,B005,Python,Django,string_formatting,unsafe,safe,FN
+Semgrep,tuned,B007,Python,Django,positional_parameters,unsafe,safe,FN
+Semgrep,tuned,B009,Python,Django,named_parameters,unsafe,safe,FN
+Semgrep,tuned,B011,Python,Django,dynamic_where,unsafe,safe,FN
+Semgrep,tuned,B014,Python,Django,dynamic_order_by,safe,unsafe,FP
+Semgrep,tuned,B015,Python,Django,dynamic_table_name,unsafe,safe,FN
+Semgrep,tuned,B017,Python,Django,dynamic_column_name,unsafe,safe,FN
+Semgrep,tuned,B021,Python,Django,in_clause,unsafe,safe,FN
+Semgrep,tuned,B023,Python,Django,query_builder,unsafe,safe,FN
+Semgrep,tuned,B028,Python,Django,indirect_data_flow,safe,unsafe,FP
+Semgrep,tuned,B030,Python,Django,input_validation,safe,unsafe,FP
+Semgrep,tuned,B031,Python,SQLAlchemy,string_concatenation,unsafe,safe,FN
+Semgrep,tuned,B033,Python,SQLAlchemy,string_interpolation,unsafe,safe,FN
+Semgrep,tuned,B035,Python,SQLAlchemy,string_formatting,unsafe,safe,FN
+Semgrep,tuned,B037,Python,SQLAlchemy,positional_parameters,unsafe,safe,FN
+Semgrep,tuned,B039,Python,SQLAlchemy,named_parameters,unsafe,safe,FN
+Semgrep,tuned,B041,Python,SQLAlchemy,dynamic_where,unsafe,safe,FN
+Semgrep,tuned,B043,Python,SQLAlchemy,dynamic_order_by,unsafe,safe,FN
+Semgrep,tuned,B045,Python,SQLAlchemy,dynamic_table_name,unsafe,safe,FN
+Semgrep,tuned,B047,Python,SQLAlchemy,dynamic_column_name,unsafe,safe,FN
+Semgrep,tuned,B049,Python,SQLAlchemy,like_query,unsafe,safe,FN
+Semgrep,tuned,B051,Python,SQLAlchemy,in_clause,unsafe,safe,FN
+Semgrep,tuned,B053,Python,SQLAlchemy,query_builder,unsafe,safe,FN
+Semgrep,tuned,B055,Python,SQLAlchemy,conditional_query,unsafe,safe,FN
+Semgrep,tuned,B057,Python,SQLAlchemy,indirect_data_flow,unsafe,safe,FN
+Semgrep,tuned,B059,Python,SQLAlchemy,input_validation,unsafe,safe,FN
+Semgrep,tuned,B061,JavaScript,Sequelize,string_concatenation,unsafe,safe,FN
+Semgrep,tuned,B063,JavaScript,Sequelize,template_interpolation,unsafe,safe,FN
+Semgrep,tuned,B065,JavaScript,Sequelize,string_formatting,unsafe,safe,FN
+Semgrep,tuned,B067,JavaScript,Sequelize,numeric_input,unsafe,safe,FN
+Semgrep,tuned,B069,JavaScript,Sequelize,like_query,unsafe,safe,FN
+Semgrep,tuned,B071,JavaScript,Sequelize,order_by,unsafe,safe,FN
+Semgrep,tuned,B073,JavaScript,Sequelize,dynamic_column,unsafe,safe,FN
+Semgrep,tuned,B075,JavaScript,Sequelize,dynamic_table,unsafe,safe,FN
+Semgrep,tuned,B077,JavaScript,Sequelize,in_clause,unsafe,safe,FN
+Semgrep,tuned,B079,JavaScript,Sequelize,update_query,unsafe,safe,FN
+Semgrep,tuned,B081,JavaScript,Sequelize,delete_query,unsafe,safe,FN
+Semgrep,tuned,B083,JavaScript,Sequelize,query_builder,unsafe,safe,FN
+Semgrep,tuned,B085,JavaScript,Sequelize,conditional_query,unsafe,safe,FN
+Semgrep,tuned,B087,JavaScript,Sequelize,indirect_data_flow,unsafe,safe,FN
+Semgrep,tuned,B089,JavaScript,Sequelize,input_validation,unsafe,safe,FN
+Semgrep,tuned,B095,JavaScript,Knex.js,string_formatting,unsafe,safe,FN
+Semgrep,tuned,B101,JavaScript,Knex.js,order_by,unsafe,safe,FN
+Semgrep,tuned,B109,JavaScript,Knex.js,update_query,unsafe,safe,FN
+Semgrep,tuned,B111,JavaScript,Knex.js,delete_query,unsafe,safe,FN
+Semgrep,tuned,B113,JavaScript,Knex.js,query_builder,unsafe,safe,FN
+Semgrep,tuned,B118,JavaScript,Knex.js,indirect_data_flow,safe,unsafe,FP
+Semgrep,tuned,B120,JavaScript,Knex.js,input_validation,safe,unsafe,FP
+Semgrep,tuned,B132,Java,Hibernate,order_by,safe,unsafe,FP
+Semgrep,tuned,B134,Java,Hibernate,dynamic_column,safe,unsafe,FP
+Semgrep,tuned,B136,Java,Hibernate,dynamic_table,safe,unsafe,FP
+Semgrep,tuned,B143,Java,Hibernate,query_builder,unsafe,safe,FN
+Semgrep,tuned,B150,Java,Hibernate,input_validation,safe,unsafe,FP
+Semgrep,tuned,B151,Java,Spring JDBC,string_concatenation,unsafe,safe,FN
+Semgrep,tuned,B153,Java,Spring JDBC,string_interpolation,unsafe,safe,FN
+Semgrep,tuned,B155,Java,Spring JDBC,string_formatting,unsafe,safe,FN
+Semgrep,tuned,B157,Java,Spring JDBC,numeric_input,unsafe,safe,FN
+Semgrep,tuned,B159,Java,Spring JDBC,like_query,unsafe,safe,FN
+Semgrep,tuned,B161,Java,Spring JDBC,order_by,unsafe,safe,FN
+Semgrep,tuned,B163,Java,Spring JDBC,dynamic_column,unsafe,safe,FN
+Semgrep,tuned,B165,Java,Spring JDBC,dynamic_table,unsafe,safe,FN
+Semgrep,tuned,B167,Java,Spring JDBC,in_clause,unsafe,safe,FN
+Semgrep,tuned,B169,Java,Spring JDBC,update_query,unsafe,safe,FN
+Semgrep,tuned,B171,Java,Spring JDBC,delete_query,unsafe,safe,FN
+Semgrep,tuned,B173,Java,Spring JDBC,query_builder,unsafe,safe,FN
+Semgrep,tuned,B175,Java,Spring JDBC,conditional_query,unsafe,safe,FN
+Semgrep,tuned,B177,Java,Spring JDBC,indirect_data_flow,unsafe,safe,FN
+Semgrep,tuned,B179,Java,Spring JDBC,input_validation,unsafe,safe,FN
+Opengrep,default,B002,Python,Django,string_concatenation,safe,unsafe,FP
+Opengrep,default,B011,Python,Django,dynamic_where,unsafe,safe,FN
+Opengrep,default,B014,Python,Django,dynamic_order_by,safe,unsafe,FP
+Opengrep,default,B016,Python,Django,dynamic_table_name,safe,unsafe,FP
+Opengrep,default,B018,Python,Django,dynamic_column_name,safe,unsafe,FP
+Opengrep,default,B022,Python,Django,in_clause,safe,unsafe,FP
+Opengrep,default,B024,Python,Django,query_builder,safe,unsafe,FP
+Opengrep,default,B028,Python,Django,indirect_data_flow,safe,unsafe,FP
+Opengrep,default,B030,Python,Django,input_validation,safe,unsafe,FP
+Opengrep,default,B037,Python,SQLAlchemy,positional_parameters,unsafe,safe,FN
+Opengrep,default,B046,Python,SQLAlchemy,dynamic_table_name,safe,unsafe,FP
+Opengrep,default,B057,Python,SQLAlchemy,indirect_data_flow,unsafe,safe,FN
+Opengrep,default,B060,Python,SQLAlchemy,input_validation,safe,unsafe,FP
+Opengrep,default,B065,JavaScript,Sequelize,string_formatting,unsafe,safe,FN
+Opengrep,default,B072,JavaScript,Sequelize,order_by,safe,unsafe,FP
+Opengrep,default,B074,JavaScript,Sequelize,dynamic_column,safe,unsafe,FP
+Opengrep,default,B076,JavaScript,Sequelize,dynamic_table,safe,unsafe,FP
+Opengrep,default,B083,JavaScript,Sequelize,query_builder,unsafe,safe,FN
+Opengrep,default,B088,JavaScript,Sequelize,indirect_data_flow,safe,unsafe,FP
+Opengrep,default,B090,JavaScript,Sequelize,input_validation,safe,unsafe,FP
+Opengrep,default,B091,JavaScript,Knex.js,string_concatenation,unsafe,safe,FN
+Opengrep,default,B093,JavaScript,Knex.js,template_interpolation,unsafe,safe,FN
+Opengrep,default,B095,JavaScript,Knex.js,string_formatting,unsafe,safe,FN
+Opengrep,default,B097,JavaScript,Knex.js,numeric_input,unsafe,safe,FN
+Opengrep,default,B099,JavaScript,Knex.js,like_query,unsafe,safe,FN
+Opengrep,default,B101,JavaScript,Knex.js,order_by,unsafe,safe,FN
+Opengrep,default,B103,JavaScript,Knex.js,dynamic_column,unsafe,safe,FN
+Opengrep,default,B105,JavaScript,Knex.js,dynamic_table,unsafe,safe,FN
+Opengrep,default,B107,JavaScript,Knex.js,in_clause,unsafe,safe,FN
+Opengrep,default,B109,JavaScript,Knex.js,update_query,unsafe,safe,FN
+Opengrep,default,B111,JavaScript,Knex.js,delete_query,unsafe,safe,FN
+Opengrep,default,B113,JavaScript,Knex.js,query_builder,unsafe,safe,FN
+Opengrep,default,B115,JavaScript,Knex.js,conditional_query,unsafe,safe,FN
+Opengrep,default,B117,JavaScript,Knex.js,indirect_data_flow,unsafe,safe,FN
+Opengrep,default,B119,JavaScript,Knex.js,input_validation,unsafe,safe,FN
+Opengrep,default,B121,Java,Hibernate,string_concatenation,unsafe,safe,FN
+Opengrep,default,B123,Java,Hibernate,string_interpolation,unsafe,safe,FN
+Opengrep,default,B125,Java,Hibernate,string_formatting,unsafe,safe,FN
+Opengrep,default,B127,Java,Hibernate,numeric_input,unsafe,safe,FN
+Opengrep,default,B129,Java,Hibernate,like_query,unsafe,safe,FN
+Opengrep,default,B131,Java,Hibernate,order_by,unsafe,safe,FN
+Opengrep,default,B133,Java,Hibernate,dynamic_column,unsafe,safe,FN
+Opengrep,default,B135,Java,Hibernate,dynamic_table,unsafe,safe,FN
+Opengrep,default,B137,Java,Hibernate,in_clause,unsafe,safe,FN
+Opengrep,default,B139,Java,Hibernate,update_query,unsafe,safe,FN
+Opengrep,default,B141,Java,Hibernate,delete_query,unsafe,safe,FN
+Opengrep,default,B145,Java,Hibernate,conditional_query,unsafe,safe,FN
+Opengrep,default,B147,Java,Hibernate,indirect_data_flow,unsafe,safe,FN
+Opengrep,default,B149,Java,Hibernate,input_validation,unsafe,safe,FN
+Opengrep,default,B153,Java,Spring JDBC,string_interpolation,unsafe,safe,FN
+Opengrep,default,B155,Java,Spring JDBC,string_formatting,unsafe,safe,FN
+Opengrep,default,B157,Java,Spring JDBC,numeric_input,unsafe,safe,FN
+Opengrep,default,B161,Java,Spring JDBC,order_by,unsafe,safe,FN
+Opengrep,default,B163,Java,Spring JDBC,dynamic_column,unsafe,safe,FN
+Opengrep,default,B165,Java,Spring JDBC,dynamic_table,unsafe,safe,FN
+Opengrep,default,B167,Java,Spring JDBC,in_clause,unsafe,safe,FN
+Opengrep,default,B169,Java,Spring JDBC,update_query,unsafe,safe,FN
+Opengrep,default,B171,Java,Spring JDBC,delete_query,unsafe,safe,FN
+Opengrep,default,B173,Java,Spring JDBC,query_builder,unsafe,safe,FN
+Opengrep,default,B175,Java,Spring JDBC,conditional_query,unsafe,safe,FN
+Opengrep,default,B177,Java,Spring JDBC,indirect_data_flow,unsafe,safe,FN
+Opengrep,default,B179,Java,Spring JDBC,input_validation,unsafe,safe,FN
+Opengrep,tuned,B003,Python,Django,string_interpolation,unsafe,safe,FN
+Opengrep,tuned,B005,Python,Django,string_formatting,unsafe,safe,FN
+Opengrep,tuned,B007,Python,Django,positional_parameters,unsafe,safe,FN
+Opengrep,tuned,B009,Python,Django,named_parameters,unsafe,safe,FN
+Opengrep,tuned,B011,Python,Django,dynamic_where,unsafe,safe,FN
+Opengrep,tuned,B014,Python,Django,dynamic_order_by,safe,unsafe,FP
+Opengrep,tuned,B015,Python,Django,dynamic_table_name,unsafe,safe,FN
+Opengrep,tuned,B017,Python,Django,dynamic_column_name,unsafe,safe,FN
+Opengrep,tuned,B021,Python,Django,in_clause,unsafe,safe,FN
+Opengrep,tuned,B023,Python,Django,query_builder,unsafe,safe,FN
+Opengrep,tuned,B028,Python,Django,indirect_data_flow,safe,unsafe,FP
+Opengrep,tuned,B030,Python,Django,input_validation,safe,unsafe,FP
+Opengrep,tuned,B031,Python,SQLAlchemy,string_concatenation,unsafe,safe,FN
+Opengrep,tuned,B033,Python,SQLAlchemy,string_interpolation,unsafe,safe,FN
+Opengrep,tuned,B035,Python,SQLAlchemy,string_formatting,unsafe,safe,FN
+Opengrep,tuned,B037,Python,SQLAlchemy,positional_parameters,unsafe,safe,FN
+Opengrep,tuned,B039,Python,SQLAlchemy,named_parameters,unsafe,safe,FN
+Opengrep,tuned,B041,Python,SQLAlchemy,dynamic_where,unsafe,safe,FN
+Opengrep,tuned,B043,Python,SQLAlchemy,dynamic_order_by,unsafe,safe,FN
+Opengrep,tuned,B045,Python,SQLAlchemy,dynamic_table_name,unsafe,safe,FN
+Opengrep,tuned,B047,Python,SQLAlchemy,dynamic_column_name,unsafe,safe,FN
+Opengrep,tuned,B049,Python,SQLAlchemy,like_query,unsafe,safe,FN
+Opengrep,tuned,B051,Python,SQLAlchemy,in_clause,unsafe,safe,FN
+Opengrep,tuned,B053,Python,SQLAlchemy,query_builder,unsafe,safe,FN
+Opengrep,tuned,B055,Python,SQLAlchemy,conditional_query,unsafe,safe,FN
+Opengrep,tuned,B057,Python,SQLAlchemy,indirect_data_flow,unsafe,safe,FN
+Opengrep,tuned,B059,Python,SQLAlchemy,input_validation,unsafe,safe,FN
+Opengrep,tuned,B061,JavaScript,Sequelize,string_concatenation,unsafe,safe,FN
+Opengrep,tuned,B063,JavaScript,Sequelize,template_interpolation,unsafe,safe,FN
+Opengrep,tuned,B065,JavaScript,Sequelize,string_formatting,unsafe,safe,FN
+Opengrep,tuned,B067,JavaScript,Sequelize,numeric_input,unsafe,safe,FN
+Opengrep,tuned,B069,JavaScript,Sequelize,like_query,unsafe,safe,FN
+Opengrep,tuned,B071,JavaScript,Sequelize,order_by,unsafe,safe,FN
+Opengrep,tuned,B073,JavaScript,Sequelize,dynamic_column,unsafe,safe,FN
+Opengrep,tuned,B075,JavaScript,Sequelize,dynamic_table,unsafe,safe,FN
+Opengrep,tuned,B077,JavaScript,Sequelize,in_clause,unsafe,safe,FN
+Opengrep,tuned,B079,JavaScript,Sequelize,update_query,unsafe,safe,FN
+Opengrep,tuned,B081,JavaScript,Sequelize,delete_query,unsafe,safe,FN
+Opengrep,tuned,B083,JavaScript,Sequelize,query_builder,unsafe,safe,FN
+Opengrep,tuned,B085,JavaScript,Sequelize,conditional_query,unsafe,safe,FN
+Opengrep,tuned,B087,JavaScript,Sequelize,indirect_data_flow,unsafe,safe,FN
+Opengrep,tuned,B089,JavaScript,Sequelize,input_validation,unsafe,safe,FN
+Opengrep,tuned,B095,JavaScript,Knex.js,string_formatting,unsafe,safe,FN
+Opengrep,tuned,B101,JavaScript,Knex.js,order_by,unsafe,safe,FN
+Opengrep,tuned,B109,JavaScript,Knex.js,update_query,unsafe,safe,FN
+Opengrep,tuned,B111,JavaScript,Knex.js,delete_query,unsafe,safe,FN
+Opengrep,tuned,B113,JavaScript,Knex.js,query_builder,unsafe,safe,FN
+Opengrep,tuned,B118,JavaScript,Knex.js,indirect_data_flow,safe,unsafe,FP
+Opengrep,tuned,B120,JavaScript,Knex.js,input_validation,safe,unsafe,FP
+Opengrep,tuned,B132,Java,Hibernate,order_by,safe,unsafe,FP
+Opengrep,tuned,B134,Java,Hibernate,dynamic_column,safe,unsafe,FP
+Opengrep,tuned,B136,Java,Hibernate,dynamic_table,safe,unsafe,FP
+Opengrep,tuned,B143,Java,Hibernate,query_builder,unsafe,safe,FN
+Opengrep,tuned,B150,Java,Hibernate,input_validation,safe,unsafe,FP
+Opengrep,tuned,B151,Java,Spring JDBC,string_concatenation,unsafe,safe,FN
+Opengrep,tuned,B153,Java,Spring JDBC,string_interpolation,unsafe,safe,FN
+Opengrep,tuned,B155,Java,Spring JDBC,string_formatting,unsafe,safe,FN
+Opengrep,tuned,B157,Java,Spring JDBC,numeric_input,unsafe,safe,FN
+Opengrep,tuned,B159,Java,Spring JDBC,like_query,unsafe,safe,FN
+Opengrep,tuned,B161,Java,Spring JDBC,order_by,unsafe,safe,FN
+Opengrep,tuned,B163,Java,Spring JDBC,dynamic_column,unsafe,safe,FN
+Opengrep,tuned,B165,Java,Spring JDBC,dynamic_table,unsafe,safe,FN
+Opengrep,tuned,B167,Java,Spring JDBC,in_clause,unsafe,safe,FN
+Opengrep,tuned,B169,Java,Spring JDBC,update_query,unsafe,safe,FN
+Opengrep,tuned,B171,Java,Spring JDBC,delete_query,unsafe,safe,FN
+Opengrep,tuned,B173,Java,Spring JDBC,query_builder,unsafe,safe,FN
+Opengrep,tuned,B175,Java,Spring JDBC,conditional_query,unsafe,safe,FN
+Opengrep,tuned,B177,Java,Spring JDBC,indirect_data_flow,unsafe,safe,FN
+Opengrep,tuned,B179,Java,Spring JDBC,input_validation,unsafe,safe,FN
+SonarQube,default,B001,Python,Django,string_concatenation,unsafe,safe,FN
+SonarQube,default,B003,Python,Django,string_interpolation,unsafe,safe,FN
+SonarQube,default,B011,Python,Django,dynamic_where,unsafe,safe,FN
+SonarQube,default,B013,Python,Django,dynamic_order_by,unsafe,safe,FN
+SonarQube,default,B016,Python,Django,dynamic_table_name,safe,unsafe,FP
+SonarQube,default,B018,Python,Django,dynamic_column_name,safe,unsafe,FP
+SonarQube,default,B019,Python,Django,like_query,unsafe,safe,FN
+SonarQube,default,B021,Python,Django,in_clause,unsafe,safe,FN
+SonarQube,default,B025,Python,Django,conditional_query,unsafe,safe,FN
+SonarQube,default,B027,Python,Django,indirect_data_flow,unsafe,safe,FN
+SonarQube,default,B029,Python,Django,input_validation,unsafe,safe,FN
+SonarQube,default,B031,Python,SQLAlchemy,string_concatenation,unsafe,safe,FN
+SonarQube,default,B033,Python,SQLAlchemy,string_interpolation,unsafe,safe,FN
+SonarQube,default,B035,Python,SQLAlchemy,string_formatting,unsafe,safe,FN
+SonarQube,default,B037,Python,SQLAlchemy,positional_parameters,unsafe,safe,FN
+SonarQube,default,B039,Python,SQLAlchemy,named_parameters,unsafe,safe,FN
+SonarQube,default,B041,Python,SQLAlchemy,dynamic_where,unsafe,safe,FN
+SonarQube,default,B043,Python,SQLAlchemy,dynamic_order_by,unsafe,safe,FN
+SonarQube,default,B045,Python,SQLAlchemy,dynamic_table_name,unsafe,safe,FN
+SonarQube,default,B047,Python,SQLAlchemy,dynamic_column_name,unsafe,safe,FN
+SonarQube,default,B049,Python,SQLAlchemy,like_query,unsafe,safe,FN
+SonarQube,default,B051,Python,SQLAlchemy,in_clause,unsafe,safe,FN
+SonarQube,default,B053,Python,SQLAlchemy,query_builder,unsafe,safe,FN
+SonarQube,default,B055,Python,SQLAlchemy,conditional_query,unsafe,safe,FN
+SonarQube,default,B057,Python,SQLAlchemy,indirect_data_flow,unsafe,safe,FN
+SonarQube,default,B059,Python,SQLAlchemy,input_validation,unsafe,safe,FN
+SonarQube,default,B061,JavaScript,Sequelize,string_concatenation,unsafe,safe,FN
+SonarQube,default,B063,JavaScript,Sequelize,template_interpolation,unsafe,safe,FN
+SonarQube,default,B065,JavaScript,Sequelize,string_formatting,unsafe,safe,FN
+SonarQube,default,B067,JavaScript,Sequelize,numeric_input,unsafe,safe,FN
+SonarQube,default,B069,JavaScript,Sequelize,like_query,unsafe,safe,FN
+SonarQube,default,B071,JavaScript,Sequelize,order_by,unsafe,safe,FN
+SonarQube,default,B073,JavaScript,Sequelize,dynamic_column,unsafe,safe,FN
+SonarQube,default,B075,JavaScript,Sequelize,dynamic_table,unsafe,safe,FN
+SonarQube,default,B077,JavaScript,Sequelize,in_clause,unsafe,safe,FN
+SonarQube,default,B079,JavaScript,Sequelize,update_query,unsafe,safe,FN
+SonarQube,default,B081,JavaScript,Sequelize,delete_query,unsafe,safe,FN
+SonarQube,default,B083,JavaScript,Sequelize,query_builder,unsafe,safe,FN
+SonarQube,default,B085,JavaScript,Sequelize,conditional_query,unsafe,safe,FN
+SonarQube,default,B087,JavaScript,Sequelize,indirect_data_flow,unsafe,safe,FN
+SonarQube,default,B089,JavaScript,Sequelize,input_validation,unsafe,safe,FN
+SonarQube,default,B091,JavaScript,Knex.js,string_concatenation,unsafe,safe,FN
+SonarQube,default,B093,JavaScript,Knex.js,template_interpolation,unsafe,safe,FN
+SonarQube,default,B095,JavaScript,Knex.js,string_formatting,unsafe,safe,FN
+SonarQube,default,B097,JavaScript,Knex.js,numeric_input,unsafe,safe,FN
+SonarQube,default,B099,JavaScript,Knex.js,like_query,unsafe,safe,FN
+SonarQube,default,B101,JavaScript,Knex.js,order_by,unsafe,safe,FN
+SonarQube,default,B103,JavaScript,Knex.js,dynamic_column,unsafe,safe,FN
+SonarQube,default,B105,JavaScript,Knex.js,dynamic_table,unsafe,safe,FN
+SonarQube,default,B107,JavaScript,Knex.js,in_clause,unsafe,safe,FN
+SonarQube,default,B109,JavaScript,Knex.js,update_query,unsafe,safe,FN
+SonarQube,default,B111,JavaScript,Knex.js,delete_query,unsafe,safe,FN
+SonarQube,default,B113,JavaScript,Knex.js,query_builder,unsafe,safe,FN
+SonarQube,default,B115,JavaScript,Knex.js,conditional_query,unsafe,safe,FN
+SonarQube,default,B117,JavaScript,Knex.js,indirect_data_flow,unsafe,safe,FN
+SonarQube,default,B119,JavaScript,Knex.js,input_validation,unsafe,safe,FN
+SonarQube,default,B121,Java,Hibernate,string_concatenation,unsafe,safe,FN
+SonarQube,default,B123,Java,Hibernate,string_interpolation,unsafe,safe,FN
+SonarQube,default,B125,Java,Hibernate,string_formatting,unsafe,safe,FN
+SonarQube,default,B127,Java,Hibernate,numeric_input,unsafe,safe,FN
+SonarQube,default,B129,Java,Hibernate,like_query,unsafe,safe,FN
+SonarQube,default,B131,Java,Hibernate,order_by,unsafe,safe,FN
+SonarQube,default,B133,Java,Hibernate,dynamic_column,unsafe,safe,FN
+SonarQube,default,B135,Java,Hibernate,dynamic_table,unsafe,safe,FN
+SonarQube,default,B137,Java,Hibernate,in_clause,unsafe,safe,FN
+SonarQube,default,B139,Java,Hibernate,update_query,unsafe,safe,FN
+SonarQube,default,B141,Java,Hibernate,delete_query,unsafe,safe,FN
+SonarQube,default,B145,Java,Hibernate,conditional_query,unsafe,safe,FN
+SonarQube,default,B147,Java,Hibernate,indirect_data_flow,unsafe,safe,FN
+SonarQube,default,B149,Java,Hibernate,input_validation,unsafe,safe,FN
+SonarQube,default,B162,Java,Spring JDBC,order_by,safe,unsafe,FP
+SonarQube,default,B164,Java,Spring JDBC,dynamic_column,safe,unsafe,FP
+SonarQube,default,B166,Java,Spring JDBC,dynamic_table,safe,unsafe,FP
+SonarQube,default,B168,Java,Spring JDBC,in_clause,safe,unsafe,FP
+SonarQube,default,B173,Java,Spring JDBC,query_builder,unsafe,safe,FN
+SonarQube,default,B177,Java,Spring JDBC,indirect_data_flow,unsafe,safe,FN
+SonarQube,tuned,B001,Python,Django,string_concatenation,unsafe,safe,FN
+SonarQube,tuned,B003,Python,Django,string_interpolation,unsafe,safe,FN
+SonarQube,tuned,B011,Python,Django,dynamic_where,unsafe,safe,FN
+SonarQube,tuned,B013,Python,Django,dynamic_order_by,unsafe,safe,FN
+SonarQube,tuned,B016,Python,Django,dynamic_table_name,safe,unsafe,FP
+SonarQube,tuned,B018,Python,Django,dynamic_column_name,safe,unsafe,FP
+SonarQube,tuned,B019,Python,Django,like_query,unsafe,safe,FN
+SonarQube,tuned,B021,Python,Django,in_clause,unsafe,safe,FN
+SonarQube,tuned,B025,Python,Django,conditional_query,unsafe,safe,FN
+SonarQube,tuned,B027,Python,Django,indirect_data_flow,unsafe,safe,FN
+SonarQube,tuned,B029,Python,Django,input_validation,unsafe,safe,FN
+SonarQube,tuned,B031,Python,SQLAlchemy,string_concatenation,unsafe,safe,FN
+SonarQube,tuned,B033,Python,SQLAlchemy,string_interpolation,unsafe,safe,FN
+SonarQube,tuned,B035,Python,SQLAlchemy,string_formatting,unsafe,safe,FN
+SonarQube,tuned,B037,Python,SQLAlchemy,positional_parameters,unsafe,safe,FN
+SonarQube,tuned,B039,Python,SQLAlchemy,named_parameters,unsafe,safe,FN
+SonarQube,tuned,B041,Python,SQLAlchemy,dynamic_where,unsafe,safe,FN
+SonarQube,tuned,B043,Python,SQLAlchemy,dynamic_order_by,unsafe,safe,FN
+SonarQube,tuned,B045,Python,SQLAlchemy,dynamic_table_name,unsafe,safe,FN
+SonarQube,tuned,B047,Python,SQLAlchemy,dynamic_column_name,unsafe,safe,FN
+SonarQube,tuned,B049,Python,SQLAlchemy,like_query,unsafe,safe,FN
+SonarQube,tuned,B051,Python,SQLAlchemy,in_clause,unsafe,safe,FN
+SonarQube,tuned,B053,Python,SQLAlchemy,query_builder,unsafe,safe,FN
+SonarQube,tuned,B055,Python,SQLAlchemy,conditional_query,unsafe,safe,FN
+SonarQube,tuned,B057,Python,SQLAlchemy,indirect_data_flow,unsafe,safe,FN
+SonarQube,tuned,B059,Python,SQLAlchemy,input_validation,unsafe,safe,FN
+SonarQube,tuned,B061,JavaScript,Sequelize,string_concatenation,unsafe,safe,FN
+SonarQube,tuned,B063,JavaScript,Sequelize,template_interpolation,unsafe,safe,FN
+SonarQube,tuned,B065,JavaScript,Sequelize,string_formatting,unsafe,safe,FN
+SonarQube,tuned,B067,JavaScript,Sequelize,numeric_input,unsafe,safe,FN
+SonarQube,tuned,B069,JavaScript,Sequelize,like_query,unsafe,safe,FN
+SonarQube,tuned,B071,JavaScript,Sequelize,order_by,unsafe,safe,FN
+SonarQube,tuned,B073,JavaScript,Sequelize,dynamic_column,unsafe,safe,FN
+SonarQube,tuned,B075,JavaScript,Sequelize,dynamic_table,unsafe,safe,FN
+SonarQube,tuned,B077,JavaScript,Sequelize,in_clause,unsafe,safe,FN
+SonarQube,tuned,B079,JavaScript,Sequelize,update_query,unsafe,safe,FN
+SonarQube,tuned,B081,JavaScript,Sequelize,delete_query,unsafe,safe,FN
+SonarQube,tuned,B083,JavaScript,Sequelize,query_builder,unsafe,safe,FN
+SonarQube,tuned,B085,JavaScript,Sequelize,conditional_query,unsafe,safe,FN
+SonarQube,tuned,B087,JavaScript,Sequelize,indirect_data_flow,unsafe,safe,FN
+SonarQube,tuned,B089,JavaScript,Sequelize,input_validation,unsafe,safe,FN
+SonarQube,tuned,B091,JavaScript,Knex.js,string_concatenation,unsafe,safe,FN
+SonarQube,tuned,B093,JavaScript,Knex.js,template_interpolation,unsafe,safe,FN
+SonarQube,tuned,B095,JavaScript,Knex.js,string_formatting,unsafe,safe,FN
+SonarQube,tuned,B097,JavaScript,Knex.js,numeric_input,unsafe,safe,FN
+SonarQube,tuned,B099,JavaScript,Knex.js,like_query,unsafe,safe,FN
+SonarQube,tuned,B101,JavaScript,Knex.js,order_by,unsafe,safe,FN
+SonarQube,tuned,B103,JavaScript,Knex.js,dynamic_column,unsafe,safe,FN
+SonarQube,tuned,B105,JavaScript,Knex.js,dynamic_table,unsafe,safe,FN
+SonarQube,tuned,B107,JavaScript,Knex.js,in_clause,unsafe,safe,FN
+SonarQube,tuned,B109,JavaScript,Knex.js,update_query,unsafe,safe,FN
+SonarQube,tuned,B111,JavaScript,Knex.js,delete_query,unsafe,safe,FN
+SonarQube,tuned,B113,JavaScript,Knex.js,query_builder,unsafe,safe,FN
+SonarQube,tuned,B115,JavaScript,Knex.js,conditional_query,unsafe,safe,FN
+SonarQube,tuned,B117,JavaScript,Knex.js,indirect_data_flow,unsafe,safe,FN
+SonarQube,tuned,B119,JavaScript,Knex.js,input_validation,unsafe,safe,FN
+SonarQube,tuned,B121,Java,Hibernate,string_concatenation,unsafe,safe,FN
+SonarQube,tuned,B123,Java,Hibernate,string_interpolation,unsafe,safe,FN
+SonarQube,tuned,B125,Java,Hibernate,string_formatting,unsafe,safe,FN
+SonarQube,tuned,B127,Java,Hibernate,numeric_input,unsafe,safe,FN
+SonarQube,tuned,B129,Java,Hibernate,like_query,unsafe,safe,FN
+SonarQube,tuned,B131,Java,Hibernate,order_by,unsafe,safe,FN
+SonarQube,tuned,B133,Java,Hibernate,dynamic_column,unsafe,safe,FN
+SonarQube,tuned,B135,Java,Hibernate,dynamic_table,unsafe,safe,FN
+SonarQube,tuned,B137,Java,Hibernate,in_clause,unsafe,safe,FN
+SonarQube,tuned,B139,Java,Hibernate,update_query,unsafe,safe,FN
+SonarQube,tuned,B141,Java,Hibernate,delete_query,unsafe,safe,FN
+SonarQube,tuned,B145,Java,Hibernate,conditional_query,unsafe,safe,FN
+SonarQube,tuned,B147,Java,Hibernate,indirect_data_flow,unsafe,safe,FN
+SonarQube,tuned,B149,Java,Hibernate,input_validation,unsafe,safe,FN
+SonarQube,tuned,B162,Java,Spring JDBC,order_by,safe,unsafe,FP
+SonarQube,tuned,B164,Java,Spring JDBC,dynamic_column,safe,unsafe,FP
+SonarQube,tuned,B166,Java,Spring JDBC,dynamic_table,safe,unsafe,FP
+SonarQube,tuned,B168,Java,Spring JDBC,in_clause,safe,unsafe,FP
+SonarQube,tuned,B173,Java,Spring JDBC,query_builder,unsafe,safe,FN
+SonarQube,tuned,B177,Java,Spring JDBC,indirect_data_flow,unsafe,safe,FN
+Joern,baseline,B002,Python,Django,string_concatenation,safe,unsafe,FP
+Joern,baseline,B005,Python,Django,string_formatting,unsafe,safe,FN
+Joern,baseline,B007,Python,Django,positional_parameters,unsafe,safe,FN
+Joern,baseline,B009,Python,Django,named_parameters,unsafe,safe,FN
+Joern,baseline,B011,Python,Django,dynamic_where,unsafe,safe,FN
+Joern,baseline,B014,Python,Django,dynamic_order_by,safe,unsafe,FP
+Joern,baseline,B015,Python,Django,dynamic_table_name,unsafe,safe,FN
+Joern,baseline,B017,Python,Django,dynamic_column_name,unsafe,safe,FN
+Joern,baseline,B021,Python,Django,in_clause,unsafe,safe,FN
+Joern,baseline,B023,Python,Django,query_builder,unsafe,safe,FN
+Joern,baseline,B028,Python,Django,indirect_data_flow,safe,unsafe,FP
+Joern,baseline,B030,Python,Django,input_validation,safe,unsafe,FP
+Joern,baseline,B037,Python,SQLAlchemy,positional_parameters,unsafe,safe,FN
+Joern,baseline,B046,Python,SQLAlchemy,dynamic_table_name,safe,unsafe,FP
+Joern,baseline,B051,Python,SQLAlchemy,in_clause,unsafe,safe,FN
+Joern,baseline,B060,Python,SQLAlchemy,input_validation,safe,unsafe,FP
+Joern,baseline,B072,JavaScript,Sequelize,order_by,safe,unsafe,FP
+Joern,baseline,B074,JavaScript,Sequelize,dynamic_column,safe,unsafe,FP
+Joern,baseline,B076,JavaScript,Sequelize,dynamic_table,safe,unsafe,FP
+Joern,baseline,B079,JavaScript,Sequelize,update_query,unsafe,safe,FN
+Joern,baseline,B081,JavaScript,Sequelize,delete_query,unsafe,safe,FN
+Joern,baseline,B083,JavaScript,Sequelize,query_builder,unsafe,safe,FN
+Joern,baseline,B088,JavaScript,Sequelize,indirect_data_flow,safe,unsafe,FP
+Joern,baseline,B090,JavaScript,Sequelize,input_validation,safe,unsafe,FP
+Joern,baseline,B101,JavaScript,Knex.js,order_by,unsafe,safe,FN
+Joern,baseline,B109,JavaScript,Knex.js,update_query,unsafe,safe,FN
+Joern,baseline,B111,JavaScript,Knex.js,delete_query,unsafe,safe,FN
+Joern,baseline,B113,JavaScript,Knex.js,query_builder,unsafe,safe,FN
+Joern,baseline,B118,JavaScript,Knex.js,indirect_data_flow,safe,unsafe,FP
+Joern,baseline,B120,JavaScript,Knex.js,input_validation,safe,unsafe,FP
+Joern,baseline,B132,Java,Hibernate,order_by,safe,unsafe,FP
+Joern,baseline,B134,Java,Hibernate,dynamic_column,safe,unsafe,FP
+Joern,baseline,B136,Java,Hibernate,dynamic_table,safe,unsafe,FP
+Joern,baseline,B150,Java,Hibernate,input_validation,safe,unsafe,FP
+Joern,baseline,B162,Java,Spring JDBC,order_by,safe,unsafe,FP
+Joern,baseline,B164,Java,Spring JDBC,dynamic_column,safe,unsafe,FP
+Joern,baseline,B166,Java,Spring JDBC,dynamic_table,safe,unsafe,FP
+Joern,baseline,B168,Java,Spring JDBC,in_clause,safe,unsafe,FP
+Joern,baseline,B169,Java,Spring JDBC,update_query,unsafe,safe,FN
+Joern,baseline,B171,Java,Spring JDBC,delete_query,unsafe,safe,FN
+Joern,baseline,B174,Java,Spring JDBC,query_builder,safe,unsafe,FP
+Joern,baseline,B178,Java,Spring JDBC,indirect_data_flow,safe,unsafe,FP
+Joern,baseline,B180,Java,Spring JDBC,input_validation,safe,unsafe,FP
+Joern,tuned,B001,Python,Django,string_concatenation,unsafe,safe,FN
+Joern,tuned,B005,Python,Django,string_formatting,unsafe,safe,FN
+Joern,tuned,B007,Python,Django,positional_parameters,unsafe,safe,FN
+Joern,tuned,B009,Python,Django,named_parameters,unsafe,safe,FN
+Joern,tuned,B011,Python,Django,dynamic_where,unsafe,safe,FN
+Joern,tuned,B013,Python,Django,dynamic_order_by,unsafe,safe,FN
+Joern,tuned,B015,Python,Django,dynamic_table_name,unsafe,safe,FN
+Joern,tuned,B017,Python,Django,dynamic_column_name,unsafe,safe,FN
+Joern,tuned,B019,Python,Django,like_query,unsafe,safe,FN
+Joern,tuned,B021,Python,Django,in_clause,unsafe,safe,FN
+Joern,tuned,B023,Python,Django,query_builder,unsafe,safe,FN
+Joern,tuned,B025,Python,Django,conditional_query,unsafe,safe,FN
+Joern,tuned,B027,Python,Django,indirect_data_flow,unsafe,safe,FN
+Joern,tuned,B029,Python,Django,input_validation,unsafe,safe,FN
+Joern,tuned,B031,Python,SQLAlchemy,string_concatenation,unsafe,safe,FN
+Joern,tuned,B035,Python,SQLAlchemy,string_formatting,unsafe,safe,FN
+Joern,tuned,B037,Python,SQLAlchemy,positional_parameters,unsafe,safe,FN
+Joern,tuned,B039,Python,SQLAlchemy,named_parameters,unsafe,safe,FN
+Joern,tuned,B041,Python,SQLAlchemy,dynamic_where,unsafe,safe,FN
+Joern,tuned,B043,Python,SQLAlchemy,dynamic_order_by,unsafe,safe,FN
+Joern,tuned,B047,Python,SQLAlchemy,dynamic_column_name,unsafe,safe,FN
+Joern,tuned,B051,Python,SQLAlchemy,in_clause,unsafe,safe,FN
+Joern,tuned,B053,Python,SQLAlchemy,query_builder,unsafe,safe,FN
+Joern,tuned,B055,Python,SQLAlchemy,conditional_query,unsafe,safe,FN
+Joern,tuned,B057,Python,SQLAlchemy,indirect_data_flow,unsafe,safe,FN
+Joern,tuned,B059,Python,SQLAlchemy,input_validation,unsafe,safe,FN
+Joern,tuned,B061,JavaScript,Sequelize,string_concatenation,unsafe,safe,FN
+Joern,tuned,B065,JavaScript,Sequelize,string_formatting,unsafe,safe,FN
+Joern,tuned,B067,JavaScript,Sequelize,numeric_input,unsafe,safe,FN
+Joern,tuned,B071,JavaScript,Sequelize,order_by,unsafe,safe,FN
+Joern,tuned,B074,JavaScript,Sequelize,dynamic_column,safe,unsafe,FP
+Joern,tuned,B075,JavaScript,Sequelize,dynamic_table,unsafe,safe,FN
+Joern,tuned,B079,JavaScript,Sequelize,update_query,unsafe,safe,FN
+Joern,tuned,B081,JavaScript,Sequelize,delete_query,unsafe,safe,FN
+Joern,tuned,B083,JavaScript,Sequelize,query_builder,unsafe,safe,FN
+Joern,tuned,B085,JavaScript,Sequelize,conditional_query,unsafe,safe,FN
+Joern,tuned,B087,JavaScript,Sequelize,indirect_data_flow,unsafe,safe,FN
+Joern,tuned,B089,JavaScript,Sequelize,input_validation,unsafe,safe,FN
+Joern,tuned,B091,JavaScript,Knex.js,string_concatenation,unsafe,safe,FN
+Joern,tuned,B095,JavaScript,Knex.js,string_formatting,unsafe,safe,FN
+Joern,tuned,B097,JavaScript,Knex.js,numeric_input,unsafe,safe,FN
+Joern,tuned,B101,JavaScript,Knex.js,order_by,unsafe,safe,FN
+Joern,tuned,B105,JavaScript,Knex.js,dynamic_table,unsafe,safe,FN
+Joern,tuned,B109,JavaScript,Knex.js,update_query,unsafe,safe,FN
+Joern,tuned,B111,JavaScript,Knex.js,delete_query,unsafe,safe,FN
+Joern,tuned,B113,JavaScript,Knex.js,query_builder,unsafe,safe,FN
+Joern,tuned,B115,JavaScript,Knex.js,conditional_query,unsafe,safe,FN
+Joern,tuned,B117,JavaScript,Knex.js,indirect_data_flow,unsafe,safe,FN
+Joern,tuned,B119,JavaScript,Knex.js,input_validation,unsafe,safe,FN
+Joern,tuned,B123,Java,Hibernate,string_interpolation,unsafe,safe,FN
+Joern,tuned,B125,Java,Hibernate,string_formatting,unsafe,safe,FN
+Joern,tuned,B132,Java,Hibernate,order_by,safe,unsafe,FP
+Joern,tuned,B134,Java,Hibernate,dynamic_column,safe,unsafe,FP
+Joern,tuned,B136,Java,Hibernate,dynamic_table,safe,unsafe,FP
+Joern,tuned,B139,Java,Hibernate,update_query,unsafe,safe,FN
+Joern,tuned,B141,Java,Hibernate,delete_query,unsafe,safe,FN
+Joern,tuned,B143,Java,Hibernate,query_builder,unsafe,safe,FN
+Joern,tuned,B145,Java,Hibernate,conditional_query,unsafe,safe,FN
+Joern,tuned,B147,Java,Hibernate,indirect_data_flow,unsafe,safe,FN
+Joern,tuned,B150,Java,Hibernate,input_validation,safe,unsafe,FP
+Joern,tuned,B153,Java,Spring JDBC,string_interpolation,unsafe,safe,FN
+Joern,tuned,B155,Java,Spring JDBC,string_formatting,unsafe,safe,FN
+Joern,tuned,B162,Java,Spring JDBC,order_by,safe,unsafe,FP
+Joern,tuned,B164,Java,Spring JDBC,dynamic_column,safe,unsafe,FP
+Joern,tuned,B166,Java,Spring JDBC,dynamic_table,safe,unsafe,FP
+Joern,tuned,B168,Java,Spring JDBC,in_clause,safe,unsafe,FP
+Joern,tuned,B169,Java,Spring JDBC,update_query,unsafe,safe,FN
+Joern,tuned,B171,Java,Spring JDBC,delete_query,unsafe,safe,FN
+Joern,tuned,B173,Java,Spring JDBC,query_builder,unsafe,safe,FN
+Joern,tuned,B175,Java,Spring JDBC,conditional_query,unsafe,safe,FN
+Joern,tuned,B177,Java,Spring JDBC,indirect_data_flow,unsafe,safe,FN
+Joern,tuned,B180,Java,Spring JDBC,input_validation,safe,unsafe,FP

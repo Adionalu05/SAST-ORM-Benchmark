@@ -1,0 +1,4 @@
+django/B003_unsafe.py
+sqlalchemy/B033_unsafe.py
+sqlalchemy/B045_unsafe.py
+sqlalchemy/B049_unsafe.py

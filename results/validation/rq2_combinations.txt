@@ -1,0 +1,38 @@
+
+=== DEFAULT COMBINATIONS ===
+Semgrep    + Opengrep   OR  P=74.14% R=47.78% F1=58.11% DeltaF1=+0.00 pp
+Semgrep    + Opengrep   AND P=74.14% R=47.78% F1=58.11% DeltaF1=+0.00 pp
+Semgrep    + SonarQube  OR  P=73.97% R=60.00% F1=66.26% DeltaF1=+8.15 pp
+Semgrep    + SonarQube  AND P=81.82% R=10.00% F1=17.82% DeltaF1=-40.29 pp
+Semgrep    + Joern      OR  P=74.31% R=90.00% F1=81.41% DeltaF1=+4.65 pp
+Semgrep    + Joern      AND P=75.00% R=36.67% F1=49.25% DeltaF1=-27.50 pp
+Opengrep   + SonarQube  OR  P=73.97% R=60.00% F1=66.26% DeltaF1=+8.15 pp
+Opengrep   + SonarQube  AND P=81.82% R=10.00% F1=17.82% DeltaF1=-40.29 pp
+Opengrep   + Joern      OR  P=74.31% R=90.00% F1=81.41% DeltaF1=+4.65 pp
+Opengrep   + Joern      AND P=75.00% R=36.67% F1=49.25% DeltaF1=-27.50 pp
+SonarQube  + Joern      OR  P=75.24% R=87.78% F1=81.03% DeltaF1=+4.27 pp
+SonarQube  + Joern      AND P=75.00% R=13.33% F1=22.64% DeltaF1=-54.12 pp
+
+=== TUNED COMBINATIONS ===
+Semgrep    + Opengrep   OR  P=76.92% R=33.33% F1=46.51% DeltaF1=+0.00 pp
+Semgrep    + Opengrep   AND P=76.92% R=33.33% F1=46.51% DeltaF1=+0.00 pp
+Semgrep    + SonarQube  OR  P=76.92% R=55.56% F1=64.52% DeltaF1=+18.00 pp
+Semgrep    + SonarQube  AND P=0.00% R=0.00% F1=0.00% DeltaF1=-46.51 pp
+Semgrep    + Joern      OR  P=75.41% R=51.11% F1=60.93% DeltaF1=+14.42 pp
+Semgrep    + Joern      AND P=75.00% R=13.33% F1=22.64% DeltaF1=-23.87 pp
+Opengrep   + SonarQube  OR  P=76.92% R=55.56% F1=64.52% DeltaF1=+18.00 pp
+Opengrep   + SonarQube  AND P=0.00% R=0.00% F1=0.00% DeltaF1=-46.51 pp
+Opengrep   + Joern      OR  P=75.41% R=51.11% F1=60.93% DeltaF1=+14.42 pp
+Opengrep   + Joern      AND P=75.00% R=13.33% F1=22.64% DeltaF1=-23.87 pp
+SonarQube  + Joern      OR  P=76.92% R=44.44% F1=56.34% DeltaF1=+12.59 pp
+SonarQube  + Joern      AND P=66.67% R=8.89% F1=15.69% DeltaF1=-28.06 pp
+
+=== BEST COMBINATIONS BY F1 ===
+default {'Mode': 'default', 'Tool_A': 'Semgrep', 'Tool_B': 'Joern', 'Strategy': 'OR', 'Total': 180, 'TP': 81, 'TN': 62, 'FP': 28, 'FN': 9, 'Precision': 74.31, 'Recall': 90.0, 'F1-score': 81.41, 'Accuracy': 79.44, 'Delta_Precision_pp': -0.42, 'Delta_Recall_pp': 11.11, 'Delta_F1_pp': 4.65}
+tuned {'Mode': 'tuned', 'Tool_A': 'Semgrep', 'Tool_B': 'SonarQube', 'Strategy': 'OR', 'Total': 180, 'TP': 50, 'TN': 75, 'FP': 15, 'FN': 40, 'Precision': 76.92, 'Recall': 55.56, 'F1-score': 64.52, 'Accuracy': 69.44, 'Delta_Precision_pp': 0.0, 'Delta_Recall_pp': 22.22, 'Delta_F1_pp': 18.0}
+
+Total combinations: 24
+Ground truth validation: PASSED
+Combination validation: PASSED
+TOOL COMBINATION ANALYSIS: PASSED
+Saved: /home/adiona/SAST-ORM-Benchmark/tables/rq2_tool_combinations.csv

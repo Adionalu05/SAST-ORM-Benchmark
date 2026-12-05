@@ -1,0 +1,51 @@
+rules:
+  - id: custom-knex-sql-injection
+    languages:
+      - javascript
+    severity: ERROR
+    message: User-controlled input reaches a Knex raw SQL query.
+    metadata:
+      cwe:
+        - "CWE-89"
+      category: security
+    mode: taint
+    pattern-sources:
+      - pattern: $REQ.query.$PARAM
+    pattern-sinks:
+      - patterns:
+          - pattern: $DB.raw($SQL, ...)
+          - focus-metavariable: $SQL
+
+  - id: custom-hibernate-sql-injection
+    languages:
+      - java
+    severity: ERROR
+    message: User-controlled input reaches a Hibernate native SQL query.
+    metadata:
+      cwe:
+        - "CWE-89"
+      category: security
+    mode: taint
+    pattern-sources:
+      - pattern: $REQ.getParameter(...)
+    pattern-sinks:
+      - patterns:
+          - pattern: $SESSION.createNativeQuery($SQL, ...)
+          - focus-metavariable: $SQL
+
+  - id: custom-django-sql-injection
+    languages:
+      - python
+    severity: ERROR
+    message: User-controlled input reaches a Django raw SQL query.
+    metadata:
+      cwe:
+        - "CWE-89"
+      category: security
+    mode: taint
+    pattern-sources:
+      - pattern: $REQ.GET.get(...)
+    pattern-sinks:
+      - patterns:
+          - pattern: $MODEL.objects.raw($SQL, ...)
+          - focus-metavariable: $SQL

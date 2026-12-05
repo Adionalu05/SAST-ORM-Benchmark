@@ -1,0 +1,60 @@
+=== BOOTSTRAP CONFIDENCE INTERVALS ===
+Confidence level: 95%
+Bootstrap repetitions: 10000
+Random seed: 42
+Frameworks: 6
+Safe/unsafe pairs: 90
+
+semgrep - default
+Precision: 74.14% [67.19%, 82.14%]
+Recall: 47.78% [42.22%, 53.33%]
+F1-score: 58.11% [52.98%, 63.16%]
+Accuracy: 65.56% [61.67%, 69.44%]
+
+semgrep - tuned
+Precision: 76.92% [68.09%, 87.50%]
+Recall: 33.33% [27.78%, 38.89%]
+F1-score: 46.51% [40.32%, 52.17%]
+Accuracy: 61.67% [58.33%, 65.00%]
+
+opengrep - default
+Precision: 74.14% [67.19%, 82.14%]
+Recall: 47.78% [42.22%, 53.33%]
+F1-score: 58.11% [52.98%, 63.16%]
+Accuracy: 65.56% [61.67%, 69.44%]
+
+opengrep - tuned
+Precision: 76.92% [68.09%, 87.50%]
+Recall: 33.33% [27.78%, 38.89%]
+F1-score: 46.51% [40.32%, 52.17%]
+Accuracy: 61.67% [58.33%, 65.00%]
+
+sonarqube - default
+Precision: 76.92% [65.62%, 90.00%]
+Recall: 22.22% [16.67%, 27.78%]
+F1-score: 34.48% [27.52%, 40.98%]
+Accuracy: 57.78% [55.00%, 60.56%]
+
+sonarqube - tuned
+Precision: 76.92% [65.62%, 90.00%]
+Recall: 22.22% [16.67%, 27.78%]
+F1-score: 34.48% [27.52%, 40.98%]
+Accuracy: 57.78% [55.00%, 60.56%]
+
+joern - baseline
+Precision: 74.74% [69.16%, 80.95%]
+Recall: 78.89% [71.11%, 86.67%]
+F1-score: 76.76% [72.09%, 81.36%]
+Accuracy: 76.11% [71.67%, 81.11%]
+
+joern - tuned
+Precision: 73.68% [65.00%, 83.87%]
+Recall: 31.11% [22.22%, 40.00%]
+F1-score: 43.75% [34.19%, 52.48%]
+Accuracy: 60.00% [56.11%, 64.44%]
+
+Total confidence intervals: 32
+Pair validation: PASSED
+Ground truth validation: PASSED
+BOOTSTRAP ANALYSIS: PASSED
+Results saved: /home/adiona/SAST-ORM-Benchmark/results/statistics/confidence_intervals.csv

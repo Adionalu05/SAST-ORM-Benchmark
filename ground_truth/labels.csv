@@ -1,0 +1,181 @@
+case_id,language,framework,file_path,cwe,expected_label,pattern
+B001,Python,Django,python/django/B001_unsafe.py,CWE-89,unsafe,string_concatenation
+B002,Python,Django,python/django/B002_safe.py,CWE-89,safe,string_concatenation
+B003,Python,Django,python/django/B003_unsafe.py,CWE-89,unsafe,string_interpolation
+B004,Python,Django,python/django/B004_safe.py,CWE-89,safe,string_interpolation
+B005,Python,Django,python/django/B005_unsafe.py,CWE-89,unsafe,string_formatting
+B006,Python,Django,python/django/B006_safe.py,CWE-89,safe,string_formatting
+B007,Python,Django,python/django/B007_unsafe.py,CWE-89,unsafe,positional_parameters
+B008,Python,Django,python/django/B008_safe.py,CWE-89,safe,positional_parameters
+B009,Python,Django,python/django/B009_unsafe.py,CWE-89,unsafe,named_parameters
+B010,Python,Django,python/django/B010_safe.py,CWE-89,safe,named_parameters
+B011,Python,Django,python/django/B011_unsafe.py,CWE-89,unsafe,dynamic_where
+B012,Python,Django,python/django/B012_safe.py,CWE-89,safe,dynamic_where
+B013,Python,Django,python/django/B013_unsafe.py,CWE-89,unsafe,dynamic_order_by
+B014,Python,Django,python/django/B014_safe.py,CWE-89,safe,dynamic_order_by
+B015,Python,Django,python/django/B015_unsafe.py,CWE-89,unsafe,dynamic_table_name
+B016,Python,Django,python/django/B016_safe.py,CWE-89,safe,dynamic_table_name
+B017,Python,Django,python/django/B017_unsafe.py,CWE-89,unsafe,dynamic_column_name
+B018,Python,Django,python/django/B018_safe.py,CWE-89,safe,dynamic_column_name
+B019,Python,Django,python/django/B019_unsafe.py,CWE-89,unsafe,like_query
+B020,Python,Django,python/django/B020_safe.py,CWE-89,safe,like_query
+B021,Python,Django,python/django/B021_unsafe.py,CWE-89,unsafe,in_clause
+B022,Python,Django,python/django/B022_safe.py,CWE-89,safe,in_clause
+B023,Python,Django,python/django/B023_unsafe.py,CWE-89,unsafe,query_builder
+B024,Python,Django,python/django/B024_safe.py,CWE-89,safe,query_builder
+B025,Python,Django,python/django/B025_unsafe.py,CWE-89,unsafe,conditional_query
+B026,Python,Django,python/django/B026_safe.py,CWE-89,safe,conditional_query
+B027,Python,Django,python/django/B027_unsafe.py,CWE-89,unsafe,indirect_data_flow
+B028,Python,Django,python/django/B028_safe.py,CWE-89,safe,indirect_data_flow
+B029,Python,Django,python/django/B029_unsafe.py,CWE-89,unsafe,input_validation
+B030,Python,Django,python/django/B030_safe.py,CWE-89,safe,input_validation
+B031,Python,SQLAlchemy,python/sqlalchemy/B031_unsafe.py,CWE-89,unsafe,string_concatenation
+B032,Python,SQLAlchemy,python/sqlalchemy/B032_safe.py,CWE-89,safe,string_concatenation
+B033,Python,SQLAlchemy,python/sqlalchemy/B033_unsafe.py,CWE-89,unsafe,string_interpolation
+B034,Python,SQLAlchemy,python/sqlalchemy/B034_safe.py,CWE-89,safe,string_interpolation
+B035,Python,SQLAlchemy,python/sqlalchemy/B035_unsafe.py,CWE-89,unsafe,string_formatting
+B036,Python,SQLAlchemy,python/sqlalchemy/B036_safe.py,CWE-89,safe,string_formatting
+B037,Python,SQLAlchemy,python/sqlalchemy/B037_unsafe.py,CWE-89,unsafe,positional_parameters
+B038,Python,SQLAlchemy,python/sqlalchemy/B038_safe.py,CWE-89,safe,positional_parameters
+B039,Python,SQLAlchemy,python/sqlalchemy/B039_unsafe.py,CWE-89,unsafe,named_parameters
+B040,Python,SQLAlchemy,python/sqlalchemy/B040_safe.py,CWE-89,safe,named_parameters
+B041,Python,SQLAlchemy,python/sqlalchemy/B041_unsafe.py,CWE-89,unsafe,dynamic_where
+B042,Python,SQLAlchemy,python/sqlalchemy/B042_safe.py,CWE-89,safe,dynamic_where
+B043,Python,SQLAlchemy,python/sqlalchemy/B043_unsafe.py,CWE-89,unsafe,dynamic_order_by
+B044,Python,SQLAlchemy,python/sqlalchemy/B044_safe.py,CWE-89,safe,dynamic_order_by
+B045,Python,SQLAlchemy,python/sqlalchemy/B045_unsafe.py,CWE-89,unsafe,dynamic_table_name
+B046,Python,SQLAlchemy,python/sqlalchemy/B046_safe.py,CWE-89,safe,dynamic_table_name
+B047,Python,SQLAlchemy,python/sqlalchemy/B047_unsafe.py,CWE-89,unsafe,dynamic_column_name
+B048,Python,SQLAlchemy,python/sqlalchemy/B048_safe.py,CWE-89,safe,dynamic_column_name
+B049,Python,SQLAlchemy,python/sqlalchemy/B049_unsafe.py,CWE-89,unsafe,like_query
+B050,Python,SQLAlchemy,python/sqlalchemy/B050_safe.py,CWE-89,safe,like_query
+B051,Python,SQLAlchemy,python/sqlalchemy/B051_unsafe.py,CWE-89,unsafe,in_clause
+B052,Python,SQLAlchemy,python/sqlalchemy/B052_safe.py,CWE-89,safe,in_clause
+B053,Python,SQLAlchemy,python/sqlalchemy/B053_unsafe.py,CWE-89,unsafe,query_builder
+B054,Python,SQLAlchemy,python/sqlalchemy/B054_safe.py,CWE-89,safe,query_builder
+B055,Python,SQLAlchemy,python/sqlalchemy/B055_unsafe.py,CWE-89,unsafe,conditional_query
+B056,Python,SQLAlchemy,python/sqlalchemy/B056_safe.py,CWE-89,safe,conditional_query
+B057,Python,SQLAlchemy,python/sqlalchemy/B057_unsafe.py,CWE-89,unsafe,indirect_data_flow
+B058,Python,SQLAlchemy,python/sqlalchemy/B058_safe.py,CWE-89,safe,indirect_data_flow
+B059,Python,SQLAlchemy,python/sqlalchemy/B059_unsafe.py,CWE-89,unsafe,input_validation
+B060,Python,SQLAlchemy,python/sqlalchemy/B060_safe.py,CWE-89,safe,input_validation
+B061,JavaScript,Sequelize,javascript/sequelize/B061_unsafe.js,CWE-89,unsafe,string_concatenation
+B062,JavaScript,Sequelize,javascript/sequelize/B062_safe.js,CWE-89,safe,string_concatenation
+B063,JavaScript,Sequelize,javascript/sequelize/B063_unsafe.js,CWE-89,unsafe,template_interpolation
+B064,JavaScript,Sequelize,javascript/sequelize/B064_safe.js,CWE-89,safe,template_interpolation
+B065,JavaScript,Sequelize,javascript/sequelize/B065_unsafe.js,CWE-89,unsafe,string_formatting
+B066,JavaScript,Sequelize,javascript/sequelize/B066_safe.js,CWE-89,safe,string_formatting
+B067,JavaScript,Sequelize,javascript/sequelize/B067_unsafe.js,CWE-89,unsafe,numeric_input
+B068,JavaScript,Sequelize,javascript/sequelize/B068_safe.js,CWE-89,safe,numeric_input
+B069,JavaScript,Sequelize,javascript/sequelize/B069_unsafe.js,CWE-89,unsafe,like_query
+B070,JavaScript,Sequelize,javascript/sequelize/B070_safe.js,CWE-89,safe,like_query
+B071,JavaScript,Sequelize,javascript/sequelize/B071_unsafe.js,CWE-89,unsafe,order_by
+B072,JavaScript,Sequelize,javascript/sequelize/B072_safe.js,CWE-89,safe,order_by
+B073,JavaScript,Sequelize,javascript/sequelize/B073_unsafe.js,CWE-89,unsafe,dynamic_column
+B074,JavaScript,Sequelize,javascript/sequelize/B074_safe.js,CWE-89,safe,dynamic_column
+B075,JavaScript,Sequelize,javascript/sequelize/B075_unsafe.js,CWE-89,unsafe,dynamic_table
+B076,JavaScript,Sequelize,javascript/sequelize/B076_safe.js,CWE-89,safe,dynamic_table
+B077,JavaScript,Sequelize,javascript/sequelize/B077_unsafe.js,CWE-89,unsafe,in_clause
+B078,JavaScript,Sequelize,javascript/sequelize/B078_safe.js,CWE-89,safe,in_clause
+B079,JavaScript,Sequelize,javascript/sequelize/B079_unsafe.js,CWE-89,unsafe,update_query
+B080,JavaScript,Sequelize,javascript/sequelize/B080_safe.js,CWE-89,safe,update_query
+B081,JavaScript,Sequelize,javascript/sequelize/B081_unsafe.js,CWE-89,unsafe,delete_query
+B082,JavaScript,Sequelize,javascript/sequelize/B082_safe.js,CWE-89,safe,delete_query
+B083,JavaScript,Sequelize,javascript/sequelize/B083_unsafe.js,CWE-89,unsafe,query_builder
+B084,JavaScript,Sequelize,javascript/sequelize/B084_safe.js,CWE-89,safe,query_builder
+B085,JavaScript,Sequelize,javascript/sequelize/B085_unsafe.js,CWE-89,unsafe,conditional_query
+B086,JavaScript,Sequelize,javascript/sequelize/B086_safe.js,CWE-89,safe,conditional_query
+B087,JavaScript,Sequelize,javascript/sequelize/B087_unsafe.js,CWE-89,unsafe,indirect_data_flow
+B088,JavaScript,Sequelize,javascript/sequelize/B088_safe.js,CWE-89,safe,indirect_data_flow
+B089,JavaScript,Sequelize,javascript/sequelize/B089_unsafe.js,CWE-89,unsafe,input_validation
+B090,JavaScript,Sequelize,javascript/sequelize/B090_safe.js,CWE-89,safe,input_validation
+B091,JavaScript,Knex.js,javascript/knex/B091_unsafe.js,CWE-89,unsafe,string_concatenation
+B092,JavaScript,Knex.js,javascript/knex/B092_safe.js,CWE-89,safe,string_concatenation
+B093,JavaScript,Knex.js,javascript/knex/B093_unsafe.js,CWE-89,unsafe,template_interpolation
+B094,JavaScript,Knex.js,javascript/knex/B094_safe.js,CWE-89,safe,template_interpolation
+B095,JavaScript,Knex.js,javascript/knex/B095_unsafe.js,CWE-89,unsafe,string_formatting
+B096,JavaScript,Knex.js,javascript/knex/B096_safe.js,CWE-89,safe,string_formatting
+B097,JavaScript,Knex.js,javascript/knex/B097_unsafe.js,CWE-89,unsafe,numeric_input
+B098,JavaScript,Knex.js,javascript/knex/B098_safe.js,CWE-89,safe,numeric_input
+B099,JavaScript,Knex.js,javascript/knex/B099_unsafe.js,CWE-89,unsafe,like_query
+B100,JavaScript,Knex.js,javascript/knex/B100_safe.js,CWE-89,safe,like_query
+B101,JavaScript,Knex.js,javascript/knex/B101_unsafe.js,CWE-89,unsafe,order_by
+B102,JavaScript,Knex.js,javascript/knex/B102_safe.js,CWE-89,safe,order_by
+B103,JavaScript,Knex.js,javascript/knex/B103_unsafe.js,CWE-89,unsafe,dynamic_column
+B104,JavaScript,Knex.js,javascript/knex/B104_safe.js,CWE-89,safe,dynamic_column
+B105,JavaScript,Knex.js,javascript/knex/B105_unsafe.js,CWE-89,unsafe,dynamic_table
+B106,JavaScript,Knex.js,javascript/knex/B106_safe.js,CWE-89,safe,dynamic_table
+B107,JavaScript,Knex.js,javascript/knex/B107_unsafe.js,CWE-89,unsafe,in_clause
+B108,JavaScript,Knex.js,javascript/knex/B108_safe.js,CWE-89,safe,in_clause
+B109,JavaScript,Knex.js,javascript/knex/B109_unsafe.js,CWE-89,unsafe,update_query
+B110,JavaScript,Knex.js,javascript/knex/B110_safe.js,CWE-89,safe,update_query
+B111,JavaScript,Knex.js,javascript/knex/B111_unsafe.js,CWE-89,unsafe,delete_query
+B112,JavaScript,Knex.js,javascript/knex/B112_safe.js,CWE-89,safe,delete_query
+B113,JavaScript,Knex.js,javascript/knex/B113_unsafe.js,CWE-89,unsafe,query_builder
+B114,JavaScript,Knex.js,javascript/knex/B114_safe.js,CWE-89,safe,query_builder
+B115,JavaScript,Knex.js,javascript/knex/B115_unsafe.js,CWE-89,unsafe,conditional_query
+B116,JavaScript,Knex.js,javascript/knex/B116_safe.js,CWE-89,safe,conditional_query
+B117,JavaScript,Knex.js,javascript/knex/B117_unsafe.js,CWE-89,unsafe,indirect_data_flow
+B118,JavaScript,Knex.js,javascript/knex/B118_safe.js,CWE-89,safe,indirect_data_flow
+B119,JavaScript,Knex.js,javascript/knex/B119_unsafe.js,CWE-89,unsafe,input_validation
+B120,JavaScript,Knex.js,javascript/knex/B120_safe.js,CWE-89,safe,input_validation
+B121,Java,Hibernate,java/hibernate/B121_unsafe.java,CWE-89,unsafe,string_concatenation
+B122,Java,Hibernate,java/hibernate/B122_safe.java,CWE-89,safe,string_concatenation
+B123,Java,Hibernate,java/hibernate/B123_unsafe.java,CWE-89,unsafe,string_interpolation
+B124,Java,Hibernate,java/hibernate/B124_safe.java,CWE-89,safe,string_interpolation
+B125,Java,Hibernate,java/hibernate/B125_unsafe.java,CWE-89,unsafe,string_formatting
+B126,Java,Hibernate,java/hibernate/B126_safe.java,CWE-89,safe,string_formatting
+B127,Java,Hibernate,java/hibernate/B127_unsafe.java,CWE-89,unsafe,numeric_input
+B128,Java,Hibernate,java/hibernate/B128_safe.java,CWE-89,safe,numeric_input
+B129,Java,Hibernate,java/hibernate/B129_unsafe.java,CWE-89,unsafe,like_query
+B130,Java,Hibernate,java/hibernate/B130_safe.java,CWE-89,safe,like_query
+B131,Java,Hibernate,java/hibernate/B131_unsafe.java,CWE-89,unsafe,order_by
+B132,Java,Hibernate,java/hibernate/B132_safe.java,CWE-89,safe,order_by
+B133,Java,Hibernate,java/hibernate/B133_unsafe.java,CWE-89,unsafe,dynamic_column
+B134,Java,Hibernate,java/hibernate/B134_safe.java,CWE-89,safe,dynamic_column
+B135,Java,Hibernate,java/hibernate/B135_unsafe.java,CWE-89,unsafe,dynamic_table
+B136,Java,Hibernate,java/hibernate/B136_safe.java,CWE-89,safe,dynamic_table
+B137,Java,Hibernate,java/hibernate/B137_unsafe.java,CWE-89,unsafe,in_clause
+B138,Java,Hibernate,java/hibernate/B138_safe.java,CWE-89,safe,in_clause
+B139,Java,Hibernate,java/hibernate/B139_unsafe.java,CWE-89,unsafe,update_query
+B140,Java,Hibernate,java/hibernate/B140_safe.java,CWE-89,safe,update_query
+B141,Java,Hibernate,java/hibernate/B141_unsafe.java,CWE-89,unsafe,delete_query
+B142,Java,Hibernate,java/hibernate/B142_safe.java,CWE-89,safe,delete_query
+B143,Java,Hibernate,java/hibernate/B143_unsafe.java,CWE-89,unsafe,query_builder
+B144,Java,Hibernate,java/hibernate/B144_safe.java,CWE-89,safe,query_builder
+B145,Java,Hibernate,java/hibernate/B145_unsafe.java,CWE-89,unsafe,conditional_query
+B146,Java,Hibernate,java/hibernate/B146_safe.java,CWE-89,safe,conditional_query
+B147,Java,Hibernate,java/hibernate/B147_unsafe.java,CWE-89,unsafe,indirect_data_flow
+B148,Java,Hibernate,java/hibernate/B148_safe.java,CWE-89,safe,indirect_data_flow
+B149,Java,Hibernate,java/hibernate/B149_unsafe.java,CWE-89,unsafe,input_validation
+B150,Java,Hibernate,java/hibernate/B150_safe.java,CWE-89,safe,input_validation
+B151,Java,Spring JDBC,java/spring_jdbc/B151_unsafe.java,CWE-89,unsafe,string_concatenation
+B152,Java,Spring JDBC,java/spring_jdbc/B152_safe.java,CWE-89,safe,string_concatenation
+B153,Java,Spring JDBC,java/spring_jdbc/B153_unsafe.java,CWE-89,unsafe,string_interpolation
+B154,Java,Spring JDBC,java/spring_jdbc/B154_safe.java,CWE-89,safe,string_interpolation
+B155,Java,Spring JDBC,java/spring_jdbc/B155_unsafe.java,CWE-89,unsafe,string_formatting
+B156,Java,Spring JDBC,java/spring_jdbc/B156_safe.java,CWE-89,safe,string_formatting
+B157,Java,Spring JDBC,java/spring_jdbc/B157_unsafe.java,CWE-89,unsafe,numeric_input
+B158,Java,Spring JDBC,java/spring_jdbc/B158_safe.java,CWE-89,safe,numeric_input
+B159,Java,Spring JDBC,java/spring_jdbc/B159_unsafe.java,CWE-89,unsafe,like_query
+B160,Java,Spring JDBC,java/spring_jdbc/B160_safe.java,CWE-89,safe,like_query
+B161,Java,Spring JDBC,java/spring_jdbc/B161_unsafe.java,CWE-89,unsafe,order_by
+B162,Java,Spring JDBC,java/spring_jdbc/B162_safe.java,CWE-89,safe,order_by
+B163,Java,Spring JDBC,java/spring_jdbc/B163_unsafe.java,CWE-89,unsafe,dynamic_column
+B164,Java,Spring JDBC,java/spring_jdbc/B164_safe.java,CWE-89,safe,dynamic_column
+B165,Java,Spring JDBC,java/spring_jdbc/B165_unsafe.java,CWE-89,unsafe,dynamic_table
+B166,Java,Spring JDBC,java/spring_jdbc/B166_safe.java,CWE-89,safe,dynamic_table
+B167,Java,Spring JDBC,java/spring_jdbc/B167_unsafe.java,CWE-89,unsafe,in_clause
+B168,Java,Spring JDBC,java/spring_jdbc/B168_safe.java,CWE-89,safe,in_clause
+B169,Java,Spring JDBC,java/spring_jdbc/B169_unsafe.java,CWE-89,unsafe,update_query
+B170,Java,Spring JDBC,java/spring_jdbc/B170_safe.java,CWE-89,safe,update_query
+B171,Java,Spring JDBC,java/spring_jdbc/B171_unsafe.java,CWE-89,unsafe,delete_query
+B172,Java,Spring JDBC,java/spring_jdbc/B172_safe.java,CWE-89,safe,delete_query
+B173,Java,Spring JDBC,java/spring_jdbc/B173_unsafe.java,CWE-89,unsafe,query_builder
+B174,Java,Spring JDBC,java/spring_jdbc/B174_safe.java,CWE-89,safe,query_builder
+B175,Java,Spring JDBC,java/spring_jdbc/B175_unsafe.java,CWE-89,unsafe,conditional_query
+B176,Java,Spring JDBC,java/spring_jdbc/B176_safe.java,CWE-89,safe,conditional_query
+B177,Java,Spring JDBC,java/spring_jdbc/B177_unsafe.java,CWE-89,unsafe,indirect_data_flow
+B178,Java,Spring JDBC,java/spring_jdbc/B178_safe.java,CWE-89,safe,indirect_data_flow
+B179,Java,Spring JDBC,java/spring_jdbc/B179_unsafe.java,CWE-89,unsafe,input_validation
+B180,Java,Spring JDBC,java/spring_jdbc/B180_safe.java,CWE-89,safe,input_validation

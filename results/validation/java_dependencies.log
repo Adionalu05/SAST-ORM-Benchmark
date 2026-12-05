@@ -1,0 +1,41 @@
+[[1;34mINFO[m] Scanning for projects...
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/maven/plugins/maven-metadata.xml
+[90mDownloading from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/codehaus/mojo/maven-metadata.xml
+Progress (1): 4.1 kBProgress (2): 4.1 kB | 4.1 kBProgress (2): 4.1 kB | 8.2 kBProgress (2): 8.2 kB | 8.2 kBProgress (2): 8.2 kB | 10 kB Progress (2): 12 kB | 10 kB Progress (2): 16 kB | 10 kBProgress (2): 20 kB | 10 kB                           Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/codehaus/mojo/maven-metadata.xml[90m (20 kB at 15 kB/s)[0m
+Downloaded[90m from [0mcentral[90m: https://repo.maven.apache.org/maven2/[0morg/apache/maven/plugins/maven-metadata.xml[90m (10 kB at 7.3 kB/s)[0m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------< [0;36mresearch.sast:orm-benchmark-pilot[0;1m >------------------[m
+[[1;34mINFO[m] [1mBuilding orm-benchmark-pilot 1.0.0[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mdependency:3.7.0:copy-dependencies[m [1m(default-cli)[m @ [36morm-benchmark-pilot[0;1m ---[m
+[[1;34mINFO[m] Copying artifact 'org.hibernate.orm:hibernate-core:jar:6.6.13.Final:compile' (/home/adiona/.m2/repository/org/hibernate/orm/hibernate-core/6.6.13.Final/hibernate-core-6.6.13.Final.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/hibernate-core-6.6.13.Final.jar
+[[1;34mINFO[m] Copying artifact 'jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile' (/home/adiona/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jakarta.persistence-api-3.1.0.jar
+[[1;34mINFO[m] Copying artifact 'jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile' (/home/adiona/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jakarta.transaction-api-2.0.1.jar
+[[1;34mINFO[m] Copying artifact 'org.jboss.logging:jboss-logging:jar:3.5.0.Final:runtime' (/home/adiona/.m2/repository/org/jboss/logging/jboss-logging/3.5.0.Final/jboss-logging-3.5.0.Final.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jboss-logging-3.5.0.Final.jar
+[[1;34mINFO[m] Copying artifact 'org.hibernate.common:hibernate-commons-annotations:jar:7.0.3.Final:runtime' (/home/adiona/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/hibernate-commons-annotations-7.0.3.Final.jar
+[[1;34mINFO[m] Copying artifact 'io.smallrye:jandex:jar:3.2.0:runtime' (/home/adiona/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jandex-3.2.0.jar
+[[1;34mINFO[m] Copying artifact 'com.fasterxml:classmate:jar:1.5.1:runtime' (/home/adiona/.m2/repository/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/classmate-1.5.1.jar
+[[1;34mINFO[m] Copying artifact 'net.bytebuddy:byte-buddy:jar:1.15.11:runtime' (/home/adiona/.m2/repository/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/byte-buddy-1.15.11.jar
+[[1;34mINFO[m] Copying artifact 'jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.0:runtime' (/home/adiona/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.0/jakarta.xml.bind-api-4.0.0.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jakarta.xml.bind-api-4.0.0.jar
+[[1;34mINFO[m] Copying artifact 'jakarta.activation:jakarta.activation-api:jar:2.1.0:runtime' (/home/adiona/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.0/jakarta.activation-api-2.1.0.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jakarta.activation-api-2.1.0.jar
+[[1;34mINFO[m] Copying artifact 'org.glassfish.jaxb:jaxb-runtime:jar:4.0.2:runtime' (/home/adiona/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.2/jaxb-runtime-4.0.2.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jaxb-runtime-4.0.2.jar
+[[1;34mINFO[m] Copying artifact 'org.glassfish.jaxb:jaxb-core:jar:4.0.2:runtime' (/home/adiona/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.2/jaxb-core-4.0.2.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jaxb-core-4.0.2.jar
+[[1;34mINFO[m] Copying artifact 'org.eclipse.angus:angus-activation:jar:2.0.0:runtime' (/home/adiona/.m2/repository/org/eclipse/angus/angus-activation/2.0.0/angus-activation-2.0.0.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/angus-activation-2.0.0.jar
+[[1;34mINFO[m] Copying artifact 'org.glassfish.jaxb:txw2:jar:4.0.2:runtime' (/home/adiona/.m2/repository/org/glassfish/jaxb/txw2/4.0.2/txw2-4.0.2.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/txw2-4.0.2.jar
+[[1;34mINFO[m] Copying artifact 'com.sun.istack:istack-commons-runtime:jar:4.1.1:runtime' (/home/adiona/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.1/istack-commons-runtime-4.1.1.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/istack-commons-runtime-4.1.1.jar
+[[1;34mINFO[m] Copying artifact 'jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime' (/home/adiona/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jakarta.inject-api-2.0.1.jar
+[[1;34mINFO[m] Copying artifact 'org.antlr:antlr4-runtime:jar:4.13.0:runtime' (/home/adiona/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/antlr4-runtime-4.13.0.jar
+[[1;34mINFO[m] Copying artifact 'org.springframework:spring-jdbc:jar:6.2.5:compile' (/home/adiona/.m2/repository/org/springframework/spring-jdbc/6.2.5/spring-jdbc-6.2.5.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/spring-jdbc-6.2.5.jar
+[[1;34mINFO[m] Copying artifact 'org.springframework:spring-beans:jar:6.2.5:compile' (/home/adiona/.m2/repository/org/springframework/spring-beans/6.2.5/spring-beans-6.2.5.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/spring-beans-6.2.5.jar
+[[1;34mINFO[m] Copying artifact 'org.springframework:spring-core:jar:6.2.5:compile' (/home/adiona/.m2/repository/org/springframework/spring-core/6.2.5/spring-core-6.2.5.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/spring-core-6.2.5.jar
+[[1;34mINFO[m] Copying artifact 'org.springframework:spring-jcl:jar:6.2.5:compile' (/home/adiona/.m2/repository/org/springframework/spring-jcl/6.2.5/spring-jcl-6.2.5.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/spring-jcl-6.2.5.jar
+[[1;34mINFO[m] Copying artifact 'org.springframework:spring-tx:jar:6.2.5:compile' (/home/adiona/.m2/repository/org/springframework/spring-tx/6.2.5/spring-tx-6.2.5.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/spring-tx-6.2.5.jar
+[[1;34mINFO[m] Copying artifact 'jakarta.servlet:jakarta.servlet-api:jar:6.0.0:compile' (/home/adiona/.m2/repository/jakarta/servlet/jakarta.servlet-api/6.0.0/jakarta.servlet-api-6.0.0.jar) to /home/adiona/SAST-ORM-Benchmark/benchmark/target/dependency/jakarta.servlet-api-6.0.0.jar
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  5.532 s
+[[1;34mINFO[m] Finished at: 2026-11-29T19:55:18+01:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m

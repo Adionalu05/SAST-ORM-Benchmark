@@ -1,0 +1,4 @@
+20:24:42.466 INFO  Scanner configuration file: /opt/sonar-scanner/conf/sonar-scanner.properties
+20:24:42.473 INFO  Project root configuration file: NONE
+20:24:42.501 INFO  SonarScanner CLI 8.5.0.16571
+20:24:42.517 INFO  Linux 6.6.87.2-microsoft-standard-WSL2 amd64

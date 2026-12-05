@@ -1,0 +1,19 @@
+=== JOERN CPG COVERAGE ===
+
+Language: python
+Expected files: 60
+Covered files: 60
+Missing files: 0
+
+Language: javascript
+Expected files: 60
+Covered files: 60
+Missing files: 0
+
+Language: java
+Expected files: 60
+Covered files: 60
+Missing files: 0
+
+Total covered: 180 / 180
+CPG COVERAGE VALIDATION: PASSED

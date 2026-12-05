@@ -1,0 +1,39 @@
+=== FULL BENCHMARK VALIDATION ===
+Total cases: 180
+Unique IDs: 180
+Registered files: 180
+Unique source hashes: 180
+
+Languages:
+  Python: 60
+  JavaScript: 60
+  Java: 60
+
+Frameworks:
+  Django: 30
+  SQLAlchemy: 30
+  Sequelize: 30
+  Knex.js: 30
+  Hibernate: 30
+  Spring JDBC: 30
+
+Ground Truth:
+  unsafe: 90
+  safe: 90
+
+Framework-label distribution:
+  Django - unsafe: 15
+  Django - safe: 15
+  SQLAlchemy - unsafe: 15
+  SQLAlchemy - safe: 15
+  Sequelize - unsafe: 15
+  Sequelize - safe: 15
+  Knex.js - unsafe: 15
+  Knex.js - safe: 15
+  Hibernate - unsafe: 15
+  Hibernate - safe: 15
+  Spring JDBC - unsafe: 15
+  Spring JDBC - safe: 15
+
+Total errors: 0
+VALIDATION PASSED

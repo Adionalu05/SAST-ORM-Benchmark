@@ -1,0 +1,181 @@
+case_id,language,framework,expected_label,predicted_label,result
+B001,Python,Django,unsafe,unsafe,TP
+B002,Python,Django,safe,unsafe,FP
+B003,Python,Django,unsafe,unsafe,TP
+B004,Python,Django,safe,safe,TN
+B005,Python,Django,unsafe,unsafe,TP
+B006,Python,Django,safe,safe,TN
+B007,Python,Django,unsafe,unsafe,TP
+B008,Python,Django,safe,safe,TN
+B009,Python,Django,unsafe,unsafe,TP
+B010,Python,Django,safe,safe,TN
+B011,Python,Django,unsafe,safe,FN
+B012,Python,Django,safe,safe,TN
+B013,Python,Django,unsafe,unsafe,TP
+B014,Python,Django,safe,unsafe,FP
+B015,Python,Django,unsafe,unsafe,TP
+B016,Python,Django,safe,unsafe,FP
+B017,Python,Django,unsafe,unsafe,TP
+B018,Python,Django,safe,unsafe,FP
+B019,Python,Django,unsafe,unsafe,TP
+B020,Python,Django,safe,safe,TN
+B021,Python,Django,unsafe,unsafe,TP
+B022,Python,Django,safe,unsafe,FP
+B023,Python,Django,unsafe,unsafe,TP
+B024,Python,Django,safe,unsafe,FP
+B025,Python,Django,unsafe,unsafe,TP
+B026,Python,Django,safe,safe,TN
+B027,Python,Django,unsafe,unsafe,TP
+B028,Python,Django,safe,unsafe,FP
+B029,Python,Django,unsafe,unsafe,TP
+B030,Python,Django,safe,unsafe,FP
+B031,Python,SQLAlchemy,unsafe,unsafe,TP
+B032,Python,SQLAlchemy,safe,safe,TN
+B033,Python,SQLAlchemy,unsafe,unsafe,TP
+B034,Python,SQLAlchemy,safe,safe,TN
+B035,Python,SQLAlchemy,unsafe,unsafe,TP
+B036,Python,SQLAlchemy,safe,safe,TN
+B037,Python,SQLAlchemy,unsafe,safe,FN
+B038,Python,SQLAlchemy,safe,safe,TN
+B039,Python,SQLAlchemy,unsafe,unsafe,TP
+B040,Python,SQLAlchemy,safe,safe,TN
+B041,Python,SQLAlchemy,unsafe,unsafe,TP
+B042,Python,SQLAlchemy,safe,safe,TN
+B043,Python,SQLAlchemy,unsafe,unsafe,TP
+B044,Python,SQLAlchemy,safe,safe,TN
+B045,Python,SQLAlchemy,unsafe,unsafe,TP
+B046,Python,SQLAlchemy,safe,unsafe,FP
+B047,Python,SQLAlchemy,unsafe,unsafe,TP
+B048,Python,SQLAlchemy,safe,safe,TN
+B049,Python,SQLAlchemy,unsafe,unsafe,TP
+B050,Python,SQLAlchemy,safe,safe,TN
+B051,Python,SQLAlchemy,unsafe,unsafe,TP
+B052,Python,SQLAlchemy,safe,safe,TN
+B053,Python,SQLAlchemy,unsafe,unsafe,TP
+B054,Python,SQLAlchemy,safe,safe,TN
+B055,Python,SQLAlchemy,unsafe,unsafe,TP
+B056,Python,SQLAlchemy,safe,safe,TN
+B057,Python,SQLAlchemy,unsafe,safe,FN
+B058,Python,SQLAlchemy,safe,safe,TN
+B059,Python,SQLAlchemy,unsafe,unsafe,TP
+B060,Python,SQLAlchemy,safe,unsafe,FP
+B061,JavaScript,Sequelize,unsafe,unsafe,TP
+B062,JavaScript,Sequelize,safe,safe,TN
+B063,JavaScript,Sequelize,unsafe,unsafe,TP
+B064,JavaScript,Sequelize,safe,safe,TN
+B065,JavaScript,Sequelize,unsafe,safe,FN
+B066,JavaScript,Sequelize,safe,safe,TN
+B067,JavaScript,Sequelize,unsafe,unsafe,TP
+B068,JavaScript,Sequelize,safe,safe,TN
+B069,JavaScript,Sequelize,unsafe,unsafe,TP
+B070,JavaScript,Sequelize,safe,safe,TN
+B071,JavaScript,Sequelize,unsafe,unsafe,TP
+B072,JavaScript,Sequelize,safe,unsafe,FP
+B073,JavaScript,Sequelize,unsafe,unsafe,TP
+B074,JavaScript,Sequelize,safe,unsafe,FP
+B075,JavaScript,Sequelize,unsafe,unsafe,TP
+B076,JavaScript,Sequelize,safe,unsafe,FP
+B077,JavaScript,Sequelize,unsafe,unsafe,TP
+B078,JavaScript,Sequelize,safe,safe,TN
+B079,JavaScript,Sequelize,unsafe,unsafe,TP
+B080,JavaScript,Sequelize,safe,safe,TN
+B081,JavaScript,Sequelize,unsafe,unsafe,TP
+B082,JavaScript,Sequelize,safe,safe,TN
+B083,JavaScript,Sequelize,unsafe,safe,FN
+B084,JavaScript,Sequelize,safe,safe,TN
+B085,JavaScript,Sequelize,unsafe,unsafe,TP
+B086,JavaScript,Sequelize,safe,safe,TN
+B087,JavaScript,Sequelize,unsafe,unsafe,TP
+B088,JavaScript,Sequelize,safe,unsafe,FP
+B089,JavaScript,Sequelize,unsafe,unsafe,TP
+B090,JavaScript,Sequelize,safe,unsafe,FP
+B091,JavaScript,Knex.js,unsafe,safe,FN
+B092,JavaScript,Knex.js,safe,safe,TN
+B093,JavaScript,Knex.js,unsafe,safe,FN
+B094,JavaScript,Knex.js,safe,safe,TN
+B095,JavaScript,Knex.js,unsafe,safe,FN
+B096,JavaScript,Knex.js,safe,safe,TN
+B097,JavaScript,Knex.js,unsafe,safe,FN
+B098,JavaScript,Knex.js,safe,safe,TN
+B099,JavaScript,Knex.js,unsafe,safe,FN
+B100,JavaScript,Knex.js,safe,safe,TN
+B101,JavaScript,Knex.js,unsafe,safe,FN
+B102,JavaScript,Knex.js,safe,safe,TN
+B103,JavaScript,Knex.js,unsafe,safe,FN
+B104,JavaScript,Knex.js,safe,safe,TN
+B105,JavaScript,Knex.js,unsafe,safe,FN
+B106,JavaScript,Knex.js,safe,safe,TN
+B107,JavaScript,Knex.js,unsafe,safe,FN
+B108,JavaScript,Knex.js,safe,safe,TN
+B109,JavaScript,Knex.js,unsafe,safe,FN
+B110,JavaScript,Knex.js,safe,safe,TN
+B111,JavaScript,Knex.js,unsafe,safe,FN
+B112,JavaScript,Knex.js,safe,safe,TN
+B113,JavaScript,Knex.js,unsafe,safe,FN
+B114,JavaScript,Knex.js,safe,safe,TN
+B115,JavaScript,Knex.js,unsafe,safe,FN
+B116,JavaScript,Knex.js,safe,safe,TN
+B117,JavaScript,Knex.js,unsafe,safe,FN
+B118,JavaScript,Knex.js,safe,safe,TN
+B119,JavaScript,Knex.js,unsafe,safe,FN
+B120,JavaScript,Knex.js,safe,safe,TN
+B121,Java,Hibernate,unsafe,safe,FN
+B122,Java,Hibernate,safe,safe,TN
+B123,Java,Hibernate,unsafe,safe,FN
+B124,Java,Hibernate,safe,safe,TN
+B125,Java,Hibernate,unsafe,safe,FN
+B126,Java,Hibernate,safe,safe,TN
+B127,Java,Hibernate,unsafe,safe,FN
+B128,Java,Hibernate,safe,safe,TN
+B129,Java,Hibernate,unsafe,safe,FN
+B130,Java,Hibernate,safe,safe,TN
+B131,Java,Hibernate,unsafe,safe,FN
+B132,Java,Hibernate,safe,safe,TN
+B133,Java,Hibernate,unsafe,safe,FN
+B134,Java,Hibernate,safe,safe,TN
+B135,Java,Hibernate,unsafe,safe,FN
+B136,Java,Hibernate,safe,safe,TN
+B137,Java,Hibernate,unsafe,safe,FN
+B138,Java,Hibernate,safe,safe,TN
+B139,Java,Hibernate,unsafe,safe,FN
+B140,Java,Hibernate,safe,safe,TN
+B141,Java,Hibernate,unsafe,safe,FN
+B142,Java,Hibernate,safe,safe,TN
+B143,Java,Hibernate,unsafe,unsafe,TP
+B144,Java,Hibernate,safe,safe,TN
+B145,Java,Hibernate,unsafe,safe,FN
+B146,Java,Hibernate,safe,safe,TN
+B147,Java,Hibernate,unsafe,safe,FN
+B148,Java,Hibernate,safe,safe,TN
+B149,Java,Hibernate,unsafe,safe,FN
+B150,Java,Hibernate,safe,safe,TN
+B151,Java,Spring JDBC,unsafe,unsafe,TP
+B152,Java,Spring JDBC,safe,safe,TN
+B153,Java,Spring JDBC,unsafe,safe,FN
+B154,Java,Spring JDBC,safe,safe,TN
+B155,Java,Spring JDBC,unsafe,safe,FN
+B156,Java,Spring JDBC,safe,safe,TN
+B157,Java,Spring JDBC,unsafe,safe,FN
+B158,Java,Spring JDBC,safe,safe,TN
+B159,Java,Spring JDBC,unsafe,unsafe,TP
+B160,Java,Spring JDBC,safe,safe,TN
+B161,Java,Spring JDBC,unsafe,safe,FN
+B162,Java,Spring JDBC,safe,safe,TN
+B163,Java,Spring JDBC,unsafe,safe,FN
+B164,Java,Spring JDBC,safe,safe,TN
+B165,Java,Spring JDBC,unsafe,safe,FN
+B166,Java,Spring JDBC,safe,safe,TN
+B167,Java,Spring JDBC,unsafe,safe,FN
+B168,Java,Spring JDBC,safe,safe,TN
+B169,Java,Spring JDBC,unsafe,safe,FN
+B170,Java,Spring JDBC,safe,safe,TN
+B171,Java,Spring JDBC,unsafe,safe,FN
+B172,Java,Spring JDBC,safe,safe,TN
+B173,Java,Spring JDBC,unsafe,safe,FN
+B174,Java,Spring JDBC,safe,safe,TN
+B175,Java,Spring JDBC,unsafe,safe,FN
+B176,Java,Spring JDBC,safe,safe,TN
+B177,Java,Spring JDBC,unsafe,safe,FN
+B178,Java,Spring JDBC,safe,safe,TN
+B179,Java,Spring JDBC,unsafe,safe,FN
+B180,Java,Spring JDBC,safe,safe,TN

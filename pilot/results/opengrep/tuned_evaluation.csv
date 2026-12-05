@@ -1,0 +1,13 @@
+case_id,language,framework,ground_truth,prediction,classification
+P001,Python,Django,unsafe,unsafe,TP
+P002,Python,Django,safe,safe,TN
+P003,Python,SQLAlchemy,unsafe,unsafe,TP
+P004,Python,SQLAlchemy,safe,safe,TN
+P005,JavaScript,Sequelize,unsafe,unsafe,TP
+P006,JavaScript,Sequelize,safe,safe,TN
+P007,JavaScript,Knex.js,unsafe,unsafe,TP
+P008,JavaScript,Knex.js,safe,safe,TN
+P009,Java,Hibernate,unsafe,unsafe,TP
+P010,Java,Hibernate,safe,safe,TN
+P011,Java,Spring JDBC,unsafe,unsafe,TP
+P012,Java,Spring JDBC,safe,safe,TN

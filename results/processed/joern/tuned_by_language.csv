@@ -1,0 +1,4 @@
+language,total_cases,TP,TN,FP,FN,precision,recall,f1_score,accuracy
+Java,60,16,21,9,14,0.64,0.533333,0.581818,0.616667
+JavaScript,60,8,29,1,22,0.888889,0.266667,0.410256,0.616667
+Python,60,4,30,0,26,1.0,0.133333,0.235294,0.566667

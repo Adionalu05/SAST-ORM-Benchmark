@@ -1,0 +1,34 @@
+=== RQ3 STRATIFIED SAMPLE ===
+Random seed: 42
+Error population: 529
+Expected strata: 48
+Non-empty strata: 43
+Empty strata: 5
+Selected observations: 43
+Unique source cases: 34
+
+Distribution by tool:
+Semgrep 11
+Opengrep 11
+SonarQube 10
+Joern 11
+
+Distribution by error type:
+FP 19
+FN 24
+
+Distribution by language:
+Python 15
+JavaScript 14
+Java 14
+
+Empty strata:
+Semgrep | default | FP | Java
+Opengrep | default | FP | Java
+SonarQube | default | FP | JavaScript
+SonarQube | tuned | FP | JavaScript
+Joern | tuned | FP | Python
+
+Source file validation: PASSED
+STRATIFIED SAMPLE SELECTION: PASSED
+Saved: /home/adiona/SAST-ORM-Benchmark/tables/rq3_stratified_sample.csv

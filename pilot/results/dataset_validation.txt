@@ -1,0 +1,23 @@
+=== PILOT DATASET VALIDATION ===
+Total cases: 12
+Unique IDs: 12
+
+Languages:
+  Python: 4
+  JavaScript: 4
+  Java: 4
+
+Frameworks:
+  Django: 2
+  SQLAlchemy: 2
+  Sequelize: 2
+  Knex.js: 2
+  Hibernate: 2
+  Spring JDBC: 2
+
+Ground Truth:
+  unsafe: 6
+  safe: 6
+
+Total errors: 0
+VALIDATION PASSED

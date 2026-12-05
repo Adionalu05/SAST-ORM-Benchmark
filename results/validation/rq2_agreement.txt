@@ -1,0 +1,21 @@
+
+=== DEFAULT AGREEMENT ===
+Semgrep    vs Opengrep   Agreement=100.00% Kappa=1.0 Jaccard=1.0 Disagreements=0
+Semgrep    vs SonarQube  Agreement=65.56% Kappa=0.078 Jaccard=0.1507 Disagreements=62
+Semgrep    vs Joern      Agreement=63.89% Kappa=0.2918 Jaccard=0.4037 Disagreements=65
+Opengrep   vs SonarQube  Agreement=65.56% Kappa=0.078 Jaccard=0.1507 Disagreements=62
+Opengrep   vs Joern      Agreement=63.89% Kappa=0.2918 Jaccard=0.4037 Disagreements=65
+SonarQube  vs Joern      Agreement=50.56% Kappa=0.0487 Jaccard=0.1524 Disagreements=89
+
+=== TUNED AGREEMENT ===
+Semgrep    vs Opengrep   Agreement=100.00% Kappa=1.0 Jaccard=1.0 Disagreements=0
+Semgrep    vs SonarQube  Agreement=63.89% Kappa=-0.2097 Jaccard=0.0 Disagreements=65
+Semgrep    vs Joern      Agreement=75.00% Kappa=0.2566 Jaccard=0.2623 Disagreements=45
+Opengrep   vs SonarQube  Agreement=63.89% Kappa=-0.2097 Jaccard=0.0 Disagreements=65
+Opengrep   vs Joern      Agreement=75.00% Kappa=0.2566 Jaccard=0.2623 Disagreements=45
+SonarQube  vs Joern      Agreement=77.78% Kappa=0.2456 Jaccard=0.2308 Disagreements=40
+
+Total pairwise comparisons: 12
+Case alignment: PASSED
+AGREEMENT ANALYSIS: PASSED
+Saved: /home/adiona/SAST-ORM-Benchmark/tables/rq2_pairwise_agreement.csv

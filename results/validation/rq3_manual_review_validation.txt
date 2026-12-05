@@ -1,0 +1,27 @@
+=== RQ3 MANUAL REVIEW VALIDATION ===
+Original observations: 43
+Reviewed observations: 43
+Unique source cases: 34
+False positives: 19
+False negatives: 24
+
+Root cause distribution:
+allowlist: 12
+api_coverage_candidate: 6
+missing_framework_rule: 5
+binding_model: 3
+construction_filter: 3
+sink_coverage_candidate: 2
+missing_source: 2
+numeric_validation: 2
+string_transformation_candidate: 2
+placeholder_model: 2
+missing_sink: 2
+interprocedural_flow: 1
+conditional_flow_candidate: 1
+
+Sample consistency: PASSED
+Review completeness: PASSED
+Classification consistency: PASSED
+MANUAL REVIEW VALIDATION: PASSED
+Catalogue saved: /home/adiona/SAST-ORM-Benchmark/tables/rq3_root_cause_catalogue.csv

@@ -1,0 +1,1 @@
+9c76333af7c9555a45560d8398cf5fa03432d8f86ca4e458eac3686599fd8f1b  configs/default/semgrep-default.yaml

@@ -1,0 +1,10 @@
+language,profile,active_rules,is_default
+Python,Sonar way core,232,true
+Python,Sonar way extended,266,false
+Python,Sonar way comprehensive,407,false
+JavaScript,Sonar way core,200,true
+JavaScript,Sonar way extended,252,false
+JavaScript,Sonar way comprehensive,425,false
+Java,Sonar way core,263,true
+Java,Sonar way extended,326,false
+Java,Sonar way comprehensive,608,false

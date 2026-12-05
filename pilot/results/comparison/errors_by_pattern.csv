@@ -1,0 +1,9 @@
+Mode,Pattern,Error,Count
+default,bound_parameters,FP,1
+default,parameterized_query,FP,5
+default,string_concatenation,FN,3
+default,string_interpolation,FN,2
+default,template_interpolation,FN,4
+tuned,string_concatenation,FN,1
+tuned,string_interpolation,FN,2
+tuned,template_interpolation,FN,2

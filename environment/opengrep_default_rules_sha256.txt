@@ -1,0 +1,1 @@
+661901b6a9e892cdd7e03a75fcb8730d06c471fa720bb569bc39ef4d4a7bac8b  configs/default/opengrep-default.yaml

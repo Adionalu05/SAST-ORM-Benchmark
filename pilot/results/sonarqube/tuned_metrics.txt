@@ -1,0 +1,18 @@
+=== SONARQUBE TUNED EVALUATION ===
+Total cases: 12
+Total findings: 11
+SQL-related findings: 1
+
+Confusion Matrix:
+TP: 1
+TN: 6
+FP: 0
+FN: 5
+
+Performance Metrics:
+Precision: 100.00%
+Recall: 16.67%
+F1-score: 28.57%
+Accuracy: 58.33%
+
+Evaluation saved successfully.

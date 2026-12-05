@@ -1,0 +1,65 @@
+=== RQ3 ERROR AND PATTERN ANALYSIS ===
+Total predictions: 1440
+Total errors: 529
+False Positives: 94
+False Negatives: 435
+Pattern groups: 720
+Case-mode groups: 360
+
+=== DEFAULT ===
+Missed by all tools: 7
+Falsely reported by all tools: 0
+
+Missed patterns:
+B011 Django dynamic_where
+B037 SQLAlchemy positional_parameters
+B083 Sequelize query_builder
+B101 Knex.js order_by
+B109 Knex.js update_query
+B111 Knex.js delete_query
+B113 Knex.js query_builder
+
+False alarm patterns:
+
+=== TUNED ===
+Missed by all tools: 32
+Falsely reported by all tools: 0
+
+Missed patterns:
+B011 Django dynamic_where
+B021 Django in_clause
+B031 SQLAlchemy string_concatenation
+B035 SQLAlchemy string_formatting
+B037 SQLAlchemy positional_parameters
+B039 SQLAlchemy named_parameters
+B041 SQLAlchemy dynamic_where
+B043 SQLAlchemy dynamic_order_by
+B047 SQLAlchemy dynamic_column_name
+B051 SQLAlchemy in_clause
+B053 SQLAlchemy query_builder
+B055 SQLAlchemy conditional_query
+B057 SQLAlchemy indirect_data_flow
+B059 SQLAlchemy input_validation
+B061 Sequelize string_concatenation
+B065 Sequelize string_formatting
+B067 Sequelize numeric_input
+B071 Sequelize order_by
+B075 Sequelize dynamic_table
+B079 Sequelize update_query
+B081 Sequelize delete_query
+B083 Sequelize query_builder
+B085 Sequelize conditional_query
+B087 Sequelize indirect_data_flow
+B089 Sequelize input_validation
+B095 Knex.js string_formatting
+B101 Knex.js order_by
+B109 Knex.js update_query
+B111 Knex.js delete_query
+B113 Knex.js query_builder
+B173 Spring JDBC query_builder
+B177 Spring JDBC indirect_data_flow
+
+False alarm patterns:
+
+ERROR AND PATTERN ANALYSIS: PASSED
+Results saved successfully.

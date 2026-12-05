@@ -1,0 +1,17 @@
+=== JOERN FULL BENCHMARK - TUNED ===
+
+Total cases: 180
+Covered files: 180
+Unique detected files: 38
+
+Confusion Matrix:
+TP: 28
+TN: 80
+FP: 10
+FN: 62
+
+Performance Metrics:
+Precision: 73.68%
+Recall: 31.11%
+F1-score: 43.75%
+Accuracy: 60.00%

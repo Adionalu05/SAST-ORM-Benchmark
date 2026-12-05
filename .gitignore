@@ -1,0 +1,39 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Java build artifacts
+target/
+*.class
+
+# JavaScript dependencies
+node_modules/
+
+# SonarQube temporary files
+.sonar/
+.scannerwork/
+
+# Joern generated workspace
+/workspace/
+*.cpg
+cpg.bin
+cpg.bin.tmp
+cpg.bin.zip
+
+# Credentials and secrets
+.env
+.env.*
+*.token
+*.key
+*.pem
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

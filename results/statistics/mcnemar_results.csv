@@ -1,0 +1,17 @@
+Group,Configuration_A,Configuration_B,Total,Both_correct,Only_A_correct,Only_B_correct,Both_wrong,Accuracy_difference_pp,P_value,Adjusted_P_value,Significant
+default,semgrep_default,opengrep_default,180,118,0,0,62,0.0,1.0,1.0,False
+default,semgrep_default,sonarqube_default,180,80,38,24,38,7.7778,0.09795444051950736,1.0,False
+default,semgrep_default,joern_default,180,95,23,42,20,-10.5556,0.024811974571552153,0.34736764400173015,False
+default,opengrep_default,sonarqube_default,180,80,38,24,38,7.7778,0.09795444051950736,1.0,False
+default,opengrep_default,joern_default,180,95,23,42,20,-10.5556,0.024811974571552153,0.34736764400173015,False
+default,sonarqube_default,joern_default,180,76,28,61,15,-18.3333,0.0006102590502807983,0.009153885754211975,True
+tuned,semgrep_tuned,opengrep_tuned,180,111,0,0,69,0.0,1.0,1.0,False
+tuned,semgrep_tuned,sonarqube_tuned,180,75,36,29,40,3.8889,0.45702078541058977,1.0,False
+tuned,semgrep_tuned,joern_tuned,180,87,24,21,48,1.6667,0.765991824244793,1.0,False
+tuned,opengrep_tuned,sonarqube_tuned,180,75,36,29,40,3.8889,0.45702078541058977,1.0,False
+tuned,opengrep_tuned,joern_tuned,180,87,24,21,48,1.6667,0.765991824244793,1.0,False
+tuned,sonarqube_tuned,joern_tuned,180,86,18,22,54,-2.2222,0.6358280026288412,1.0,False
+default_vs_tuned,semgrep_default,semgrep_tuned,180,75,43,36,26,3.8889,0.499896876860327,1.0,False
+default_vs_tuned,opengrep_default,opengrep_tuned,180,75,43,36,26,3.8889,0.499896876860327,1.0,False
+default_vs_tuned,sonarqube_default,sonarqube_tuned,180,104,0,0,76,0.0,1.0,1.0,False
+default_vs_tuned,joern_default,joern_tuned,180,94,43,14,29,16.1111,0.0001538890224443423,0.002462224359109477,True

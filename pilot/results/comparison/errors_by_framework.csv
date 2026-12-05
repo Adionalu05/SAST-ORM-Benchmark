@@ -1,0 +1,15 @@
+Mode,Framework,Error,Count
+default,Django,FN,1
+default,Django,FP,3
+default,Hibernate,FN,3
+default,Knex.js,FN,3
+default,Knex.js,FP,1
+default,SQLAlchemy,FN,1
+default,Sequelize,FN,1
+default,Sequelize,FP,1
+default,Spring JDBC,FP,1
+tuned,Django,FN,1
+tuned,Hibernate,FN,1
+tuned,Knex.js,FN,1
+tuned,SQLAlchemy,FN,1
+tuned,Sequelize,FN,1

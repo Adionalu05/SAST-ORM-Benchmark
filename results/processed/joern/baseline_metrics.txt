@@ -1,0 +1,17 @@
+=== JOERN FULL BENCHMARK - BASELINE ===
+
+Total cases: 180
+Covered files: 180
+Unique detected files: 95
+
+Confusion Matrix:
+TP: 71
+TN: 66
+FP: 24
+FN: 19
+
+Performance Metrics:
+Precision: 74.74%
+Recall: 78.89%
+F1-score: 76.76%
+Accuracy: 76.11%

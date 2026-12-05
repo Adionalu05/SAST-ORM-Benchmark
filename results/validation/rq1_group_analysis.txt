@@ -1,0 +1,86 @@
+
+=== PERFORMANCE BY LANGUAGE ===
+Joern      baseline  Java            P=71.79% R=93.33% F1=81.16%
+Joern      baseline  JavaScript      P=76.67% R=76.67% F1=76.67%
+Joern      baseline  Python          P=76.92% R=66.67% F1=71.43%
+Joern      tuned     Java            P=64.00% R=53.33% F1=58.18%
+Joern      tuned     JavaScript      P=88.89% R=26.67% F1=41.03%
+Joern      tuned     Python          P=100.00% R=13.33% F1=23.53%
+Opengrep   default   Java            P=100.00% R=10.00% F1=18.18%
+Opengrep   default   JavaScript      P=72.22% R=43.33% F1=54.17%
+Opengrep   default   Python          P=72.97% R=90.00% F1=80.60%
+Opengrep   tuned     Java            P=77.78% R=46.67% F1=58.33%
+Opengrep   tuned     JavaScript      P=83.33% R=33.33% F1=47.62%
+Opengrep   tuned     Python          P=66.67% R=20.00% F1=30.77%
+Semgrep    default   Java            P=100.00% R=10.00% F1=18.18%
+Semgrep    default   JavaScript      P=72.22% R=43.33% F1=54.17%
+Semgrep    default   Python          P=72.97% R=90.00% F1=80.60%
+Semgrep    tuned     Java            P=77.78% R=46.67% F1=58.33%
+Semgrep    tuned     JavaScript      P=83.33% R=33.33% F1=47.62%
+Semgrep    tuned     Python          P=66.67% R=20.00% F1=30.77%
+SonarQube  default   Java            P=77.78% R=46.67% F1=58.33%
+SonarQube  default   JavaScript      P=0.00% R=0.00% F1=0.00%
+SonarQube  default   Python          P=75.00% R=20.00% F1=31.58%
+SonarQube  tuned     Java            P=77.78% R=46.67% F1=58.33%
+SonarQube  tuned     JavaScript      P=0.00% R=0.00% F1=0.00%
+SonarQube  tuned     Python          P=75.00% R=20.00% F1=31.58%
+
+Total groups: 24
+Group validation: PASSED
+Saved: rq1_performance_by_language.csv
+
+=== PERFORMANCE BY FRAMEWORK ===
+Joern      baseline  Django          P=63.64% R=46.67% F1=53.85%
+Joern      baseline  Hibernate       P=78.95% R=100.00% F1=88.24%
+Joern      baseline  Knex.js         P=84.62% R=73.33% F1=78.57%
+Joern      baseline  SQLAlchemy      P=86.67% R=86.67% F1=86.67%
+Joern      baseline  Sequelize       P=70.59% R=80.00% F1=75.00%
+Joern      baseline  Spring JDBC     P=65.00% R=86.67% F1=74.29%
+Joern      tuned     Django          P=100.00% R=6.67% F1=12.50%
+Joern      tuned     Hibernate       P=66.67% R=53.33% F1=59.26%
+Joern      tuned     Knex.js         P=100.00% R=26.67% F1=42.11%
+Joern      tuned     SQLAlchemy      P=100.00% R=20.00% F1=33.33%
+Joern      tuned     Sequelize       P=80.00% R=26.67% F1=40.00%
+Joern      tuned     Spring JDBC     P=61.54% R=53.33% F1=57.14%
+Opengrep   default   Django          P=63.64% R=93.33% F1=75.68%
+Opengrep   default   Hibernate       P=100.00% R=6.67% F1=12.50%
+Opengrep   default   Knex.js         P=0.00% R=0.00% F1=0.00%
+Opengrep   default   SQLAlchemy      P=86.67% R=86.67% F1=86.67%
+Opengrep   default   Sequelize       P=72.22% R=86.67% F1=78.79%
+Opengrep   default   Spring JDBC     P=100.00% R=13.33% F1=23.53%
+Opengrep   tuned     Django          P=66.67% R=40.00% F1=50.00%
+Opengrep   tuned     Hibernate       P=77.78% R=93.33% F1=84.85%
+Opengrep   tuned     Knex.js         P=83.33% R=66.67% F1=74.07%
+Opengrep   tuned     SQLAlchemy      P=0.00% R=0.00% F1=0.00%
+Opengrep   tuned     Sequelize       P=0.00% R=0.00% F1=0.00%
+Opengrep   tuned     Spring JDBC     P=0.00% R=0.00% F1=0.00%
+Semgrep    default   Django          P=63.64% R=93.33% F1=75.68%
+Semgrep    default   Hibernate       P=100.00% R=6.67% F1=12.50%
+Semgrep    default   Knex.js         P=0.00% R=0.00% F1=0.00%
+Semgrep    default   SQLAlchemy      P=86.67% R=86.67% F1=86.67%
+Semgrep    default   Sequelize       P=72.22% R=86.67% F1=78.79%
+Semgrep    default   Spring JDBC     P=100.00% R=13.33% F1=23.53%
+Semgrep    tuned     Django          P=66.67% R=40.00% F1=50.00%
+Semgrep    tuned     Hibernate       P=77.78% R=93.33% F1=84.85%
+Semgrep    tuned     Knex.js         P=83.33% R=66.67% F1=74.07%
+Semgrep    tuned     SQLAlchemy      P=0.00% R=0.00% F1=0.00%
+Semgrep    tuned     Sequelize       P=0.00% R=0.00% F1=0.00%
+Semgrep    tuned     Spring JDBC     P=0.00% R=0.00% F1=0.00%
+SonarQube  default   Django          P=75.00% R=40.00% F1=52.17%
+SonarQube  default   Hibernate       P=100.00% R=6.67% F1=12.50%
+SonarQube  default   Knex.js         P=0.00% R=0.00% F1=0.00%
+SonarQube  default   SQLAlchemy      P=0.00% R=0.00% F1=0.00%
+SonarQube  default   Sequelize       P=0.00% R=0.00% F1=0.00%
+SonarQube  default   Spring JDBC     P=76.47% R=86.67% F1=81.25%
+SonarQube  tuned     Django          P=75.00% R=40.00% F1=52.17%
+SonarQube  tuned     Hibernate       P=100.00% R=6.67% F1=12.50%
+SonarQube  tuned     Knex.js         P=0.00% R=0.00% F1=0.00%
+SonarQube  tuned     SQLAlchemy      P=0.00% R=0.00% F1=0.00%
+SonarQube  tuned     Sequelize       P=0.00% R=0.00% F1=0.00%
+SonarQube  tuned     Spring JDBC     P=76.47% R=86.67% F1=81.25%
+
+Total groups: 48
+Group validation: PASSED
+Saved: rq1_performance_by_framework.csv
+
+GROUP PERFORMANCE ANALYSIS: PASSED

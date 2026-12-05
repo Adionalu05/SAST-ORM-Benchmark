@@ -1,0 +1,13 @@
+executing /workspace/configs/tuned/joern/joern_tuned.sc with params=Map(cpgFile -> /workspace/workspace/benchmark-python-cpg.bin, language -> python, output -> /workspace/results/repetitions/joern/tuned_run2_python.txt)
+Creating project `benchmark-python-cpg.bin` for CPG at `/workspace/workspace/benchmark-python-cpg.bin`
+Creating working copy of CPG to be safe
+Loading base CPG from: /tmp/workspace/benchmark-python-cpg.bin/cpg.bin.tmp
+Overlay dataflowOss already exists - skipping
+The graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit
+Language: python
+Detected files: 4
+django/B003_unsafe.py
+sqlalchemy/B033_unsafe.py
+sqlalchemy/B045_unsafe.py
+sqlalchemy/B049_unsafe.py
+closing/saving project `benchmark-python-cpg.bin`

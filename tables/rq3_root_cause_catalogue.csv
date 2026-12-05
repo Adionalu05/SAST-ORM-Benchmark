@@ -1,0 +1,14 @@
+Root_Cause,Count,Percentage
+allowlist,12,27.91
+api_coverage_candidate,6,13.95
+missing_framework_rule,5,11.63
+binding_model,3,6.98
+construction_filter,3,6.98
+sink_coverage_candidate,2,4.65
+missing_source,2,4.65
+numeric_validation,2,4.65
+string_transformation_candidate,2,4.65
+placeholder_model,2,4.65
+missing_sink,2,4.65
+interprocedural_flow,1,2.33
+conditional_flow_candidate,1,2.33

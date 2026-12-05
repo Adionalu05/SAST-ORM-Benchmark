@@ -1,0 +1,155 @@
+08:29:04.078 INFO  Scanner configuration file: /opt/sonar-scanner/conf/sonar-scanner.properties
+08:29:04.085 INFO  Project root configuration file: /usr/src/sonar-project.properties
+08:29:04.115 INFO  SonarScanner CLI 8.5.0.16571
+08:29:04.129 INFO  Linux 6.6.87.2-microsoft-standard-WSL2 amd64
+08:29:06.157 INFO  Communicating with SonarQube Community Build 26.11.0.134175
+08:29:06.159 INFO  JRE provisioning: os[linux], arch[x86_64]
+08:29:10.411 INFO  Starting SonarScanner Engine...
+08:29:10.414 INFO  Java 21.0.13 Eclipse Adoptium (64-bit)
+08:29:12.247 INFO  Load global settings
+08:29:12.467 INFO  Load global settings (done) | time=221ms
+08:29:12.474 INFO  Server id: 147B411E-AaIZaV8i_PmXXm9DqsMu
+08:29:13.048 INFO  Loading required plugins
+08:29:13.051 INFO  Load plugins index
+08:29:13.093 INFO  Load plugins index (done) | time=38ms
+08:29:13.094 INFO  Load/download plugins
+08:29:13.812 INFO  Load/download plugins (done) | time=718ms
+08:29:14.408 INFO  Load project settings for component key: 'sast-orm-benchmark'
+08:29:14.444 INFO  Load project settings for component key: 'sast-orm-benchmark' (done) | time=36ms
+08:29:14.474 INFO  Process project properties
+08:29:14.507 INFO  Process project properties (done) | time=32ms
+08:29:14.533 INFO  Project key: sast-orm-benchmark
+08:29:14.533 INFO  Base dir: /usr/src
+08:29:14.534 INFO  Working dir: /tmp/.scannerwork
+08:29:14.640 INFO  Load quality profiles
+08:29:14.768 INFO  Load quality profiles (done) | time=128ms
+08:29:14.816 INFO  Load active rules
+08:29:15.319 INFO  Load active rules (done) | time=503ms
+08:29:15.337 INFO  Load analysis cache
+08:29:15.381 INFO  Load analysis cache | time=44ms
+08:29:15.543 INFO  Preprocessing files...
+08:29:15.802 INFO  3 languages detected in 180 preprocessed files (done) | time=258ms
+08:29:15.803 INFO  0 files ignored because of inclusion/exclusion patterns
+08:29:15.806 INFO  Loading plugins for detected languages
+08:29:15.807 INFO  Load/download plugins
+08:29:17.959 INFO  Load/download plugins (done) | time=2152ms
+08:29:18.592 INFO  Load project repositories
+08:29:18.845 INFO  Load project repositories (done) | time=253ms
+08:29:18.937 INFO  Indexing files...
+08:29:18.938 INFO  Project configuration:
+08:29:18.939 INFO    Excluded sources: **/__pycache__/**, **/*.pyc
+08:29:19.000 INFO  180 files indexed (done) | time=62ms
+08:29:19.004 INFO  Quality profile for java: Sonar way comprehensive
+08:29:19.005 INFO  Quality profile for js: Sonar way comprehensive
+08:29:19.006 INFO  Quality profile for py: Sonar way comprehensive
+08:29:19.007 INFO  ------------- Run sensors on module SAST ORM Benchmark
+08:29:19.221 INFO  Load metrics repository
+08:29:19.274 INFO  Load metrics repository (done) | time=53ms
+08:29:21.529 INFO  Reflections took 232 ms to scan 1 urls, producing 30 keys and 313 values
+08:29:22.233 INFO  Sensor JavaSensor [java]
+08:29:22.298 INFO  Server-side caching is enabled. The Java analyzer will not try to leverage data from a previous analysis.
+08:29:22.303 INFO  Using ECJ batch to parse 60 Main java source files with batch size 102 KB.
+08:29:22.930 INFO  Starting batch processing.
+08:29:23.978 INFO  The Java analyzer cannot skip unchanged files in this context. A full analysis is performed for all files.
+08:29:26.680 INFO  100% analyzed
+08:29:26.682 INFO  Batch processing: Done.
+08:29:26.683 INFO  Did not optimize analysis for any files, performed a full analysis for all 60 files.
+08:29:26.690 INFO  No "Test" source files to scan.
+08:29:26.691 INFO  No "Generated" source files to scan.
+08:29:26.692 INFO  Sensor JavaSensor [java] (done) | time=4458ms
+08:29:26.693 INFO  Sensor IaC YAML File Type Classification Sensor [iac]
+08:29:26.708 INFO  Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=16ms
+08:29:26.709 INFO  Sensor Python Sensor [python]
+08:29:27.347 INFO  Starting global symbols computation
+08:29:27.354 INFO  60 source files to be analyzed
+08:29:29.253 INFO  60/60 source files have been analyzed
+08:29:29.256 INFO  Finished step global symbols computation in 1905ms
+08:29:29.332 INFO  Starting rules execution
+08:29:29.333 INFO  60 source files to be analyzed
+08:29:31.495 INFO  60/60 source files have been analyzed
+08:29:31.496 INFO  Finished step rules execution in 2162ms
+08:29:31.496 INFO  The Python analyzer was able to leverage cached data from previous analyses for 0 out of 60 files. These files were not parsed.
+08:29:31.502 INFO  Sensor Python Sensor [python] (done) | time=4793ms
+08:29:31.503 INFO  Sensor Cobertura Sensor for Python coverage [python]
+08:29:31.517 INFO  Sensor Cobertura Sensor for Python coverage [python] (done) | time=14ms
+08:29:31.517 INFO  Sensor PythonXUnitSensor [python]
+08:29:31.527 INFO  Sensor PythonXUnitSensor [python] (done) | time=10ms
+08:29:31.528 INFO  Sensor Python Dependency Sensor [python]
+08:29:31.538 INFO  Sensor Python Dependency Sensor [python] (done) | time=10ms
+08:29:31.539 INFO  Sensor SurefireSensor [java]
+08:29:31.540 INFO  parsing [/usr/src/target/surefire-reports]
+08:29:31.541 INFO  Sensor SurefireSensor [java] (done) | time=2ms
+08:29:31.542 INFO  Sensor HTML [web]
+08:29:31.558 INFO  Sensor HTML [web] (done) | time=16ms
+08:29:31.559 INFO  Sensor JaCoCo XML Report Importer [jacoco]
+08:29:31.564 INFO  'sonar.coverage.jacoco.xmlReportPaths' is not defined. Using default locations: target/site/jacoco/jacoco.xml,target/site/jacoco-it/jacoco.xml,build/reports/jacoco/test/jacocoTestReport.xml
+08:29:31.565 INFO  No report imported, no coverage information will be imported by JaCoCo XML Report Importer
+08:29:31.566 INFO  Sensor JaCoCo XML Report Importer [jacoco] (done) | time=7ms
+08:29:31.567 INFO  Sensor IaC hadolint report Sensor [iac]
+08:29:31.569 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=1ms
+08:29:31.570 INFO  Sensor Java Config Sensor [iac]
+08:29:31.571 INFO  There are no files to be analyzed for the Java language
+08:29:31.572 INFO  Sensor Java Config Sensor [iac] (done) | time=0ms
+08:29:31.573 INFO  Sensor IaC Docker Sensor [iac]
+08:29:31.588 INFO  There are no files to be analyzed for the Docker language
+08:29:31.589 INFO  Sensor IaC Docker Sensor [iac] (done) | time=19ms
+08:29:31.590 INFO  Sensor TextAndSecretsSensor [text]
+08:29:31.676 INFO  Available processors: 8
+08:29:31.677 INFO  Using 8 threads for analysis.
+08:29:32.315 INFO  The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+08:29:32.365 INFO  Start fetching files for the text and secrets analysis
+08:29:32.389 INFO  Using Git CLI to retrieve dirty files
+08:29:32.395 WARN  Retrieving only language associated files, make sure to run the analysis inside a git repository to make use of inclusions specified via "sonar.text.inclusions"
+08:29:32.396 INFO  Starting the text and secrets analysis
+08:29:32.401 INFO  180 source files to be analyzed for the text and secrets analysis
+08:29:32.511 INFO  180/180 source files have been analyzed for the text and secrets analysis
+08:29:32.514 INFO  Sensor TextAndSecretsSensor [text] (done) | time=925ms
+08:29:32.522 INFO  ------------- Run sensors on project
+08:29:33.032 INFO  Sensor JaCoCo Aggregate XML Report Importer [jacoco]
+08:29:33.033 INFO  Sensor JaCoCo Aggregate XML Report Importer [jacoco] (done) | time=0ms
+08:29:33.033 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript]
+08:29:33.489 INFO  Detected os: Linux arch: amd64 alpine: false. Platform: LINUX_X64
+08:29:33.490 INFO  Deploy location /opt/sonar-scanner/.sonar/js/node-runtime, tagetRuntime: /opt/sonar-scanner/.sonar/js/node-runtime/node,  version: /opt/sonar-scanner/.sonar/js/node-runtime/version.txt
+08:29:37.066 INFO  Using embedded Node.js runtime.
+08:29:37.066 INFO  Using Node.js executable: '/opt/sonar-scanner/.sonar/js/node-runtime/node'.
+08:29:44.427 INFO  Memory configuration: OS (7816 MB), Node.js (2240 MB).
+08:29:44.455 INFO  gRPC analyze-project server listening on 127.0.0.1:42851
+08:29:44.835 INFO  Plugin version: [14.3.0.46350]
+08:29:49.039 INFO  Found 0 tsconfig.json file(s): []
+08:29:52.209 INFO  60 source files to be analyzed
+08:29:52.209 INFO  Analyzing 60 file(s) using default options [lib: lib.esnext.d.ts, lib.dom.d.ts]
+08:29:52.211 INFO  60/60 source files have been analyzed
+08:29:52.228 INFO  Hit the cache for 0 out of 60
+08:29:52.230 INFO  Miss the cache for 60 out of 60: ANALYSIS_MODE_INELIGIBLE [60/60]
+08:29:52.231 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript] (done) | time=19197ms
+08:29:52.232 INFO  Sensor IaC Project Sensor [iac]
+08:29:52.236 INFO  Sensor IaC Project Sensor [iac] (done) | time=5ms
+08:29:52.237 INFO  Sensor Java SpringContextModelSensor [java]
+08:29:52.252 INFO  Sensor Java SpringContextModelSensor [java] (done) | time=15ms
+08:29:52.253 INFO  Sensor Zero Coverage Sensor
+08:29:52.304 INFO  Sensor Zero Coverage Sensor (done) | time=51ms
+08:29:52.305 INFO  Sensor Java CPD Block Indexer
+08:29:52.361 INFO  Sensor Java CPD Block Indexer (done) | time=54ms
+08:29:52.361 INFO  Sensor JavaProjectSensor [java]
+08:29:52.366 INFO  Sensor JavaProjectSensor [java] (done) | time=5ms
+08:29:52.367 INFO  ------------- Gather SCA dependencies on project
+08:29:52.377 INFO  Dependency analysis skipped
+08:29:52.381 INFO  SCM Publisher is disabled
+08:29:52.387 INFO  CPD Executor 154 files had no CPD blocks
+08:29:52.387 INFO  CPD Executor Calculating CPD for 26 files
+08:29:52.414 INFO  CPD Executor CPD calculation finished (done) | time=26ms
+08:29:52.614 INFO  Analysis report generated in 181ms, dir size=408.4 kB
+08:29:52.934 INFO  Analysis report compressed in 319ms, zip size=319.0 kB
+08:29:52.986 INFO  Analysis report uploaded in 52ms
+08:29:52.988 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://localhost:9000/dashboard?id=sast-orm-benchmark
+08:29:52.989 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+08:29:52.989 INFO  More about the report processing at http://localhost:9000/api/ce/task?id=c6a4040c-2705-4c53-9fc1-2b8a5953c83d
+08:29:53.241 INFO  Analysis total time: 42.726 s
+08:29:53.279 INFO  SonarScanner Engine completed successfully
+08:29:53.357 INFO  EXECUTION SUCCESS
+08:29:53.358 INFO  Total time: 49.286s

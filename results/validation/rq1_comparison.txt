@@ -1,0 +1,17 @@
+=== RQ1 FULL PERFORMANCE COMPARISON ===
+Semgrep    default   Precision=74.14% Recall=47.78% F1=58.11% Accuracy=65.56%
+Semgrep    tuned     Precision=76.92% Recall=33.33% F1=46.51% Accuracy=61.67%
+Opengrep   default   Precision=74.14% Recall=47.78% F1=58.11% Accuracy=65.56%
+Opengrep   tuned     Precision=76.92% Recall=33.33% F1=46.51% Accuracy=61.67%
+SonarQube  default   Precision=76.92% Recall=22.22% F1=34.48% Accuracy=57.78%
+SonarQube  tuned     Precision=76.92% Recall=22.22% F1=34.48% Accuracy=57.78%
+Joern      baseline  Precision=74.74% Recall=78.89% F1=76.76% Accuracy=76.11%
+Joern      tuned     Precision=73.68% Recall=31.11% F1=43.75% Accuracy=60.00%
+
+Total configurations: 8
+Total evaluated predictions: 1440
+Ground truth consistency: PASSED
+Classification consistency: PASSED
+COMPARATIVE EVALUATION: PASSED
+
+Results saved successfully.

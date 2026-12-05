@@ -1,0 +1,49 @@
+Tool,Mode,Framework,Total,TP,TN,FP,FN,Precision,Recall,F1-score,Accuracy
+Joern,baseline,Django,30,7,11,4,8,63.64,46.67,53.85,60.0
+Joern,baseline,Hibernate,30,15,11,4,0,78.95,100.0,88.24,86.67
+Joern,baseline,Knex.js,30,11,13,2,4,84.62,73.33,78.57,80.0
+Joern,baseline,SQLAlchemy,30,13,13,2,2,86.67,86.67,86.67,86.67
+Joern,baseline,Sequelize,30,12,10,5,3,70.59,80.0,75.0,73.33
+Joern,baseline,Spring JDBC,30,13,8,7,2,65.0,86.67,74.29,70.0
+Joern,tuned,Django,30,1,15,0,14,100.0,6.67,12.5,53.33
+Joern,tuned,Hibernate,30,8,11,4,7,66.67,53.33,59.26,63.33
+Joern,tuned,Knex.js,30,4,15,0,11,100.0,26.67,42.11,63.33
+Joern,tuned,SQLAlchemy,30,3,15,0,12,100.0,20.0,33.33,60.0
+Joern,tuned,Sequelize,30,4,14,1,11,80.0,26.67,40.0,60.0
+Joern,tuned,Spring JDBC,30,8,10,5,7,61.54,53.33,57.14,60.0
+Opengrep,default,Django,30,14,7,8,1,63.64,93.33,75.68,70.0
+Opengrep,default,Hibernate,30,1,15,0,14,100.0,6.67,12.5,53.33
+Opengrep,default,Knex.js,30,0,15,0,15,0,0.0,0,50.0
+Opengrep,default,SQLAlchemy,30,13,13,2,2,86.67,86.67,86.67,86.67
+Opengrep,default,Sequelize,30,13,10,5,2,72.22,86.67,78.79,76.67
+Opengrep,default,Spring JDBC,30,2,15,0,13,100.0,13.33,23.53,56.67
+Opengrep,tuned,Django,30,6,12,3,9,66.67,40.0,50.0,60.0
+Opengrep,tuned,Hibernate,30,14,11,4,1,77.78,93.33,84.85,83.33
+Opengrep,tuned,Knex.js,30,10,13,2,5,83.33,66.67,74.07,76.67
+Opengrep,tuned,SQLAlchemy,30,0,15,0,15,0,0.0,0,50.0
+Opengrep,tuned,Sequelize,30,0,15,0,15,0,0.0,0,50.0
+Opengrep,tuned,Spring JDBC,30,0,15,0,15,0,0.0,0,50.0
+Semgrep,default,Django,30,14,7,8,1,63.64,93.33,75.68,70.0
+Semgrep,default,Hibernate,30,1,15,0,14,100.0,6.67,12.5,53.33
+Semgrep,default,Knex.js,30,0,15,0,15,0,0.0,0,50.0
+Semgrep,default,SQLAlchemy,30,13,13,2,2,86.67,86.67,86.67,86.67
+Semgrep,default,Sequelize,30,13,10,5,2,72.22,86.67,78.79,76.67
+Semgrep,default,Spring JDBC,30,2,15,0,13,100.0,13.33,23.53,56.67
+Semgrep,tuned,Django,30,6,12,3,9,66.67,40.0,50.0,60.0
+Semgrep,tuned,Hibernate,30,14,11,4,1,77.78,93.33,84.85,83.33
+Semgrep,tuned,Knex.js,30,10,13,2,5,83.33,66.67,74.07,76.67
+Semgrep,tuned,SQLAlchemy,30,0,15,0,15,0,0.0,0,50.0
+Semgrep,tuned,Sequelize,30,0,15,0,15,0,0.0,0,50.0
+Semgrep,tuned,Spring JDBC,30,0,15,0,15,0,0.0,0,50.0
+SonarQube,default,Django,30,6,13,2,9,75.0,40.0,52.17,63.33
+SonarQube,default,Hibernate,30,1,15,0,14,100.0,6.67,12.5,53.33
+SonarQube,default,Knex.js,30,0,15,0,15,0,0.0,0,50.0
+SonarQube,default,SQLAlchemy,30,0,15,0,15,0,0.0,0,50.0
+SonarQube,default,Sequelize,30,0,15,0,15,0,0.0,0,50.0
+SonarQube,default,Spring JDBC,30,13,11,4,2,76.47,86.67,81.25,80.0
+SonarQube,tuned,Django,30,6,13,2,9,75.0,40.0,52.17,63.33
+SonarQube,tuned,Hibernate,30,1,15,0,14,100.0,6.67,12.5,53.33
+SonarQube,tuned,Knex.js,30,0,15,0,15,0,0.0,0,50.0
+SonarQube,tuned,SQLAlchemy,30,0,15,0,15,0,0.0,0,50.0
+SonarQube,tuned,Sequelize,30,0,15,0,15,0,0.0,0,50.0
+SonarQube,tuned,Spring JDBC,30,13,11,4,2,76.47,86.67,81.25,80.0

@@ -1,0 +1,17 @@
+=== SEMGREP BASELINE EVALUATION ===
+Total cases: 12
+Total findings: 9
+
+Confusion Matrix:
+TP: 4
+TN: 5
+FP: 1
+FN: 2
+
+Performance Metrics:
+Precision: 80.00%
+Recall: 66.67%
+F1-score: 72.73%
+Accuracy: 75.00%
+
+Evaluation saved successfully.

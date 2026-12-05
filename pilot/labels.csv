@@ -1,0 +1,13 @@
+case_id,language,framework,file_path,cwe,expected_label,pattern
+P001,Python,Django,python/django/P001_unsafe.py,CWE-89,unsafe,string_interpolation
+P002,Python,Django,python/django/P002_safe.py,CWE-89,safe,parameterized_query
+P003,Python,SQLAlchemy,python/sqlalchemy/P003_unsafe.py,CWE-89,unsafe,string_interpolation
+P004,Python,SQLAlchemy,python/sqlalchemy/P004_safe.py,CWE-89,safe,bound_parameters
+P005,JavaScript,Sequelize,javascript/sequelize/P005_unsafe.js,CWE-89,unsafe,template_interpolation
+P006,JavaScript,Sequelize,javascript/sequelize/P006_safe.js,CWE-89,safe,bound_parameters
+P007,JavaScript,Knex.js,javascript/knex/P007_unsafe.js,CWE-89,unsafe,template_interpolation
+P008,JavaScript,Knex.js,javascript/knex/P008_safe.js,CWE-89,safe,parameterized_query
+P009,Java,Hibernate,java/hibernate/P009_unsafe.java,CWE-89,unsafe,string_concatenation
+P010,Java,Hibernate,java/hibernate/P010_safe.java,CWE-89,safe,named_parameters
+P011,Java,Spring JDBC,java/spring_jdbc/P011_unsafe.java,CWE-89,unsafe,string_concatenation
+P012,Java,Spring JDBC,java/spring_jdbc/P012_safe.java,CWE-89,safe,parameterized_query

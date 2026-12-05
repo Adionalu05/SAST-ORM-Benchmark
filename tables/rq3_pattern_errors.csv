@@ -1,0 +1,721 @@
+Tool,Mode,Language,Framework,Pattern,Total,TP,TN,FP,FN,FNR_Percent,FPR_Percent
+Joern,baseline,Java,Hibernate,conditional_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,delete_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,dynamic_column,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Hibernate,dynamic_table,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Hibernate,in_clause,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,indirect_data_flow,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,input_validation,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Hibernate,like_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,numeric_input,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,order_by,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Hibernate,query_builder,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,string_concatenation,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,string_formatting,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,string_interpolation,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Hibernate,update_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Spring JDBC,conditional_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Spring JDBC,delete_query,2,0,1,0,1,100.0,0.0
+Joern,baseline,Java,Spring JDBC,dynamic_column,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Spring JDBC,dynamic_table,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Spring JDBC,in_clause,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Spring JDBC,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Spring JDBC,input_validation,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Spring JDBC,like_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Spring JDBC,numeric_input,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Spring JDBC,order_by,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Spring JDBC,query_builder,2,1,0,1,0,0.0,100.0
+Joern,baseline,Java,Spring JDBC,string_concatenation,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Spring JDBC,string_formatting,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Spring JDBC,string_interpolation,2,1,1,0,0,0.0,0.0
+Joern,baseline,Java,Spring JDBC,update_query,2,0,1,0,1,100.0,0.0
+Joern,baseline,JavaScript,Knex.js,conditional_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,delete_query,2,0,1,0,1,100.0,0.0
+Joern,baseline,JavaScript,Knex.js,dynamic_column,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,dynamic_table,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,in_clause,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Joern,baseline,JavaScript,Knex.js,input_validation,2,1,0,1,0,0.0,100.0
+Joern,baseline,JavaScript,Knex.js,like_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,numeric_input,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,order_by,2,0,1,0,1,100.0,0.0
+Joern,baseline,JavaScript,Knex.js,query_builder,2,0,1,0,1,100.0,0.0
+Joern,baseline,JavaScript,Knex.js,string_concatenation,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,string_formatting,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,template_interpolation,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Knex.js,update_query,2,0,1,0,1,100.0,0.0
+Joern,baseline,JavaScript,Sequelize,conditional_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Sequelize,delete_query,2,0,1,0,1,100.0,0.0
+Joern,baseline,JavaScript,Sequelize,dynamic_column,2,1,0,1,0,0.0,100.0
+Joern,baseline,JavaScript,Sequelize,dynamic_table,2,1,0,1,0,0.0,100.0
+Joern,baseline,JavaScript,Sequelize,in_clause,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Sequelize,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Joern,baseline,JavaScript,Sequelize,input_validation,2,1,0,1,0,0.0,100.0
+Joern,baseline,JavaScript,Sequelize,like_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Sequelize,numeric_input,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Sequelize,order_by,2,1,0,1,0,0.0,100.0
+Joern,baseline,JavaScript,Sequelize,query_builder,2,0,1,0,1,100.0,0.0
+Joern,baseline,JavaScript,Sequelize,string_concatenation,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Sequelize,string_formatting,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Sequelize,template_interpolation,2,1,1,0,0,0.0,0.0
+Joern,baseline,JavaScript,Sequelize,update_query,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,conditional_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,Django,dynamic_column_name,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,dynamic_order_by,2,1,0,1,0,0.0,100.0
+Joern,baseline,Python,Django,dynamic_table_name,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,dynamic_where,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,in_clause,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Joern,baseline,Python,Django,input_validation,2,1,0,1,0,0.0,100.0
+Joern,baseline,Python,Django,like_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,Django,named_parameters,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,positional_parameters,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,query_builder,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,string_concatenation,2,1,0,1,0,0.0,100.0
+Joern,baseline,Python,Django,string_formatting,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,Django,string_interpolation,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,conditional_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,dynamic_column_name,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,dynamic_order_by,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,dynamic_table_name,2,1,0,1,0,0.0,100.0
+Joern,baseline,Python,SQLAlchemy,dynamic_where,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,in_clause,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,SQLAlchemy,indirect_data_flow,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,input_validation,2,1,0,1,0,0.0,100.0
+Joern,baseline,Python,SQLAlchemy,like_query,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,named_parameters,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,positional_parameters,2,0,1,0,1,100.0,0.0
+Joern,baseline,Python,SQLAlchemy,query_builder,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,string_concatenation,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,string_formatting,2,1,1,0,0,0.0,0.0
+Joern,baseline,Python,SQLAlchemy,string_interpolation,2,1,1,0,0,0.0,0.0
+Joern,tuned,Java,Hibernate,conditional_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Hibernate,delete_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Hibernate,dynamic_column,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Hibernate,dynamic_table,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Hibernate,in_clause,2,1,1,0,0,0.0,0.0
+Joern,tuned,Java,Hibernate,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Hibernate,input_validation,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Hibernate,like_query,2,1,1,0,0,0.0,0.0
+Joern,tuned,Java,Hibernate,numeric_input,2,1,1,0,0,0.0,0.0
+Joern,tuned,Java,Hibernate,order_by,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Hibernate,query_builder,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Hibernate,string_concatenation,2,1,1,0,0,0.0,0.0
+Joern,tuned,Java,Hibernate,string_formatting,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Hibernate,string_interpolation,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Hibernate,update_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Spring JDBC,conditional_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Spring JDBC,delete_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Spring JDBC,dynamic_column,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Spring JDBC,dynamic_table,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Spring JDBC,in_clause,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Spring JDBC,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Spring JDBC,input_validation,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Spring JDBC,like_query,2,1,1,0,0,0.0,0.0
+Joern,tuned,Java,Spring JDBC,numeric_input,2,1,1,0,0,0.0,0.0
+Joern,tuned,Java,Spring JDBC,order_by,2,1,0,1,0,0.0,100.0
+Joern,tuned,Java,Spring JDBC,query_builder,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Spring JDBC,string_concatenation,2,1,1,0,0,0.0,0.0
+Joern,tuned,Java,Spring JDBC,string_formatting,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Spring JDBC,string_interpolation,2,0,1,0,1,100.0,0.0
+Joern,tuned,Java,Spring JDBC,update_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,conditional_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,delete_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,dynamic_column,2,1,1,0,0,0.0,0.0
+Joern,tuned,JavaScript,Knex.js,dynamic_table,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,in_clause,2,1,1,0,0,0.0,0.0
+Joern,tuned,JavaScript,Knex.js,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,input_validation,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,like_query,2,1,1,0,0,0.0,0.0
+Joern,tuned,JavaScript,Knex.js,numeric_input,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,order_by,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,query_builder,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,string_concatenation,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,string_formatting,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Knex.js,template_interpolation,2,1,1,0,0,0.0,0.0
+Joern,tuned,JavaScript,Knex.js,update_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,conditional_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,delete_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,dynamic_column,2,1,0,1,0,0.0,100.0
+Joern,tuned,JavaScript,Sequelize,dynamic_table,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,in_clause,2,1,1,0,0,0.0,0.0
+Joern,tuned,JavaScript,Sequelize,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,input_validation,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,like_query,2,1,1,0,0,0.0,0.0
+Joern,tuned,JavaScript,Sequelize,numeric_input,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,order_by,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,query_builder,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,string_concatenation,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,string_formatting,2,0,1,0,1,100.0,0.0
+Joern,tuned,JavaScript,Sequelize,template_interpolation,2,1,1,0,0,0.0,0.0
+Joern,tuned,JavaScript,Sequelize,update_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,conditional_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,dynamic_column_name,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,dynamic_order_by,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,dynamic_table_name,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,dynamic_where,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,in_clause,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,input_validation,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,like_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,named_parameters,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,positional_parameters,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,query_builder,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,string_concatenation,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,string_formatting,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,Django,string_interpolation,2,1,1,0,0,0.0,0.0
+Joern,tuned,Python,SQLAlchemy,conditional_query,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,dynamic_column_name,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,dynamic_order_by,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,dynamic_table_name,2,1,1,0,0,0.0,0.0
+Joern,tuned,Python,SQLAlchemy,dynamic_where,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,in_clause,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,input_validation,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,like_query,2,1,1,0,0,0.0,0.0
+Joern,tuned,Python,SQLAlchemy,named_parameters,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,positional_parameters,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,query_builder,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,string_concatenation,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,string_formatting,2,0,1,0,1,100.0,0.0
+Joern,tuned,Python,SQLAlchemy,string_interpolation,2,1,1,0,0,0.0,0.0
+Opengrep,default,Java,Hibernate,conditional_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,delete_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,dynamic_column,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,dynamic_table,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,in_clause,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,input_validation,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,like_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,numeric_input,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,order_by,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,query_builder,2,1,1,0,0,0.0,0.0
+Opengrep,default,Java,Hibernate,string_concatenation,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,string_interpolation,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Hibernate,update_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,conditional_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,delete_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,dynamic_column,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,dynamic_table,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,in_clause,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,input_validation,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,like_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,Java,Spring JDBC,numeric_input,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,order_by,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,string_concatenation,2,1,1,0,0,0.0,0.0
+Opengrep,default,Java,Spring JDBC,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,string_interpolation,2,0,1,0,1,100.0,0.0
+Opengrep,default,Java,Spring JDBC,update_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,conditional_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,delete_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,dynamic_column,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,dynamic_table,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,in_clause,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,input_validation,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,like_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,numeric_input,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,order_by,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,string_concatenation,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,template_interpolation,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Knex.js,update_query,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Sequelize,conditional_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,JavaScript,Sequelize,delete_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,JavaScript,Sequelize,dynamic_column,2,1,0,1,0,0.0,100.0
+Opengrep,default,JavaScript,Sequelize,dynamic_table,2,1,0,1,0,0.0,100.0
+Opengrep,default,JavaScript,Sequelize,in_clause,2,1,1,0,0,0.0,0.0
+Opengrep,default,JavaScript,Sequelize,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Opengrep,default,JavaScript,Sequelize,input_validation,2,1,0,1,0,0.0,100.0
+Opengrep,default,JavaScript,Sequelize,like_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,JavaScript,Sequelize,numeric_input,2,1,1,0,0,0.0,0.0
+Opengrep,default,JavaScript,Sequelize,order_by,2,1,0,1,0,0.0,100.0
+Opengrep,default,JavaScript,Sequelize,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Sequelize,string_concatenation,2,1,1,0,0,0.0,0.0
+Opengrep,default,JavaScript,Sequelize,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,default,JavaScript,Sequelize,template_interpolation,2,1,1,0,0,0.0,0.0
+Opengrep,default,JavaScript,Sequelize,update_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,Django,conditional_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,Django,dynamic_column_name,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,Django,dynamic_order_by,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,Django,dynamic_table_name,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,Django,dynamic_where,2,0,1,0,1,100.0,0.0
+Opengrep,default,Python,Django,in_clause,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,Django,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,Django,input_validation,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,Django,like_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,Django,named_parameters,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,Django,positional_parameters,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,Django,query_builder,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,Django,string_concatenation,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,Django,string_formatting,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,Django,string_interpolation,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,conditional_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,dynamic_column_name,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,dynamic_order_by,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,dynamic_table_name,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,SQLAlchemy,dynamic_where,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,in_clause,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Opengrep,default,Python,SQLAlchemy,input_validation,2,1,0,1,0,0.0,100.0
+Opengrep,default,Python,SQLAlchemy,like_query,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,named_parameters,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,positional_parameters,2,0,1,0,1,100.0,0.0
+Opengrep,default,Python,SQLAlchemy,query_builder,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,string_concatenation,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,string_formatting,2,1,1,0,0,0.0,0.0
+Opengrep,default,Python,SQLAlchemy,string_interpolation,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,conditional_query,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,delete_query,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,dynamic_column,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,Java,Hibernate,dynamic_table,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,Java,Hibernate,in_clause,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,indirect_data_flow,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,input_validation,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,Java,Hibernate,like_query,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,numeric_input,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,order_by,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,Java,Hibernate,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Hibernate,string_concatenation,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,string_formatting,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,string_interpolation,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Hibernate,update_query,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Java,Spring JDBC,conditional_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,delete_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,dynamic_column,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,dynamic_table,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,in_clause,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,input_validation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,like_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,numeric_input,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,order_by,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,string_concatenation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,string_interpolation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Java,Spring JDBC,update_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,conditional_query,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,delete_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,dynamic_column,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,dynamic_table,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,in_clause,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,JavaScript,Knex.js,input_validation,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,JavaScript,Knex.js,like_query,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,numeric_input,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,order_by,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,string_concatenation,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,template_interpolation,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,JavaScript,Knex.js,update_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,conditional_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,delete_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,dynamic_column,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,dynamic_table,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,in_clause,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,input_validation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,like_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,numeric_input,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,order_by,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,string_concatenation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,template_interpolation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,JavaScript,Sequelize,update_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,conditional_query,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Python,Django,dynamic_column_name,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,dynamic_order_by,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,Python,Django,dynamic_table_name,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,dynamic_where,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,in_clause,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,Python,Django,input_validation,2,1,0,1,0,0.0,100.0
+Opengrep,tuned,Python,Django,like_query,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Python,Django,named_parameters,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,positional_parameters,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,string_concatenation,2,1,1,0,0,0.0,0.0
+Opengrep,tuned,Python,Django,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,Django,string_interpolation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,conditional_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,dynamic_column_name,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,dynamic_order_by,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,dynamic_table_name,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,dynamic_where,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,in_clause,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,input_validation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,like_query,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,named_parameters,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,positional_parameters,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,query_builder,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,string_concatenation,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,string_formatting,2,0,1,0,1,100.0,0.0
+Opengrep,tuned,Python,SQLAlchemy,string_interpolation,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,conditional_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,delete_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,dynamic_column,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,dynamic_table,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,in_clause,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,input_validation,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,like_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,numeric_input,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,order_by,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,query_builder,2,1,1,0,0,0.0,0.0
+Semgrep,default,Java,Hibernate,string_concatenation,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,string_interpolation,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Hibernate,update_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,conditional_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,delete_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,dynamic_column,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,dynamic_table,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,in_clause,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,input_validation,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,like_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,Java,Spring JDBC,numeric_input,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,order_by,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,string_concatenation,2,1,1,0,0,0.0,0.0
+Semgrep,default,Java,Spring JDBC,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,string_interpolation,2,0,1,0,1,100.0,0.0
+Semgrep,default,Java,Spring JDBC,update_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,conditional_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,delete_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,dynamic_column,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,dynamic_table,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,in_clause,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,input_validation,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,like_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,numeric_input,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,order_by,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,string_concatenation,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,template_interpolation,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Knex.js,update_query,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Sequelize,conditional_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,JavaScript,Sequelize,delete_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,JavaScript,Sequelize,dynamic_column,2,1,0,1,0,0.0,100.0
+Semgrep,default,JavaScript,Sequelize,dynamic_table,2,1,0,1,0,0.0,100.0
+Semgrep,default,JavaScript,Sequelize,in_clause,2,1,1,0,0,0.0,0.0
+Semgrep,default,JavaScript,Sequelize,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Semgrep,default,JavaScript,Sequelize,input_validation,2,1,0,1,0,0.0,100.0
+Semgrep,default,JavaScript,Sequelize,like_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,JavaScript,Sequelize,numeric_input,2,1,1,0,0,0.0,0.0
+Semgrep,default,JavaScript,Sequelize,order_by,2,1,0,1,0,0.0,100.0
+Semgrep,default,JavaScript,Sequelize,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Sequelize,string_concatenation,2,1,1,0,0,0.0,0.0
+Semgrep,default,JavaScript,Sequelize,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,default,JavaScript,Sequelize,template_interpolation,2,1,1,0,0,0.0,0.0
+Semgrep,default,JavaScript,Sequelize,update_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,Django,conditional_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,Django,dynamic_column_name,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,Django,dynamic_order_by,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,Django,dynamic_table_name,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,Django,dynamic_where,2,0,1,0,1,100.0,0.0
+Semgrep,default,Python,Django,in_clause,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,Django,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,Django,input_validation,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,Django,like_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,Django,named_parameters,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,Django,positional_parameters,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,Django,query_builder,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,Django,string_concatenation,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,Django,string_formatting,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,Django,string_interpolation,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,conditional_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,dynamic_column_name,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,dynamic_order_by,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,dynamic_table_name,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,SQLAlchemy,dynamic_where,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,in_clause,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Semgrep,default,Python,SQLAlchemy,input_validation,2,1,0,1,0,0.0,100.0
+Semgrep,default,Python,SQLAlchemy,like_query,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,named_parameters,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,positional_parameters,2,0,1,0,1,100.0,0.0
+Semgrep,default,Python,SQLAlchemy,query_builder,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,string_concatenation,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,string_formatting,2,1,1,0,0,0.0,0.0
+Semgrep,default,Python,SQLAlchemy,string_interpolation,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,conditional_query,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,delete_query,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,dynamic_column,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,Java,Hibernate,dynamic_table,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,Java,Hibernate,in_clause,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,indirect_data_flow,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,input_validation,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,Java,Hibernate,like_query,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,numeric_input,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,order_by,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,Java,Hibernate,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Hibernate,string_concatenation,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,string_formatting,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,string_interpolation,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Hibernate,update_query,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Java,Spring JDBC,conditional_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,delete_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,dynamic_column,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,dynamic_table,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,in_clause,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,input_validation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,like_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,numeric_input,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,order_by,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,string_concatenation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,string_interpolation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Java,Spring JDBC,update_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,conditional_query,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,delete_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,dynamic_column,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,dynamic_table,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,in_clause,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,JavaScript,Knex.js,input_validation,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,JavaScript,Knex.js,like_query,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,numeric_input,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,order_by,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,string_concatenation,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,template_interpolation,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,JavaScript,Knex.js,update_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,conditional_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,delete_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,dynamic_column,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,dynamic_table,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,in_clause,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,input_validation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,like_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,numeric_input,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,order_by,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,string_concatenation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,template_interpolation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,JavaScript,Sequelize,update_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,conditional_query,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Python,Django,dynamic_column_name,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,dynamic_order_by,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,Python,Django,dynamic_table_name,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,dynamic_where,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,in_clause,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,indirect_data_flow,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,Python,Django,input_validation,2,1,0,1,0,0.0,100.0
+Semgrep,tuned,Python,Django,like_query,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Python,Django,named_parameters,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,positional_parameters,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,string_concatenation,2,1,1,0,0,0.0,0.0
+Semgrep,tuned,Python,Django,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,Django,string_interpolation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,conditional_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,dynamic_column_name,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,dynamic_order_by,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,dynamic_table_name,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,dynamic_where,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,in_clause,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,indirect_data_flow,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,input_validation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,like_query,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,named_parameters,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,positional_parameters,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,query_builder,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,string_concatenation,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,string_formatting,2,0,1,0,1,100.0,0.0
+Semgrep,tuned,Python,SQLAlchemy,string_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,delete_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,dynamic_column,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,dynamic_table,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,numeric_input,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,order_by,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,query_builder,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Hibernate,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,string_formatting,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,string_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Hibernate,update_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Spring JDBC,conditional_query,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Spring JDBC,delete_query,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Spring JDBC,dynamic_column,2,1,0,1,0,0.0,100.0
+SonarQube,default,Java,Spring JDBC,dynamic_table,2,1,0,1,0,0.0,100.0
+SonarQube,default,Java,Spring JDBC,in_clause,2,1,0,1,0,0.0,100.0
+SonarQube,default,Java,Spring JDBC,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Spring JDBC,input_validation,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Spring JDBC,like_query,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Spring JDBC,numeric_input,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Spring JDBC,order_by,2,1,0,1,0,0.0,100.0
+SonarQube,default,Java,Spring JDBC,query_builder,2,0,1,0,1,100.0,0.0
+SonarQube,default,Java,Spring JDBC,string_concatenation,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Spring JDBC,string_formatting,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Spring JDBC,string_interpolation,2,1,1,0,0,0.0,0.0
+SonarQube,default,Java,Spring JDBC,update_query,2,1,1,0,0,0.0,0.0
+SonarQube,default,JavaScript,Knex.js,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,delete_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,dynamic_column,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,dynamic_table,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,numeric_input,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,order_by,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,query_builder,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,string_formatting,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,template_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Knex.js,update_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,delete_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,dynamic_column,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,dynamic_table,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,numeric_input,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,order_by,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,query_builder,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,string_formatting,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,template_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,default,JavaScript,Sequelize,update_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,dynamic_column_name,2,1,0,1,0,0.0,100.0
+SonarQube,default,Python,Django,dynamic_order_by,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,dynamic_table_name,2,1,0,1,0,0.0,100.0
+SonarQube,default,Python,Django,dynamic_where,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,named_parameters,2,1,1,0,0,0.0,0.0
+SonarQube,default,Python,Django,positional_parameters,2,1,1,0,0,0.0,0.0
+SonarQube,default,Python,Django,query_builder,2,1,1,0,0,0.0,0.0
+SonarQube,default,Python,Django,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,Django,string_formatting,2,1,1,0,0,0.0,0.0
+SonarQube,default,Python,Django,string_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,dynamic_column_name,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,dynamic_order_by,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,dynamic_table_name,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,dynamic_where,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,named_parameters,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,positional_parameters,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,query_builder,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,string_formatting,2,0,1,0,1,100.0,0.0
+SonarQube,default,Python,SQLAlchemy,string_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,delete_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,dynamic_column,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,dynamic_table,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,numeric_input,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,order_by,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,query_builder,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Hibernate,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,string_formatting,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,string_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Hibernate,update_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Spring JDBC,conditional_query,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Spring JDBC,delete_query,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Spring JDBC,dynamic_column,2,1,0,1,0,0.0,100.0
+SonarQube,tuned,Java,Spring JDBC,dynamic_table,2,1,0,1,0,0.0,100.0
+SonarQube,tuned,Java,Spring JDBC,in_clause,2,1,0,1,0,0.0,100.0
+SonarQube,tuned,Java,Spring JDBC,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Spring JDBC,input_validation,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Spring JDBC,like_query,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Spring JDBC,numeric_input,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Spring JDBC,order_by,2,1,0,1,0,0.0,100.0
+SonarQube,tuned,Java,Spring JDBC,query_builder,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Java,Spring JDBC,string_concatenation,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Spring JDBC,string_formatting,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Spring JDBC,string_interpolation,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Java,Spring JDBC,update_query,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,delete_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,dynamic_column,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,dynamic_table,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,numeric_input,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,order_by,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,query_builder,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,string_formatting,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,template_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Knex.js,update_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,delete_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,dynamic_column,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,dynamic_table,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,numeric_input,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,order_by,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,query_builder,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,string_formatting,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,template_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,JavaScript,Sequelize,update_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,dynamic_column_name,2,1,0,1,0,0.0,100.0
+SonarQube,tuned,Python,Django,dynamic_order_by,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,dynamic_table_name,2,1,0,1,0,0.0,100.0
+SonarQube,tuned,Python,Django,dynamic_where,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,named_parameters,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Python,Django,positional_parameters,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Python,Django,query_builder,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Python,Django,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,Django,string_formatting,2,1,1,0,0,0.0,0.0
+SonarQube,tuned,Python,Django,string_interpolation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,conditional_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,dynamic_column_name,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,dynamic_order_by,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,dynamic_table_name,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,dynamic_where,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,in_clause,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,indirect_data_flow,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,input_validation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,like_query,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,named_parameters,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,positional_parameters,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,query_builder,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,string_concatenation,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,string_formatting,2,0,1,0,1,100.0,0.0
+SonarQube,tuned,Python,SQLAlchemy,string_interpolation,2,0,1,0,1,100.0,0.0

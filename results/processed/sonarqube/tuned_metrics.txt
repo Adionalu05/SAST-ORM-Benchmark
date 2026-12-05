@@ -1,0 +1,17 @@
+=== SONARQUBE FULL BENCHMARK - TUNED ===
+Total cases: 180
+Total findings: 156
+SQL-related findings: 26
+Unique detected files: 26
+
+Confusion Matrix:
+TP: 20
+TN: 84
+FP: 6
+FN: 70
+
+Performance Metrics:
+Precision: 76.92%
+Recall: 22.22%
+F1-score: 34.48%
+Accuracy: 57.78%

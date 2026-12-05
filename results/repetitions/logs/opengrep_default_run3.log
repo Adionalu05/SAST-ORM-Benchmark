@@ -1,0 +1,14 @@
+warning  interfile mode not enabled: 17 interfile rules run per file only:
+         configs.default.java.lang.security.audit.xss.no-direct-response-writer.no-direct-response-writer
+         configs.default.javascript.browser.security.open-redirect.js-open-redirect
+         configs.default.javascript.express.security.express-expat-xxe.express-expat-xxe
+         configs.default.javascript.express.security.require-request.require-request
+         configs.default.javascript.express.security.audit.res-render-injection.res-render-injection
+         and 12 more, see --verbose
+hint     use --enable-interfile for cross-file analysis
+
+180 files · 611 rules
+
+Scan was limited to files tracked by git.
+
+100 findings in 59 files

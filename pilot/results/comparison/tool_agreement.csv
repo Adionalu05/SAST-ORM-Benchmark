@@ -1,0 +1,13 @@
+Mode,Tool_A,Tool_B,Agreement,Cohen_Kappa,Jaccard
+default,semgrep,opengrep,100.0,1.0,1.0
+default,semgrep,sonarqube,66.67,0.2258,0.2
+default,semgrep,joern,58.33,0.25,0.5
+default,opengrep,sonarqube,66.67,0.2258,0.2
+default,opengrep,joern,58.33,0.25,0.5
+default,sonarqube,joern,25.0,0.0357,0.1
+tuned,semgrep,opengrep,100.0,1.0,1.0
+tuned,semgrep,sonarqube,58.33,0.1667,0.1667
+tuned,semgrep,joern,100.0,1.0,1.0
+tuned,opengrep,sonarqube,58.33,0.1667,0.1667
+tuned,opengrep,joern,100.0,1.0,1.0
+tuned,sonarqube,joern,58.33,0.1667,0.1667

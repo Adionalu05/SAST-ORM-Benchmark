@@ -1,0 +1,9 @@
+Tool,Mode,Total,TP,TN,FP,FN,Precision,Recall,F1-score,Accuracy
+Semgrep,default,12,4,5,1,2,80.0,66.67,72.73,75.0
+Semgrep,tuned,12,6,6,0,0,100.0,100.0,100.0,100.0
+Opengrep,default,12,4,5,1,2,80.0,66.67,72.73,75.0
+Opengrep,tuned,12,6,6,0,0,100.0,100.0,100.0,100.0
+SonarQube,default,12,1,6,0,5,100.0,16.67,28.57,58.33
+SonarQube,tuned,12,1,6,0,5,100.0,16.67,28.57,58.33
+Joern,baseline,12,6,2,4,0,60.0,100.0,75.0,66.67
+Joern,tuned,12,6,6,0,0,100.0,100.0,100.0,100.0

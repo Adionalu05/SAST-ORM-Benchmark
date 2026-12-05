@@ -1,0 +1,28 @@
+=== MCNEMAR STATISTICAL ANALYSIS ===
+Cases: 180
+Configurations: 8
+Comparisons: 16
+Alpha: 0.05
+Correction: Holm
+
+semgrep_default vs opengrep_default | p=1.000000 | Holm p=1.000000 | Significant=False
+semgrep_default vs sonarqube_default | p=0.097954 | Holm p=1.000000 | Significant=False
+semgrep_default vs joern_default | p=0.024812 | Holm p=0.347368 | Significant=False
+opengrep_default vs sonarqube_default | p=0.097954 | Holm p=1.000000 | Significant=False
+opengrep_default vs joern_default | p=0.024812 | Holm p=0.347368 | Significant=False
+sonarqube_default vs joern_default | p=0.000610 | Holm p=0.009154 | Significant=True
+semgrep_tuned vs opengrep_tuned | p=1.000000 | Holm p=1.000000 | Significant=False
+semgrep_tuned vs sonarqube_tuned | p=0.457021 | Holm p=1.000000 | Significant=False
+semgrep_tuned vs joern_tuned | p=0.765992 | Holm p=1.000000 | Significant=False
+opengrep_tuned vs sonarqube_tuned | p=0.457021 | Holm p=1.000000 | Significant=False
+opengrep_tuned vs joern_tuned | p=0.765992 | Holm p=1.000000 | Significant=False
+sonarqube_tuned vs joern_tuned | p=0.635828 | Holm p=1.000000 | Significant=False
+semgrep_default vs semgrep_tuned | p=0.499897 | Holm p=1.000000 | Significant=False
+opengrep_default vs opengrep_tuned | p=0.499897 | Holm p=1.000000 | Significant=False
+sonarqube_default vs sonarqube_tuned | p=1.000000 | Holm p=1.000000 | Significant=False
+joern_default vs joern_tuned | p=0.000154 | Holm p=0.002462 | Significant=True
+
+Significant comparisons: 2
+Ground truth validation: PASSED
+STATISTICAL ANALYSIS: PASSED
+Results saved: /home/adiona/SAST-ORM-Benchmark/results/statistics/mcnemar_results.csv

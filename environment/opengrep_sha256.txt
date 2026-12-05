@@ -1,0 +1,1 @@
+d6a68a84c01a3d8ee933f60847decf1b4d0fd7791a26833b32b95922baf28974  /home/adiona/.opengrep/cli/latest/opengrep

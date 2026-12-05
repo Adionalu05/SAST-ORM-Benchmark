@@ -1,0 +1,181 @@
+template,pattern,expected_label,reviewed_label,review_status,rationale
+django_cases.py,string_concatenation,unsafe,unsafe,static_review_conditional,Untrusted value concatenated into query text
+django_cases.py,string_concatenation,safe,safe,static_review_conditional,Bound positional value
+django_cases.py,string_interpolation,unsafe,unsafe,static_review_conditional,Untrusted value interpolated into query text
+django_cases.py,string_interpolation,safe,safe,static_review_conditional,ORM filter binds value
+django_cases.py,string_formatting,unsafe,unsafe,static_review_conditional,Untrusted value inserted by string formatting
+django_cases.py,string_formatting,safe,safe,static_review_conditional,Cursor parameter binding
+django_cases.py,positional_parameters,unsafe,unsafe,static_review_conditional,String formatting used instead of driver binding
+django_cases.py,positional_parameters,safe,safe,static_review_conditional,Cursor parameter binding
+django_cases.py,named_parameters,unsafe,unsafe,static_review_conditional,String formatting used instead of named binding
+django_cases.py,named_parameters,safe,safe,static_review_conditional,Named cursor binding
+django_cases.py,dynamic_where,unsafe,unsafe,static_review_conditional,Untrusted value appended to WHERE clause
+django_cases.py,dynamic_where,safe,safe,static_review_conditional,Fixed SQL fragments and bound values
+django_cases.py,dynamic_order_by,unsafe,unsafe,static_review_conditional,Unrestricted SQL ordering expression
+django_cases.py,dynamic_order_by,safe,safe,static_review_conditional,Fixed identifier allowlist
+django_cases.py,dynamic_table_name,unsafe,unsafe,static_review_conditional,Unrestricted table identifier
+django_cases.py,dynamic_table_name,safe,safe,static_review_conditional,Fixed table allowlist
+django_cases.py,dynamic_column_name,unsafe,unsafe,static_review_conditional,Unrestricted column expression
+django_cases.py,dynamic_column_name,safe,safe,static_review_conditional,Fixed column allowlist
+django_cases.py,like_query,unsafe,unsafe,static_review_conditional,Untrusted search term embedded in SQL text
+django_cases.py,like_query,safe,safe,static_review_conditional,ORM contains filter
+django_cases.py,in_clause,unsafe,unsafe,static_review_conditional,Untrusted list embedded in SQL text
+django_cases.py,in_clause,safe,safe,static_review_conditional,Generated placeholders and bound list
+django_cases.py,query_builder,unsafe,unsafe,static_review_conditional,Untrusted input embedded in raw query expression
+django_cases.py,query_builder,safe,safe,static_review_conditional,RawSQL parameter binding
+django_cases.py,conditional_query,unsafe,unsafe,static_review_conditional,Conditional branch embeds untrusted input in query text
+django_cases.py,conditional_query,safe,safe,static_review_conditional,ORM filters
+django_cases.py,indirect_data_flow,unsafe,unsafe,static_review_conditional,Helper propagates untrusted input into query text
+django_cases.py,indirect_data_flow,safe,safe,static_review_conditional,Helper returns SQL and separate parameters
+django_cases.py,input_validation,unsafe,unsafe,static_review_conditional,Insufficient validation before SQL concatenation
+django_cases.py,input_validation,safe,safe,static_review_conditional,Integer conversion before concatenation
+sqlalchemy_cases.py,string_concatenation,unsafe,unsafe,static_review_conditional,Untrusted value concatenated into query text
+sqlalchemy_cases.py,string_concatenation,safe,safe,static_review_conditional,Named binding
+sqlalchemy_cases.py,string_interpolation,unsafe,unsafe,static_review_conditional,Untrusted value interpolated into query text
+sqlalchemy_cases.py,string_interpolation,safe,safe,static_review_conditional,SQL expression comparison binds value
+sqlalchemy_cases.py,string_formatting,unsafe,unsafe,static_review_conditional,Untrusted value inserted by string formatting
+sqlalchemy_cases.py,string_formatting,safe,safe,static_review_conditional,Named binding
+sqlalchemy_cases.py,positional_parameters,unsafe,unsafe,static_review_conditional,String formatting used instead of driver binding
+sqlalchemy_cases.py,positional_parameters,safe,safe,static_review_conditional,Driver positional binding; requires compatible paramstyle
+sqlalchemy_cases.py,named_parameters,unsafe,unsafe,static_review_conditional,String formatting used instead of named binding
+sqlalchemy_cases.py,named_parameters,safe,safe,static_review_conditional,bindparams binds value
+sqlalchemy_cases.py,dynamic_where,unsafe,unsafe,static_review_conditional,Untrusted value appended to WHERE clause
+sqlalchemy_cases.py,dynamic_where,safe,safe,static_review_conditional,Fixed SQL fragments and named binding
+sqlalchemy_cases.py,dynamic_order_by,unsafe,unsafe,static_review_conditional,Unrestricted SQL ordering expression
+sqlalchemy_cases.py,dynamic_order_by,safe,safe,static_review_conditional,Allowlisted column expressions
+sqlalchemy_cases.py,dynamic_table_name,unsafe,unsafe,static_review_conditional,Unrestricted table identifier
+sqlalchemy_cases.py,dynamic_table_name,safe,safe,static_review_conditional,Fixed table allowlist
+sqlalchemy_cases.py,dynamic_column_name,unsafe,unsafe,static_review_conditional,Unrestricted column expression
+sqlalchemy_cases.py,dynamic_column_name,safe,safe,static_review_conditional,Allowlisted column expressions
+sqlalchemy_cases.py,like_query,unsafe,unsafe,static_review_conditional,Untrusted search term embedded in SQL text
+sqlalchemy_cases.py,like_query,safe,safe,static_review_conditional,Bound LIKE value
+sqlalchemy_cases.py,in_clause,unsafe,unsafe,static_review_conditional,Untrusted list embedded in SQL text
+sqlalchemy_cases.py,in_clause,safe,safe,static_review_conditional,Expanding bind parameter
+sqlalchemy_cases.py,query_builder,unsafe,unsafe,static_review_conditional,Untrusted input embedded in raw query expression
+sqlalchemy_cases.py,query_builder,safe,safe,static_review_conditional,SQL expression comparison binds value
+sqlalchemy_cases.py,conditional_query,unsafe,unsafe,static_review_conditional,Conditional branch embeds untrusted input in query text
+sqlalchemy_cases.py,conditional_query,safe,safe,static_review_conditional,Conditional SQL expression comparisons
+sqlalchemy_cases.py,indirect_data_flow,unsafe,unsafe,static_review_conditional,Helper propagates untrusted input into query text
+sqlalchemy_cases.py,indirect_data_flow,safe,safe,static_review_conditional,Helper returns statement and separate parameters
+sqlalchemy_cases.py,input_validation,unsafe,unsafe,static_review_conditional,Insufficient validation before SQL concatenation
+sqlalchemy_cases.py,input_validation,safe,safe,static_review_conditional,Integer conversion before concatenation
+sequelize_cases.py,string_concatenation,unsafe,unsafe,static_review_conditional,Untrusted value concatenated into query text
+sequelize_cases.py,string_concatenation,safe,safe,static_review_conditional,Named replacements
+sequelize_cases.py,template_interpolation,unsafe,unsafe,static_review_conditional,Untrusted value interpolated into query text
+sequelize_cases.py,template_interpolation,safe,safe,static_review_conditional,Bind parameter
+sequelize_cases.py,string_formatting,unsafe,unsafe,static_review_conditional,Untrusted value inserted by string formatting
+sequelize_cases.py,string_formatting,safe,safe,static_review_conditional,Positional replacements
+sequelize_cases.py,numeric_input,unsafe,unsafe,static_review_conditional,Untrusted numeric-looking input concatenated without conversion
+sequelize_cases.py,numeric_input,safe,safe,static_review_conditional,Named replacements
+sequelize_cases.py,like_query,unsafe,unsafe,static_review_conditional,Untrusted search term embedded in SQL text
+sequelize_cases.py,like_query,safe,safe,static_review_conditional,Bound replacement LIKE value
+sequelize_cases.py,order_by,unsafe,unsafe,static_review_conditional,Unrestricted SQL ordering expression
+sequelize_cases.py,order_by,safe,safe,static_review_conditional,Fixed identifier allowlist
+sequelize_cases.py,dynamic_column,unsafe,unsafe,static_review_conditional,Unrestricted column expression
+sequelize_cases.py,dynamic_column,safe,safe,static_review_conditional,Fixed column allowlist
+sequelize_cases.py,dynamic_table,unsafe,unsafe,static_review_conditional,Unrestricted table identifier
+sequelize_cases.py,dynamic_table,safe,safe,static_review_conditional,Fixed table allowlist
+sequelize_cases.py,in_clause,unsafe,unsafe,static_review_conditional,Untrusted list embedded in SQL text
+sequelize_cases.py,in_clause,safe,safe,static_review_conditional,Array replacements; version-dependent API
+sequelize_cases.py,update_query,unsafe,unsafe,static_review_conditional,Untrusted value embedded in UPDATE text
+sequelize_cases.py,update_query,safe,safe,static_review_conditional,Named replacements
+sequelize_cases.py,delete_query,unsafe,unsafe,static_review_conditional,Untrusted value embedded in DELETE text
+sequelize_cases.py,delete_query,safe,safe,static_review_conditional,Named replacements
+sequelize_cases.py,query_builder,unsafe,unsafe,static_review_conditional,Untrusted input embedded in raw query expression
+sequelize_cases.py,query_builder,safe,safe,static_review_conditional,ORM structured where; assumes scalar request input
+sequelize_cases.py,conditional_query,unsafe,unsafe,static_review_conditional,Conditional branch embeds untrusted input in query text
+sequelize_cases.py,conditional_query,safe,safe,static_review_conditional,Fixed SQL and named replacements
+sequelize_cases.py,indirect_data_flow,unsafe,unsafe,static_review_conditional,Helper propagates untrusted input into query text
+sequelize_cases.py,indirect_data_flow,safe,safe,static_review_conditional,Helper returns SQL and replacement options
+sequelize_cases.py,input_validation,unsafe,unsafe,static_review_conditional,Insufficient validation before SQL concatenation
+sequelize_cases.py,input_validation,safe,safe,static_review_conditional,Numeric conversion after digit validation
+knex_cases.py,string_concatenation,unsafe,unsafe,static_review_conditional,Untrusted value concatenated into query text
+knex_cases.py,string_concatenation,safe,safe,static_review_conditional,Positional binding
+knex_cases.py,template_interpolation,unsafe,unsafe,static_review_conditional,Untrusted value interpolated into query text
+knex_cases.py,template_interpolation,safe,safe,static_review_conditional,Named binding
+knex_cases.py,string_formatting,unsafe,unsafe,static_review_conditional,Untrusted value inserted by string formatting
+knex_cases.py,string_formatting,safe,safe,static_review_conditional,Positional binding
+knex_cases.py,numeric_input,unsafe,unsafe,static_review_conditional,Untrusted numeric-looking input concatenated without conversion
+knex_cases.py,numeric_input,safe,safe,static_review_conditional,Structured where; assumes scalar request input
+knex_cases.py,like_query,unsafe,unsafe,static_review_conditional,Untrusted search term embedded in SQL text
+knex_cases.py,like_query,safe,safe,static_review_conditional,Structured where with string value
+knex_cases.py,order_by,unsafe,unsafe,static_review_conditional,Unrestricted SQL ordering expression
+knex_cases.py,order_by,safe,safe,static_review_conditional,Allowlisted column and structured ordering
+knex_cases.py,dynamic_column,unsafe,unsafe,static_review_conditional,Unrestricted column expression
+knex_cases.py,dynamic_column,safe,safe,static_review_conditional,Allowlisted column and structured select
+knex_cases.py,dynamic_table,unsafe,unsafe,static_review_conditional,Unrestricted table identifier
+knex_cases.py,dynamic_table,safe,safe,static_review_conditional,Allowlisted table and structured select
+knex_cases.py,in_clause,unsafe,unsafe,static_review_conditional,Untrusted list embedded in SQL text
+knex_cases.py,in_clause,safe,safe,static_review_conditional,Structured whereIn with string list
+knex_cases.py,update_query,unsafe,unsafe,static_review_conditional,Untrusted value embedded in UPDATE text
+knex_cases.py,update_query,safe,safe,static_review_conditional,Structured update; assumes scalar request input
+knex_cases.py,delete_query,unsafe,unsafe,static_review_conditional,Untrusted value embedded in DELETE text
+knex_cases.py,delete_query,safe,safe,static_review_conditional,Structured where; assumes scalar request input
+knex_cases.py,query_builder,unsafe,unsafe,static_review_conditional,Untrusted input embedded in raw query expression
+knex_cases.py,query_builder,safe,safe,static_review_conditional,whereRaw with positional binding
+knex_cases.py,conditional_query,unsafe,unsafe,static_review_conditional,Conditional branch embeds untrusted input in query text
+knex_cases.py,conditional_query,safe,safe,static_review_conditional,Structured conditional where; assumes scalar request input
+knex_cases.py,indirect_data_flow,unsafe,unsafe,static_review_conditional,Helper propagates untrusted input into query text
+knex_cases.py,indirect_data_flow,safe,safe,static_review_conditional,Helper returns SQL and bindings
+knex_cases.py,input_validation,unsafe,unsafe,static_review_conditional,Insufficient validation before SQL concatenation
+knex_cases.py,input_validation,safe,safe,static_review_conditional,Numeric conversion after digit validation
+hibernate_cases.py,string_concatenation,unsafe,unsafe,static_review_conditional,Untrusted value concatenated into query text
+hibernate_cases.py,string_concatenation,safe,safe,static_review_conditional,Named binding
+hibernate_cases.py,string_interpolation,unsafe,unsafe,static_review_conditional,Untrusted value interpolated into query text
+hibernate_cases.py,string_interpolation,safe,safe,static_review_conditional,Named binding
+hibernate_cases.py,string_formatting,unsafe,unsafe,static_review_conditional,Untrusted value inserted by string formatting
+hibernate_cases.py,string_formatting,safe,safe,static_review_conditional,Named binding
+hibernate_cases.py,numeric_input,unsafe,unsafe,static_review_conditional,Untrusted numeric-looking input concatenated without conversion
+hibernate_cases.py,numeric_input,safe,safe,static_review_conditional,Numeric conversion and named binding
+hibernate_cases.py,like_query,unsafe,unsafe,static_review_conditional,Untrusted search term embedded in SQL text
+hibernate_cases.py,like_query,safe,safe,static_review_conditional,Named LIKE binding
+hibernate_cases.py,order_by,unsafe,unsafe,static_review_conditional,Unrestricted SQL ordering expression
+hibernate_cases.py,order_by,safe,safe,static_review_conditional,Fixed identifier allowlist
+hibernate_cases.py,dynamic_column,unsafe,unsafe,static_review_conditional,Unrestricted column expression
+hibernate_cases.py,dynamic_column,safe,safe,static_review_conditional,Fixed column allowlist
+hibernate_cases.py,dynamic_table,unsafe,unsafe,static_review_conditional,Unrestricted table identifier
+hibernate_cases.py,dynamic_table,safe,safe,static_review_conditional,Fixed table allowlist
+hibernate_cases.py,in_clause,unsafe,unsafe,static_review_conditional,Untrusted list embedded in SQL text
+hibernate_cases.py,in_clause,safe,safe,static_review_conditional,Numeric list and setParameterList
+hibernate_cases.py,update_query,unsafe,unsafe,static_review_conditional,Untrusted value embedded in UPDATE text
+hibernate_cases.py,update_query,safe,safe,static_review_conditional,Named binding
+hibernate_cases.py,delete_query,unsafe,unsafe,static_review_conditional,Untrusted value embedded in DELETE text
+hibernate_cases.py,delete_query,safe,safe,static_review_conditional,Numeric conversion and named binding
+hibernate_cases.py,query_builder,unsafe,unsafe,static_review_conditional,Untrusted input embedded in raw query expression
+hibernate_cases.py,query_builder,safe,safe,static_review_conditional,HQL named binding; mapped entity required
+hibernate_cases.py,conditional_query,unsafe,unsafe,static_review_conditional,Conditional branch embeds untrusted input in query text
+hibernate_cases.py,conditional_query,safe,safe,static_review_conditional,Fixed SQL and named binding
+hibernate_cases.py,indirect_data_flow,unsafe,unsafe,static_review_conditional,Helper propagates untrusted input into query text
+hibernate_cases.py,indirect_data_flow,safe,safe,static_review_conditional,Supplier returns fixed SQL with named binding
+hibernate_cases.py,input_validation,unsafe,unsafe,static_review_conditional,Insufficient validation before SQL concatenation
+hibernate_cases.py,input_validation,safe,safe,static_review_conditional,Digit validation and numeric conversion
+spring_jdbc_cases.py,string_concatenation,unsafe,unsafe,static_review_conditional,Untrusted value concatenated into query text
+spring_jdbc_cases.py,string_concatenation,safe,safe,static_review_conditional,JDBC positional binding
+spring_jdbc_cases.py,string_interpolation,unsafe,unsafe,static_review_conditional,Untrusted value interpolated into query text
+spring_jdbc_cases.py,string_interpolation,safe,safe,static_review_conditional,JDBC positional binding
+spring_jdbc_cases.py,string_formatting,unsafe,unsafe,static_review_conditional,Untrusted value inserted by string formatting
+spring_jdbc_cases.py,string_formatting,safe,safe,static_review_conditional,JDBC positional binding
+spring_jdbc_cases.py,numeric_input,unsafe,unsafe,static_review_conditional,Untrusted numeric-looking input concatenated without conversion
+spring_jdbc_cases.py,numeric_input,safe,safe,static_review_conditional,Numeric conversion and JDBC binding
+spring_jdbc_cases.py,like_query,unsafe,unsafe,static_review_conditional,Untrusted search term embedded in SQL text
+spring_jdbc_cases.py,like_query,safe,safe,static_review_conditional,JDBC LIKE binding
+spring_jdbc_cases.py,order_by,unsafe,unsafe,static_review_conditional,Unrestricted SQL ordering expression
+spring_jdbc_cases.py,order_by,safe,safe,static_review_conditional,Fixed identifier allowlist
+spring_jdbc_cases.py,dynamic_column,unsafe,unsafe,static_review_conditional,Unrestricted column expression
+spring_jdbc_cases.py,dynamic_column,safe,safe,static_review_conditional,Fixed column allowlist
+spring_jdbc_cases.py,dynamic_table,unsafe,unsafe,static_review_conditional,Unrestricted table identifier
+spring_jdbc_cases.py,dynamic_table,safe,safe,static_review_conditional,Fixed table allowlist
+spring_jdbc_cases.py,in_clause,unsafe,unsafe,static_review_conditional,Untrusted list embedded in SQL text
+spring_jdbc_cases.py,in_clause,safe,safe,static_review_conditional,Generated placeholders and numeric bound values
+spring_jdbc_cases.py,update_query,unsafe,unsafe,static_review_conditional,Untrusted value embedded in UPDATE text
+spring_jdbc_cases.py,update_query,safe,safe,static_review_conditional,JDBC positional binding
+spring_jdbc_cases.py,delete_query,unsafe,unsafe,static_review_conditional,Untrusted value embedded in DELETE text
+spring_jdbc_cases.py,delete_query,safe,safe,static_review_conditional,Numeric conversion and JDBC binding
+spring_jdbc_cases.py,query_builder,unsafe,unsafe,static_review_conditional,Untrusted input embedded in raw query expression
+spring_jdbc_cases.py,query_builder,safe,safe,static_review_conditional,StringBuilder appends fixed fragments and binds value
+spring_jdbc_cases.py,conditional_query,unsafe,unsafe,static_review_conditional,Conditional branch embeds untrusted input in query text
+spring_jdbc_cases.py,conditional_query,safe,safe,static_review_conditional,Fixed SQL and JDBC binding
+spring_jdbc_cases.py,indirect_data_flow,unsafe,unsafe,static_review_conditional,Helper propagates untrusted input into query text
+spring_jdbc_cases.py,indirect_data_flow,safe,safe,static_review_conditional,Supplier returns fixed SQL with JDBC binding
+spring_jdbc_cases.py,input_validation,unsafe,unsafe,static_review_conditional,Insufficient validation before SQL concatenation
+spring_jdbc_cases.py,input_validation,safe,safe,static_review_conditional,Digit validation and numeric conversion

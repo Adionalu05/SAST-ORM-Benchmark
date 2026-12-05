@@ -1,0 +1,35 @@
+executing /workspace/configs/default/joern/joern_baseline.sc with params=Map(cpgFile -> /workspace/workspace/benchmark-python-cpg.bin, language -> python, output -> /workspace/results/repetitions/joern/baseline_run1_python.txt)
+Creating project `benchmark-python-cpg.bin` for CPG at `/workspace/workspace/benchmark-python-cpg.bin`
+Creating working copy of CPG to be safe
+Loading base CPG from: /tmp/workspace/benchmark-python-cpg.bin/cpg.bin.tmp
+Overlay dataflowOss already exists - skipping
+The graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit
+Language: python
+Detected files: 26
+django/B001_unsafe.py
+django/B002_safe.py
+django/B003_unsafe.py
+django/B013_unsafe.py
+django/B014_safe.py
+django/B019_unsafe.py
+django/B025_unsafe.py
+django/B027_unsafe.py
+django/B028_safe.py
+django/B029_unsafe.py
+django/B030_safe.py
+sqlalchemy/B031_unsafe.py
+sqlalchemy/B033_unsafe.py
+sqlalchemy/B035_unsafe.py
+sqlalchemy/B039_unsafe.py
+sqlalchemy/B041_unsafe.py
+sqlalchemy/B043_unsafe.py
+sqlalchemy/B045_unsafe.py
+sqlalchemy/B046_safe.py
+sqlalchemy/B047_unsafe.py
+sqlalchemy/B049_unsafe.py
+sqlalchemy/B053_unsafe.py
+sqlalchemy/B055_unsafe.py
+sqlalchemy/B057_unsafe.py
+sqlalchemy/B059_unsafe.py
+sqlalchemy/B060_safe.py
+closing/saving project `benchmark-python-cpg.bin`

@@ -1,0 +1,21 @@
+Tool,Mode,Case_ID,Language,Framework,CWE,Pattern,Ground_Truth,Prediction,Error
+semgrep,default,P002,Python,Django,CWE-89,parameterized_query,safe,unsafe,FP
+semgrep,default,P007,JavaScript,Knex.js,CWE-89,template_interpolation,unsafe,safe,FN
+semgrep,default,P009,Java,Hibernate,CWE-89,string_concatenation,unsafe,safe,FN
+opengrep,default,P002,Python,Django,CWE-89,parameterized_query,safe,unsafe,FP
+opengrep,default,P007,JavaScript,Knex.js,CWE-89,template_interpolation,unsafe,safe,FN
+opengrep,default,P009,Java,Hibernate,CWE-89,string_concatenation,unsafe,safe,FN
+sonarqube,default,P001,Python,Django,CWE-89,string_interpolation,unsafe,safe,FN
+sonarqube,default,P003,Python,SQLAlchemy,CWE-89,string_interpolation,unsafe,safe,FN
+sonarqube,default,P005,JavaScript,Sequelize,CWE-89,template_interpolation,unsafe,safe,FN
+sonarqube,default,P007,JavaScript,Knex.js,CWE-89,template_interpolation,unsafe,safe,FN
+sonarqube,default,P009,Java,Hibernate,CWE-89,string_concatenation,unsafe,safe,FN
+sonarqube,tuned,P001,Python,Django,CWE-89,string_interpolation,unsafe,safe,FN
+sonarqube,tuned,P003,Python,SQLAlchemy,CWE-89,string_interpolation,unsafe,safe,FN
+sonarqube,tuned,P005,JavaScript,Sequelize,CWE-89,template_interpolation,unsafe,safe,FN
+sonarqube,tuned,P007,JavaScript,Knex.js,CWE-89,template_interpolation,unsafe,safe,FN
+sonarqube,tuned,P009,Java,Hibernate,CWE-89,string_concatenation,unsafe,safe,FN
+joern,baseline,P002,Python,Django,CWE-89,parameterized_query,safe,unsafe,FP
+joern,baseline,P006,JavaScript,Sequelize,CWE-89,bound_parameters,safe,unsafe,FP
+joern,baseline,P008,JavaScript,Knex.js,CWE-89,parameterized_query,safe,unsafe,FP
+joern,baseline,P012,Java,Spring JDBC,CWE-89,parameterized_query,safe,unsafe,FP

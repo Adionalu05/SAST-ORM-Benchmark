@@ -1,0 +1,62 @@
+=== RUNTIME STATISTICAL ANALYSIS ===
+
+SEMGREP - default
+Runs: 3
+Mean: 16.2386 seconds
+Standard deviation: 5.1155
+Variance: 26.1683
+CV: 31.50%
+
+SEMGREP - tuned
+Runs: 3
+Mean: 8.5996 seconds
+Standard deviation: 0.6991
+Variance: 0.4887
+CV: 8.13%
+
+OPENGREP - default
+Runs: 3
+Mean: 15.1969 seconds
+Standard deviation: 0.2146
+Variance: 0.0461
+CV: 1.41%
+
+OPENGREP - tuned
+Runs: 3
+Mean: 1.8071 seconds
+Standard deviation: 0.1086
+Variance: 0.0118
+CV: 6.01%
+
+SONARQUBE - default
+Runs: 3
+Mean: 50.8339 seconds
+Standard deviation: 3.4757
+Variance: 12.0803
+CV: 6.84%
+
+SONARQUBE - tuned
+Runs: 3
+Mean: 54.6926 seconds
+Standard deviation: 3.2240
+Variance: 10.3943
+CV: 5.89%
+
+JOERN - baseline
+Runs: 3
+Mean: 62.1039 seconds
+Standard deviation: 4.6165
+Variance: 21.3121
+CV: 7.43%
+
+JOERN - tuned
+Runs: 3
+Mean: 65.9497 seconds
+Standard deviation: 2.5973
+Variance: 6.7460
+CV: 3.94%
+
+Total configurations: 8
+Total repetitions: 24
+RUNTIME VALIDATION: PASSED
+Saved: results/statistics/runtime_statistics.csv

@@ -1,0 +1,918 @@
+make validate
+make[1]: Entering directory '/home/adiona/SAST-ORM-Benchmark'
+sha256sum -c environment/frozen_dataset_sha256.txt
+benchmark/java/hibernate/B121_unsafe.java: OK
+benchmark/java/hibernate/B122_safe.java: OK
+benchmark/java/hibernate/B123_unsafe.java: OK
+benchmark/java/hibernate/B124_safe.java: OK
+benchmark/java/hibernate/B125_unsafe.java: OK
+benchmark/java/hibernate/B126_safe.java: OK
+benchmark/java/hibernate/B127_unsafe.java: OK
+benchmark/java/hibernate/B128_safe.java: OK
+benchmark/java/hibernate/B129_unsafe.java: OK
+benchmark/java/hibernate/B130_safe.java: OK
+benchmark/java/hibernate/B131_unsafe.java: OK
+benchmark/java/hibernate/B132_safe.java: OK
+benchmark/java/hibernate/B133_unsafe.java: OK
+benchmark/java/hibernate/B134_safe.java: OK
+benchmark/java/hibernate/B135_unsafe.java: OK
+benchmark/java/hibernate/B136_safe.java: OK
+benchmark/java/hibernate/B137_unsafe.java: OK
+benchmark/java/hibernate/B138_safe.java: OK
+benchmark/java/hibernate/B139_unsafe.java: OK
+benchmark/java/hibernate/B140_safe.java: OK
+benchmark/java/hibernate/B141_unsafe.java: OK
+benchmark/java/hibernate/B142_safe.java: OK
+benchmark/java/hibernate/B143_unsafe.java: OK
+benchmark/java/hibernate/B144_safe.java: OK
+benchmark/java/hibernate/B145_unsafe.java: OK
+benchmark/java/hibernate/B146_safe.java: OK
+benchmark/java/hibernate/B147_unsafe.java: OK
+benchmark/java/hibernate/B148_safe.java: OK
+benchmark/java/hibernate/B149_unsafe.java: OK
+benchmark/java/hibernate/B150_safe.java: OK
+benchmark/java/spring_jdbc/B151_unsafe.java: OK
+benchmark/java/spring_jdbc/B152_safe.java: OK
+benchmark/java/spring_jdbc/B153_unsafe.java: OK
+benchmark/java/spring_jdbc/B154_safe.java: OK
+benchmark/java/spring_jdbc/B155_unsafe.java: OK
+benchmark/java/spring_jdbc/B156_safe.java: OK
+benchmark/java/spring_jdbc/B157_unsafe.java: OK
+benchmark/java/spring_jdbc/B158_safe.java: OK
+benchmark/java/spring_jdbc/B159_unsafe.java: OK
+benchmark/java/spring_jdbc/B160_safe.java: OK
+benchmark/java/spring_jdbc/B161_unsafe.java: OK
+benchmark/java/spring_jdbc/B162_safe.java: OK
+benchmark/java/spring_jdbc/B163_unsafe.java: OK
+benchmark/java/spring_jdbc/B164_safe.java: OK
+benchmark/java/spring_jdbc/B165_unsafe.java: OK
+benchmark/java/spring_jdbc/B166_safe.java: OK
+benchmark/java/spring_jdbc/B167_unsafe.java: OK
+benchmark/java/spring_jdbc/B168_safe.java: OK
+benchmark/java/spring_jdbc/B169_unsafe.java: OK
+benchmark/java/spring_jdbc/B170_safe.java: OK
+benchmark/java/spring_jdbc/B171_unsafe.java: OK
+benchmark/java/spring_jdbc/B172_safe.java: OK
+benchmark/java/spring_jdbc/B173_unsafe.java: OK
+benchmark/java/spring_jdbc/B174_safe.java: OK
+benchmark/java/spring_jdbc/B175_unsafe.java: OK
+benchmark/java/spring_jdbc/B176_safe.java: OK
+benchmark/java/spring_jdbc/B177_unsafe.java: OK
+benchmark/java/spring_jdbc/B178_safe.java: OK
+benchmark/java/spring_jdbc/B179_unsafe.java: OK
+benchmark/java/spring_jdbc/B180_safe.java: OK
+benchmark/javascript/knex/B091_unsafe.js: OK
+benchmark/javascript/knex/B092_safe.js: OK
+benchmark/javascript/knex/B093_unsafe.js: OK
+benchmark/javascript/knex/B094_safe.js: OK
+benchmark/javascript/knex/B095_unsafe.js: OK
+benchmark/javascript/knex/B096_safe.js: OK
+benchmark/javascript/knex/B097_unsafe.js: OK
+benchmark/javascript/knex/B098_safe.js: OK
+benchmark/javascript/knex/B099_unsafe.js: OK
+benchmark/javascript/knex/B100_safe.js: OK
+benchmark/javascript/knex/B101_unsafe.js: OK
+benchmark/javascript/knex/B102_safe.js: OK
+benchmark/javascript/knex/B103_unsafe.js: OK
+benchmark/javascript/knex/B104_safe.js: OK
+benchmark/javascript/knex/B105_unsafe.js: OK
+benchmark/javascript/knex/B106_safe.js: OK
+benchmark/javascript/knex/B107_unsafe.js: OK
+benchmark/javascript/knex/B108_safe.js: OK
+benchmark/javascript/knex/B109_unsafe.js: OK
+benchmark/javascript/knex/B110_safe.js: OK
+benchmark/javascript/knex/B111_unsafe.js: OK
+benchmark/javascript/knex/B112_safe.js: OK
+benchmark/javascript/knex/B113_unsafe.js: OK
+benchmark/javascript/knex/B114_safe.js: OK
+benchmark/javascript/knex/B115_unsafe.js: OK
+benchmark/javascript/knex/B116_safe.js: OK
+benchmark/javascript/knex/B117_unsafe.js: OK
+benchmark/javascript/knex/B118_safe.js: OK
+benchmark/javascript/knex/B119_unsafe.js: OK
+benchmark/javascript/knex/B120_safe.js: OK
+benchmark/javascript/sequelize/B061_unsafe.js: OK
+benchmark/javascript/sequelize/B062_safe.js: OK
+benchmark/javascript/sequelize/B063_unsafe.js: OK
+benchmark/javascript/sequelize/B064_safe.js: OK
+benchmark/javascript/sequelize/B065_unsafe.js: OK
+benchmark/javascript/sequelize/B066_safe.js: OK
+benchmark/javascript/sequelize/B067_unsafe.js: OK
+benchmark/javascript/sequelize/B068_safe.js: OK
+benchmark/javascript/sequelize/B069_unsafe.js: OK
+benchmark/javascript/sequelize/B070_safe.js: OK
+benchmark/javascript/sequelize/B071_unsafe.js: OK
+benchmark/javascript/sequelize/B072_safe.js: OK
+benchmark/javascript/sequelize/B073_unsafe.js: OK
+benchmark/javascript/sequelize/B074_safe.js: OK
+benchmark/javascript/sequelize/B075_unsafe.js: OK
+benchmark/javascript/sequelize/B076_safe.js: OK
+benchmark/javascript/sequelize/B077_unsafe.js: OK
+benchmark/javascript/sequelize/B078_safe.js: OK
+benchmark/javascript/sequelize/B079_unsafe.js: OK
+benchmark/javascript/sequelize/B080_safe.js: OK
+benchmark/javascript/sequelize/B081_unsafe.js: OK
+benchmark/javascript/sequelize/B082_safe.js: OK
+benchmark/javascript/sequelize/B083_unsafe.js: OK
+benchmark/javascript/sequelize/B084_safe.js: OK
+benchmark/javascript/sequelize/B085_unsafe.js: OK
+benchmark/javascript/sequelize/B086_safe.js: OK
+benchmark/javascript/sequelize/B087_unsafe.js: OK
+benchmark/javascript/sequelize/B088_safe.js: OK
+benchmark/javascript/sequelize/B089_unsafe.js: OK
+benchmark/javascript/sequelize/B090_safe.js: OK
+benchmark/python/django/B001_unsafe.py: OK
+benchmark/python/django/B002_safe.py: OK
+benchmark/python/django/B003_unsafe.py: OK
+benchmark/python/django/B004_safe.py: OK
+benchmark/python/django/B005_unsafe.py: OK
+benchmark/python/django/B006_safe.py: OK
+benchmark/python/django/B007_unsafe.py: OK
+benchmark/python/django/B008_safe.py: OK
+benchmark/python/django/B009_unsafe.py: OK
+benchmark/python/django/B010_safe.py: OK
+benchmark/python/django/B011_unsafe.py: OK
+benchmark/python/django/B012_safe.py: OK
+benchmark/python/django/B013_unsafe.py: OK
+benchmark/python/django/B014_safe.py: OK
+benchmark/python/django/B015_unsafe.py: OK
+benchmark/python/django/B016_safe.py: OK
+benchmark/python/django/B017_unsafe.py: OK
+benchmark/python/django/B018_safe.py: OK
+benchmark/python/django/B019_unsafe.py: OK
+benchmark/python/django/B020_safe.py: OK
+benchmark/python/django/B021_unsafe.py: OK
+benchmark/python/django/B022_safe.py: OK
+benchmark/python/django/B023_unsafe.py: OK
+benchmark/python/django/B024_safe.py: OK
+benchmark/python/django/B025_unsafe.py: OK
+benchmark/python/django/B026_safe.py: OK
+benchmark/python/django/B027_unsafe.py: OK
+benchmark/python/django/B028_safe.py: OK
+benchmark/python/django/B029_unsafe.py: OK
+benchmark/python/django/B030_safe.py: OK
+benchmark/python/sqlalchemy/B031_unsafe.py: OK
+benchmark/python/sqlalchemy/B032_safe.py: OK
+benchmark/python/sqlalchemy/B033_unsafe.py: OK
+benchmark/python/sqlalchemy/B034_safe.py: OK
+benchmark/python/sqlalchemy/B035_unsafe.py: OK
+benchmark/python/sqlalchemy/B036_safe.py: OK
+benchmark/python/sqlalchemy/B037_unsafe.py: OK
+benchmark/python/sqlalchemy/B038_safe.py: OK
+benchmark/python/sqlalchemy/B039_unsafe.py: OK
+benchmark/python/sqlalchemy/B040_safe.py: OK
+benchmark/python/sqlalchemy/B041_unsafe.py: OK
+benchmark/python/sqlalchemy/B042_safe.py: OK
+benchmark/python/sqlalchemy/B043_unsafe.py: OK
+benchmark/python/sqlalchemy/B044_safe.py: OK
+benchmark/python/sqlalchemy/B045_unsafe.py: OK
+benchmark/python/sqlalchemy/B046_safe.py: OK
+benchmark/python/sqlalchemy/B047_unsafe.py: OK
+benchmark/python/sqlalchemy/B048_safe.py: OK
+benchmark/python/sqlalchemy/B049_unsafe.py: OK
+benchmark/python/sqlalchemy/B050_safe.py: OK
+benchmark/python/sqlalchemy/B051_unsafe.py: OK
+benchmark/python/sqlalchemy/B052_safe.py: OK
+benchmark/python/sqlalchemy/B053_unsafe.py: OK
+benchmark/python/sqlalchemy/B054_safe.py: OK
+benchmark/python/sqlalchemy/B055_unsafe.py: OK
+benchmark/python/sqlalchemy/B056_safe.py: OK
+benchmark/python/sqlalchemy/B057_unsafe.py: OK
+benchmark/python/sqlalchemy/B058_safe.py: OK
+benchmark/python/sqlalchemy/B059_unsafe.py: OK
+benchmark/python/sqlalchemy/B060_safe.py: OK
+ground_truth/labels.csv: OK
+ground_truth/semantic_review.csv: OK
+benchmark/pom.xml: OK
+sha256sum -c environment/frozen_configs_sha256.txt
+configs/default/joern/joern_baseline.sc: OK
+configs/default/opengrep-default-original.yaml: OK
+configs/default/opengrep-default.yaml: OK
+configs/default/semgrep-default.yaml: OK
+configs/default/sonarqube/java_core.xml: OK
+configs/default/sonarqube/javascript_core.xml: OK
+configs/default/sonarqube/python_core.xml: OK
+configs/tuned/joern/joern_tuned.sc: OK
+configs/tuned/opengrep-custom.yaml: OK
+configs/tuned/semgrep-custom.yaml: OK
+configs/tuned/sonarqube/java_comprehensive.xml: OK
+configs/tuned/sonarqube/javascript_comprehensive.xml: OK
+configs/tuned/sonarqube/python_comprehensive.xml: OK
+INTEGRITY VALIDATION: PASSED
+make[1]: Leaving directory '/home/adiona/SAST-ORM-Benchmark'
+make evaluate
+make[1]: Entering directory '/home/adiona/SAST-ORM-Benchmark'
+.venv/bin/python scripts/evaluate_semgrep_full.py --mode default
+=== SEMGREP FULL BENCHMARK - DEFAULT ===
+Total cases: 180
+Scanned files: 180
+Total findings: 100
+CWE-89 findings: 70
+Unique detected files: 58
+
+Confusion Matrix:
+TP: 43
+TN: 75
+FP: 15
+FN: 47
+
+Performance Metrics:
+Precision: 74.14%
+Recall: 47.78%
+F1-score: 58.11%
+Accuracy: 65.56%
+
+Evaluation saved successfully.
+.venv/bin/python scripts/evaluate_semgrep_full.py --mode tuned
+=== SEMGREP FULL BENCHMARK - TUNED ===
+Total cases: 180
+Scanned files: 180
+Total findings: 39
+CWE-89 findings: 39
+Unique detected files: 39
+
+Confusion Matrix:
+TP: 30
+TN: 81
+FP: 9
+FN: 60
+
+Performance Metrics:
+Precision: 76.92%
+Recall: 33.33%
+F1-score: 46.51%
+Accuracy: 61.67%
+
+Evaluation saved successfully.
+.venv/bin/python scripts/evaluate_opengrep_full.py --mode default
+=== OPENGREP FULL BENCHMARK - DEFAULT ===
+Total cases: 180
+Scanned files: 180
+Total findings: 100
+CWE-89 findings: 70
+Unique detected files: 58
+
+Confusion Matrix:
+TP: 43
+TN: 75
+FP: 15
+FN: 47
+
+Performance Metrics:
+Precision: 74.14%
+Recall: 47.78%
+F1-score: 58.11%
+Accuracy: 65.56%
+
+Evaluation saved successfully.
+.venv/bin/python scripts/evaluate_opengrep_full.py --mode tuned
+=== OPENGREP FULL BENCHMARK - TUNED ===
+Total cases: 180
+Scanned files: 180
+Total findings: 39
+CWE-89 findings: 39
+Unique detected files: 39
+
+Confusion Matrix:
+TP: 30
+TN: 81
+FP: 9
+FN: 60
+
+Performance Metrics:
+Precision: 76.92%
+Recall: 33.33%
+F1-score: 46.51%
+Accuracy: 61.67%
+
+Evaluation saved successfully.
+.venv/bin/python scripts/evaluate_sonarqube_full.py --mode default
+=== SONARQUBE FULL BENCHMARK - DEFAULT ===
+Total cases: 180
+Total findings: 26
+SQL-related findings: 26
+Unique detected files: 26
+
+Confusion Matrix:
+TP: 20
+TN: 84
+FP: 6
+FN: 70
+
+Performance Metrics:
+Precision: 76.92%
+Recall: 22.22%
+F1-score: 34.48%
+Accuracy: 57.78%
+
+Evaluation saved successfully.
+.venv/bin/python scripts/evaluate_sonarqube_full.py --mode tuned
+=== SONARQUBE FULL BENCHMARK - TUNED ===
+Total cases: 180
+Total findings: 156
+SQL-related findings: 26
+Unique detected files: 26
+
+Confusion Matrix:
+TP: 20
+TN: 84
+FP: 6
+FN: 70
+
+Performance Metrics:
+Precision: 76.92%
+Recall: 22.22%
+F1-score: 34.48%
+Accuracy: 57.78%
+
+Evaluation saved successfully.
+.venv/bin/python scripts/evaluate_joern_full.py --mode baseline
+=== JOERN FULL BENCHMARK - BASELINE ===
+
+Total cases: 180
+Covered files: 180
+Unique detected files: 95
+
+Confusion Matrix:
+TP: 71
+TN: 66
+FP: 24
+FN: 19
+
+Performance Metrics:
+Precision: 74.74%
+Recall: 78.89%
+F1-score: 76.76%
+Accuracy: 76.11%
+
+Evaluation saved successfully.
+.venv/bin/python scripts/evaluate_joern_full.py --mode tuned
+=== JOERN FULL BENCHMARK - TUNED ===
+
+Total cases: 180
+Covered files: 180
+Unique detected files: 38
+
+Confusion Matrix:
+TP: 28
+TN: 80
+FP: 10
+FN: 62
+
+Performance Metrics:
+Precision: 73.68%
+Recall: 31.11%
+F1-score: 43.75%
+Accuracy: 60.00%
+
+Evaluation saved successfully.
+TOOL EVALUATION: COMPLETED
+make[1]: Leaving directory '/home/adiona/SAST-ORM-Benchmark'
+make analysis
+make[1]: Entering directory '/home/adiona/SAST-ORM-Benchmark'
+.venv/bin/python scripts/compare_tools_full.py
+=== RQ1 FULL PERFORMANCE COMPARISON ===
+Semgrep    default   Precision=74.14% Recall=47.78% F1=58.11% Accuracy=65.56%
+Semgrep    tuned     Precision=76.92% Recall=33.33% F1=46.51% Accuracy=61.67%
+Opengrep   default   Precision=74.14% Recall=47.78% F1=58.11% Accuracy=65.56%
+Opengrep   tuned     Precision=76.92% Recall=33.33% F1=46.51% Accuracy=61.67%
+SonarQube  default   Precision=76.92% Recall=22.22% F1=34.48% Accuracy=57.78%
+SonarQube  tuned     Precision=76.92% Recall=22.22% F1=34.48% Accuracy=57.78%
+Joern      baseline  Precision=74.74% Recall=78.89% F1=76.76% Accuracy=76.11%
+Joern      tuned     Precision=73.68% Recall=31.11% F1=43.75% Accuracy=60.00%
+
+Total configurations: 8
+Total evaluated predictions: 1440
+Ground truth consistency: PASSED
+Classification consistency: PASSED
+COMPARATIVE EVALUATION: PASSED
+
+Results saved successfully.
+.venv/bin/python scripts/analyze_performance_groups.py
+
+=== PERFORMANCE BY LANGUAGE ===
+Joern      baseline  Java            P=71.79% R=93.33% F1=81.16%
+Joern      baseline  JavaScript      P=76.67% R=76.67% F1=76.67%
+Joern      baseline  Python          P=76.92% R=66.67% F1=71.43%
+Joern      tuned     Java            P=64.00% R=53.33% F1=58.18%
+Joern      tuned     JavaScript      P=88.89% R=26.67% F1=41.03%
+Joern      tuned     Python          P=100.00% R=13.33% F1=23.53%
+Opengrep   default   Java            P=100.00% R=10.00% F1=18.18%
+Opengrep   default   JavaScript      P=72.22% R=43.33% F1=54.17%
+Opengrep   default   Python          P=72.97% R=90.00% F1=80.60%
+Opengrep   tuned     Java            P=77.78% R=46.67% F1=58.33%
+Opengrep   tuned     JavaScript      P=83.33% R=33.33% F1=47.62%
+Opengrep   tuned     Python          P=66.67% R=20.00% F1=30.77%
+Semgrep    default   Java            P=100.00% R=10.00% F1=18.18%
+Semgrep    default   JavaScript      P=72.22% R=43.33% F1=54.17%
+Semgrep    default   Python          P=72.97% R=90.00% F1=80.60%
+Semgrep    tuned     Java            P=77.78% R=46.67% F1=58.33%
+Semgrep    tuned     JavaScript      P=83.33% R=33.33% F1=47.62%
+Semgrep    tuned     Python          P=66.67% R=20.00% F1=30.77%
+SonarQube  default   Java            P=77.78% R=46.67% F1=58.33%
+SonarQube  default   JavaScript      P=0.00% R=0.00% F1=0.00%
+SonarQube  default   Python          P=75.00% R=20.00% F1=31.58%
+SonarQube  tuned     Java            P=77.78% R=46.67% F1=58.33%
+SonarQube  tuned     JavaScript      P=0.00% R=0.00% F1=0.00%
+SonarQube  tuned     Python          P=75.00% R=20.00% F1=31.58%
+
+Total groups: 24
+Group validation: PASSED
+Saved: rq1_performance_by_language.csv
+
+=== PERFORMANCE BY FRAMEWORK ===
+Joern      baseline  Django          P=63.64% R=46.67% F1=53.85%
+Joern      baseline  Hibernate       P=78.95% R=100.00% F1=88.24%
+Joern      baseline  Knex.js         P=84.62% R=73.33% F1=78.57%
+Joern      baseline  SQLAlchemy      P=86.67% R=86.67% F1=86.67%
+Joern      baseline  Sequelize       P=70.59% R=80.00% F1=75.00%
+Joern      baseline  Spring JDBC     P=65.00% R=86.67% F1=74.29%
+Joern      tuned     Django          P=100.00% R=6.67% F1=12.50%
+Joern      tuned     Hibernate       P=66.67% R=53.33% F1=59.26%
+Joern      tuned     Knex.js         P=100.00% R=26.67% F1=42.11%
+Joern      tuned     SQLAlchemy      P=100.00% R=20.00% F1=33.33%
+Joern      tuned     Sequelize       P=80.00% R=26.67% F1=40.00%
+Joern      tuned     Spring JDBC     P=61.54% R=53.33% F1=57.14%
+Opengrep   default   Django          P=63.64% R=93.33% F1=75.68%
+Opengrep   default   Hibernate       P=100.00% R=6.67% F1=12.50%
+Opengrep   default   Knex.js         P=0.00% R=0.00% F1=0.00%
+Opengrep   default   SQLAlchemy      P=86.67% R=86.67% F1=86.67%
+Opengrep   default   Sequelize       P=72.22% R=86.67% F1=78.79%
+Opengrep   default   Spring JDBC     P=100.00% R=13.33% F1=23.53%
+Opengrep   tuned     Django          P=66.67% R=40.00% F1=50.00%
+Opengrep   tuned     Hibernate       P=77.78% R=93.33% F1=84.85%
+Opengrep   tuned     Knex.js         P=83.33% R=66.67% F1=74.07%
+Opengrep   tuned     SQLAlchemy      P=0.00% R=0.00% F1=0.00%
+Opengrep   tuned     Sequelize       P=0.00% R=0.00% F1=0.00%
+Opengrep   tuned     Spring JDBC     P=0.00% R=0.00% F1=0.00%
+Semgrep    default   Django          P=63.64% R=93.33% F1=75.68%
+Semgrep    default   Hibernate       P=100.00% R=6.67% F1=12.50%
+Semgrep    default   Knex.js         P=0.00% R=0.00% F1=0.00%
+Semgrep    default   SQLAlchemy      P=86.67% R=86.67% F1=86.67%
+Semgrep    default   Sequelize       P=72.22% R=86.67% F1=78.79%
+Semgrep    default   Spring JDBC     P=100.00% R=13.33% F1=23.53%
+Semgrep    tuned     Django          P=66.67% R=40.00% F1=50.00%
+Semgrep    tuned     Hibernate       P=77.78% R=93.33% F1=84.85%
+Semgrep    tuned     Knex.js         P=83.33% R=66.67% F1=74.07%
+Semgrep    tuned     SQLAlchemy      P=0.00% R=0.00% F1=0.00%
+Semgrep    tuned     Sequelize       P=0.00% R=0.00% F1=0.00%
+Semgrep    tuned     Spring JDBC     P=0.00% R=0.00% F1=0.00%
+SonarQube  default   Django          P=75.00% R=40.00% F1=52.17%
+SonarQube  default   Hibernate       P=100.00% R=6.67% F1=12.50%
+SonarQube  default   Knex.js         P=0.00% R=0.00% F1=0.00%
+SonarQube  default   SQLAlchemy      P=0.00% R=0.00% F1=0.00%
+SonarQube  default   Sequelize       P=0.00% R=0.00% F1=0.00%
+SonarQube  default   Spring JDBC     P=76.47% R=86.67% F1=81.25%
+SonarQube  tuned     Django          P=75.00% R=40.00% F1=52.17%
+SonarQube  tuned     Hibernate       P=100.00% R=6.67% F1=12.50%
+SonarQube  tuned     Knex.js         P=0.00% R=0.00% F1=0.00%
+SonarQube  tuned     SQLAlchemy      P=0.00% R=0.00% F1=0.00%
+SonarQube  tuned     Sequelize       P=0.00% R=0.00% F1=0.00%
+SonarQube  tuned     Spring JDBC     P=76.47% R=86.67% F1=81.25%
+
+Total groups: 48
+Group validation: PASSED
+Saved: rq1_performance_by_framework.csv
+
+GROUP PERFORMANCE ANALYSIS: PASSED
+.venv/bin/python scripts/analyze_agreement_full.py
+
+=== DEFAULT AGREEMENT ===
+Semgrep    vs Opengrep   Agreement=100.00% Kappa=1.0 Jaccard=1.0 Disagreements=0
+Semgrep    vs SonarQube  Agreement=65.56% Kappa=0.078 Jaccard=0.1507 Disagreements=62
+Semgrep    vs Joern      Agreement=63.89% Kappa=0.2918 Jaccard=0.4037 Disagreements=65
+Opengrep   vs SonarQube  Agreement=65.56% Kappa=0.078 Jaccard=0.1507 Disagreements=62
+Opengrep   vs Joern      Agreement=63.89% Kappa=0.2918 Jaccard=0.4037 Disagreements=65
+SonarQube  vs Joern      Agreement=50.56% Kappa=0.0487 Jaccard=0.1524 Disagreements=89
+
+=== TUNED AGREEMENT ===
+Semgrep    vs Opengrep   Agreement=100.00% Kappa=1.0 Jaccard=1.0 Disagreements=0
+Semgrep    vs SonarQube  Agreement=63.89% Kappa=-0.2097 Jaccard=0.0 Disagreements=65
+Semgrep    vs Joern      Agreement=75.00% Kappa=0.2566 Jaccard=0.2623 Disagreements=45
+Opengrep   vs SonarQube  Agreement=63.89% Kappa=-0.2097 Jaccard=0.0 Disagreements=65
+Opengrep   vs Joern      Agreement=75.00% Kappa=0.2566 Jaccard=0.2623 Disagreements=45
+SonarQube  vs Joern      Agreement=77.78% Kappa=0.2456 Jaccard=0.2308 Disagreements=40
+
+Total pairwise comparisons: 12
+Case alignment: PASSED
+AGREEMENT ANALYSIS: PASSED
+Saved: /home/adiona/SAST-ORM-Benchmark/tables/rq2_pairwise_agreement.csv
+.venv/bin/python scripts/analyze_combinations_full.py
+
+=== DEFAULT COMBINATIONS ===
+Semgrep    + Opengrep   OR  P=74.14% R=47.78% F1=58.11% DeltaF1=+0.00 pp
+Semgrep    + Opengrep   AND P=74.14% R=47.78% F1=58.11% DeltaF1=+0.00 pp
+Semgrep    + SonarQube  OR  P=73.97% R=60.00% F1=66.26% DeltaF1=+8.15 pp
+Semgrep    + SonarQube  AND P=81.82% R=10.00% F1=17.82% DeltaF1=-40.29 pp
+Semgrep    + Joern      OR  P=74.31% R=90.00% F1=81.41% DeltaF1=+4.65 pp
+Semgrep    + Joern      AND P=75.00% R=36.67% F1=49.25% DeltaF1=-27.50 pp
+Opengrep   + SonarQube  OR  P=73.97% R=60.00% F1=66.26% DeltaF1=+8.15 pp
+Opengrep   + SonarQube  AND P=81.82% R=10.00% F1=17.82% DeltaF1=-40.29 pp
+Opengrep   + Joern      OR  P=74.31% R=90.00% F1=81.41% DeltaF1=+4.65 pp
+Opengrep   + Joern      AND P=75.00% R=36.67% F1=49.25% DeltaF1=-27.50 pp
+SonarQube  + Joern      OR  P=75.24% R=87.78% F1=81.03% DeltaF1=+4.27 pp
+SonarQube  + Joern      AND P=75.00% R=13.33% F1=22.64% DeltaF1=-54.12 pp
+
+=== TUNED COMBINATIONS ===
+Semgrep    + Opengrep   OR  P=76.92% R=33.33% F1=46.51% DeltaF1=+0.00 pp
+Semgrep    + Opengrep   AND P=76.92% R=33.33% F1=46.51% DeltaF1=+0.00 pp
+Semgrep    + SonarQube  OR  P=76.92% R=55.56% F1=64.52% DeltaF1=+18.00 pp
+Semgrep    + SonarQube  AND P=0.00% R=0.00% F1=0.00% DeltaF1=-46.51 pp
+Semgrep    + Joern      OR  P=75.41% R=51.11% F1=60.93% DeltaF1=+14.42 pp
+Semgrep    + Joern      AND P=75.00% R=13.33% F1=22.64% DeltaF1=-23.87 pp
+Opengrep   + SonarQube  OR  P=76.92% R=55.56% F1=64.52% DeltaF1=+18.00 pp
+Opengrep   + SonarQube  AND P=0.00% R=0.00% F1=0.00% DeltaF1=-46.51 pp
+Opengrep   + Joern      OR  P=75.41% R=51.11% F1=60.93% DeltaF1=+14.42 pp
+Opengrep   + Joern      AND P=75.00% R=13.33% F1=22.64% DeltaF1=-23.87 pp
+SonarQube  + Joern      OR  P=76.92% R=44.44% F1=56.34% DeltaF1=+12.59 pp
+SonarQube  + Joern      AND P=66.67% R=8.89% F1=15.69% DeltaF1=-28.06 pp
+
+=== BEST COMBINATIONS BY F1 ===
+default {'Mode': 'default', 'Tool_A': 'Semgrep', 'Tool_B': 'Joern', 'Strategy': 'OR', 'Total': 180, 'TP': 81, 'TN': 62, 'FP': 28, 'FN': 9, 'Precision': 74.31, 'Recall': 90.0, 'F1-score': 81.41, 'Accuracy': 79.44, 'Delta_Precision_pp': -0.42, 'Delta_Recall_pp': 11.11, 'Delta_F1_pp': 4.65}
+tuned {'Mode': 'tuned', 'Tool_A': 'Semgrep', 'Tool_B': 'SonarQube', 'Strategy': 'OR', 'Total': 180, 'TP': 50, 'TN': 75, 'FP': 15, 'FN': 40, 'Precision': 76.92, 'Recall': 55.56, 'F1-score': 64.52, 'Accuracy': 69.44, 'Delta_Precision_pp': 0.0, 'Delta_Recall_pp': 22.22, 'Delta_F1_pp': 18.0}
+
+Total combinations: 24
+Ground truth validation: PASSED
+Combination validation: PASSED
+TOOL COMBINATION ANALYSIS: PASSED
+Saved: /home/adiona/SAST-ORM-Benchmark/tables/rq2_tool_combinations.csv
+.venv/bin/python scripts/analyze_errors_full.py
+=== RQ3 ERROR AND PATTERN ANALYSIS ===
+Total predictions: 1440
+Total errors: 529
+False Positives: 94
+False Negatives: 435
+Pattern groups: 720
+Case-mode groups: 360
+
+=== DEFAULT ===
+Missed by all tools: 7
+Falsely reported by all tools: 0
+
+Missed patterns:
+B011 Django dynamic_where
+B037 SQLAlchemy positional_parameters
+B083 Sequelize query_builder
+B101 Knex.js order_by
+B109 Knex.js update_query
+B111 Knex.js delete_query
+B113 Knex.js query_builder
+
+False alarm patterns:
+
+=== TUNED ===
+Missed by all tools: 32
+Falsely reported by all tools: 0
+
+Missed patterns:
+B011 Django dynamic_where
+B021 Django in_clause
+B031 SQLAlchemy string_concatenation
+B035 SQLAlchemy string_formatting
+B037 SQLAlchemy positional_parameters
+B039 SQLAlchemy named_parameters
+B041 SQLAlchemy dynamic_where
+B043 SQLAlchemy dynamic_order_by
+B047 SQLAlchemy dynamic_column_name
+B051 SQLAlchemy in_clause
+B053 SQLAlchemy query_builder
+B055 SQLAlchemy conditional_query
+B057 SQLAlchemy indirect_data_flow
+B059 SQLAlchemy input_validation
+B061 Sequelize string_concatenation
+B065 Sequelize string_formatting
+B067 Sequelize numeric_input
+B071 Sequelize order_by
+B075 Sequelize dynamic_table
+B079 Sequelize update_query
+B081 Sequelize delete_query
+B083 Sequelize query_builder
+B085 Sequelize conditional_query
+B087 Sequelize indirect_data_flow
+B089 Sequelize input_validation
+B095 Knex.js string_formatting
+B101 Knex.js order_by
+B109 Knex.js update_query
+B111 Knex.js delete_query
+B113 Knex.js query_builder
+B173 Spring JDBC query_builder
+B177 Spring JDBC indirect_data_flow
+
+False alarm patterns:
+
+ERROR AND PATTERN ANALYSIS: PASSED
+Results saved successfully.
+.venv/bin/python scripts/select_stratified_sample.py
+=== RQ3 STRATIFIED SAMPLE ===
+Random seed: 42
+Error population: 529
+Expected strata: 48
+Non-empty strata: 43
+Empty strata: 5
+Selected observations: 43
+Unique source cases: 34
+
+Distribution by tool:
+Semgrep 11
+Opengrep 11
+SonarQube 10
+Joern 11
+
+Distribution by error type:
+FP 19
+FN 24
+
+Distribution by language:
+Python 15
+JavaScript 14
+Java 14
+
+Empty strata:
+Semgrep | default | FP | Java
+Opengrep | default | FP | Java
+SonarQube | default | FP | JavaScript
+SonarQube | tuned | FP | JavaScript
+Joern | tuned | FP | Python
+
+Source file validation: PASSED
+STRATIFIED SAMPLE SELECTION: PASSED
+Saved: /home/adiona/SAST-ORM-Benchmark/tables/rq3_stratified_sample.csv
+.venv/bin/python scripts/validate_manual_review.py
+=== RQ3 MANUAL REVIEW VALIDATION ===
+Original observations: 43
+Reviewed observations: 43
+Unique source cases: 34
+False positives: 19
+False negatives: 24
+
+Root cause distribution:
+allowlist: 12
+api_coverage_candidate: 6
+missing_framework_rule: 5
+binding_model: 3
+construction_filter: 3
+sink_coverage_candidate: 2
+missing_source: 2
+numeric_validation: 2
+string_transformation_candidate: 2
+placeholder_model: 2
+missing_sink: 2
+interprocedural_flow: 1
+conditional_flow_candidate: 1
+
+Sample consistency: PASSED
+Review completeness: PASSED
+Classification consistency: PASSED
+MANUAL REVIEW VALIDATION: PASSED
+Catalogue saved: /home/adiona/SAST-ORM-Benchmark/tables/rq3_root_cause_catalogue.csv
+RESEARCH QUESTION ANALYSIS: COMPLETED
+make[1]: Leaving directory '/home/adiona/SAST-ORM-Benchmark'
+make statistics
+make[1]: Entering directory '/home/adiona/SAST-ORM-Benchmark'
+.venv/bin/python scripts/statistical_analysis.py
+=== MCNEMAR STATISTICAL ANALYSIS ===
+Cases: 180
+Configurations: 8
+Comparisons: 16
+Alpha: 0.05
+Correction: Holm
+
+semgrep_default vs opengrep_default | p=1.000000 | Holm p=1.000000 | Significant=False
+semgrep_default vs sonarqube_default | p=0.097954 | Holm p=1.000000 | Significant=False
+semgrep_default vs joern_default | p=0.024812 | Holm p=0.347368 | Significant=False
+opengrep_default vs sonarqube_default | p=0.097954 | Holm p=1.000000 | Significant=False
+opengrep_default vs joern_default | p=0.024812 | Holm p=0.347368 | Significant=False
+sonarqube_default vs joern_default | p=0.000610 | Holm p=0.009154 | Significant=True
+semgrep_tuned vs opengrep_tuned | p=1.000000 | Holm p=1.000000 | Significant=False
+semgrep_tuned vs sonarqube_tuned | p=0.457021 | Holm p=1.000000 | Significant=False
+semgrep_tuned vs joern_tuned | p=0.765992 | Holm p=1.000000 | Significant=False
+opengrep_tuned vs sonarqube_tuned | p=0.457021 | Holm p=1.000000 | Significant=False
+opengrep_tuned vs joern_tuned | p=0.765992 | Holm p=1.000000 | Significant=False
+sonarqube_tuned vs joern_tuned | p=0.635828 | Holm p=1.000000 | Significant=False
+semgrep_default vs semgrep_tuned | p=0.499897 | Holm p=1.000000 | Significant=False
+opengrep_default vs opengrep_tuned | p=0.499897 | Holm p=1.000000 | Significant=False
+sonarqube_default vs sonarqube_tuned | p=1.000000 | Holm p=1.000000 | Significant=False
+joern_default vs joern_tuned | p=0.000154 | Holm p=0.002462 | Significant=True
+
+Significant comparisons: 2
+Ground truth validation: PASSED
+STATISTICAL ANALYSIS: PASSED
+Results saved: /home/adiona/SAST-ORM-Benchmark/results/statistics/mcnemar_results.csv
+.venv/bin/python scripts/confidence_intervals.py
+=== BOOTSTRAP CONFIDENCE INTERVALS ===
+Confidence level: 95%
+Bootstrap repetitions: 10000
+Random seed: 42
+Frameworks: 6
+Safe/unsafe pairs: 90
+
+semgrep - default
+Precision: 74.14% [67.19%, 82.14%]
+Recall: 47.78% [42.22%, 53.33%]
+F1-score: 58.11% [52.98%, 63.16%]
+Accuracy: 65.56% [61.67%, 69.44%]
+
+semgrep - tuned
+Precision: 76.92% [68.09%, 87.50%]
+Recall: 33.33% [27.78%, 38.89%]
+F1-score: 46.51% [40.32%, 52.17%]
+Accuracy: 61.67% [58.33%, 65.00%]
+
+opengrep - default
+Precision: 74.14% [67.19%, 82.14%]
+Recall: 47.78% [42.22%, 53.33%]
+F1-score: 58.11% [52.98%, 63.16%]
+Accuracy: 65.56% [61.67%, 69.44%]
+
+opengrep - tuned
+Precision: 76.92% [68.09%, 87.50%]
+Recall: 33.33% [27.78%, 38.89%]
+F1-score: 46.51% [40.32%, 52.17%]
+Accuracy: 61.67% [58.33%, 65.00%]
+
+sonarqube - default
+Precision: 76.92% [65.62%, 90.00%]
+Recall: 22.22% [16.67%, 27.78%]
+F1-score: 34.48% [27.52%, 40.98%]
+Accuracy: 57.78% [55.00%, 60.56%]
+
+sonarqube - tuned
+Precision: 76.92% [65.62%, 90.00%]
+Recall: 22.22% [16.67%, 27.78%]
+F1-score: 34.48% [27.52%, 40.98%]
+Accuracy: 57.78% [55.00%, 60.56%]
+
+joern - baseline
+Precision: 74.74% [69.16%, 80.95%]
+Recall: 78.89% [71.11%, 86.67%]
+F1-score: 76.76% [72.09%, 81.36%]
+Accuracy: 76.11% [71.67%, 81.11%]
+
+joern - tuned
+Precision: 73.68% [65.00%, 83.87%]
+Recall: 31.11% [22.22%, 40.00%]
+F1-score: 43.75% [34.19%, 52.48%]
+Accuracy: 60.00% [56.11%, 64.44%]
+
+Total confidence intervals: 32
+Pair validation: PASSED
+Ground truth validation: PASSED
+BOOTSTRAP ANALYSIS: PASSED
+Results saved: /home/adiona/SAST-ORM-Benchmark/results/statistics/confidence_intervals.csv
+.venv/bin/python scripts/analyze_runtime.py
+=== RUNTIME STATISTICAL ANALYSIS ===
+
+SEMGREP - default
+Runs: 3
+Mean: 16.2386 seconds
+Standard deviation: 5.1155
+Variance: 26.1683
+CV: 31.50%
+
+SEMGREP - tuned
+Runs: 3
+Mean: 8.5996 seconds
+Standard deviation: 0.6991
+Variance: 0.4887
+CV: 8.13%
+
+OPENGREP - default
+Runs: 3
+Mean: 15.1969 seconds
+Standard deviation: 0.2146
+Variance: 0.0461
+CV: 1.41%
+
+OPENGREP - tuned
+Runs: 3
+Mean: 1.8071 seconds
+Standard deviation: 0.1086
+Variance: 0.0118
+CV: 6.01%
+
+SONARQUBE - default
+Runs: 3
+Mean: 50.8339 seconds
+Standard deviation: 3.4757
+Variance: 12.0803
+CV: 6.84%
+
+SONARQUBE - tuned
+Runs: 3
+Mean: 54.6926 seconds
+Standard deviation: 3.2240
+Variance: 10.3943
+CV: 5.89%
+
+JOERN - baseline
+Runs: 3
+Mean: 62.1039 seconds
+Standard deviation: 4.6165
+Variance: 21.3121
+CV: 7.43%
+
+JOERN - tuned
+Runs: 3
+Mean: 65.9497 seconds
+Standard deviation: 2.5973
+Variance: 6.7460
+CV: 3.94%
+
+Total configurations: 8
+Total repetitions: 24
+RUNTIME VALIDATION: PASSED
+Saved: results/statistics/runtime_statistics.csv
+.venv/bin/python scripts/analyze_repetitions.py
+=== DETECTION STABILITY ANALYSIS ===
+
+SEMGREP - default
+Detected: [58, 58, 58]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+SEMGREP - tuned
+Detected: [39, 39, 39]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+OPENGREP - default
+Detected: [58, 58, 58]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+OPENGREP - tuned
+Detected: [39, 39, 39]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+SONARQUBE - default
+Detected: [26, 26, 26]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+SONARQUBE - tuned
+Detected: [26, 26, 26]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+JOERN - baseline
+Detected: [95, 95, 95]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+JOERN - tuned
+Detected: [38, 38, 38]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+Total configurations: 8
+Total repetitions: 24
+Total predictions: 4320
+All configurations stable: True
+All original results matched: True
+DETECTION STABILITY: PASSED
+Saved: results/statistics/detection_stability.csv
+STATISTICAL ANALYSIS: COMPLETED
+make[1]: Leaving directory '/home/adiona/SAST-ORM-Benchmark'
+make figures
+make[1]: Entering directory '/home/adiona/SAST-ORM-Benchmark'
+.venv/bin/python scripts/generate_final_figures.py
+/home/adiona/SAST-ORM-Benchmark/scripts/generate_final_figures.py:55: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.tight_layout()
+CREATED: fig01_overall_performance
+CREATED: fig02_default_vs_tuned
+CREATED: fig03_performance_by_language
+CREATED: fig04_performance_by_framework
+CREATED: fig05_tool_agreement
+CREATED: fig06_tool_combinations
+CREATED: fig07_root_causes
+CREATED: fig08_runtime
+CREATED: fig09_confidence_intervals
+
+=== FINAL FIGURES VALIDATION ===
+Figures: 9
+PNG files: 9
+PDF files: 9
+Total generated files: 18
+FIGURE GENERATION: PASSED
+FIGURE GENERATION: COMPLETED
+make[1]: Leaving directory '/home/adiona/SAST-ORM-Benchmark'
+======================================
+REPLICATION FROM SAVED RESULTS: COMPLETED
+======================================

@@ -1,0 +1,13 @@
+=== SEMANTIC REVIEW VERIFICATION ===
+Ground truth cases: 180
+Reviewed cases: 180
+Label mismatches: 0
+
+Reviewed labels:
+  unsafe: 90
+  safe: 90
+
+Review status:
+  static_review_conditional: 180
+
+SEMANTIC REVIEW CONSISTENCY: PASSED

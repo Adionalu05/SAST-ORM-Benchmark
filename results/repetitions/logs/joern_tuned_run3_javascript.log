@@ -1,0 +1,18 @@
+executing /workspace/configs/tuned/joern/joern_tuned.sc with params=Map(cpgFile -> /workspace/workspace/benchmark-javascript-cpg.bin, language -> javascript, output -> /workspace/results/repetitions/joern/tuned_run3_javascript.txt)
+Creating project `benchmark-javascript-cpg.bin` for CPG at `/workspace/workspace/benchmark-javascript-cpg.bin`
+Creating working copy of CPG to be safe
+Loading base CPG from: /tmp/workspace/benchmark-javascript-cpg.bin/cpg.bin.tmp
+Overlay dataflowOss already exists - skipping
+The graph has been modified. You may want to use the `save` command to persist changes to disk.  All changes will also be saved collectively on exit
+Language: javascript
+Detected files: 9
+knex/B093_unsafe.js
+knex/B099_unsafe.js
+knex/B103_unsafe.js
+knex/B107_unsafe.js
+sequelize/B063_unsafe.js
+sequelize/B069_unsafe.js
+sequelize/B073_unsafe.js
+sequelize/B074_safe.js
+sequelize/B077_unsafe.js
+closing/saving project `benchmark-javascript-cpg.bin`

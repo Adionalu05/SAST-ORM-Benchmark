@@ -1,0 +1,65 @@
+=== DETECTION STABILITY ANALYSIS ===
+
+SEMGREP - default
+Detected: [58, 58, 58]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+SEMGREP - tuned
+Detected: [39, 39, 39]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+OPENGREP - default
+Detected: [58, 58, 58]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+OPENGREP - tuned
+Detected: [39, 39, 39]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+SONARQUBE - default
+Detected: [26, 26, 26]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+SONARQUBE - tuned
+Detected: [26, 26, 26]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+JOERN - baseline
+Detected: [95, 95, 95]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+JOERN - tuned
+Detected: [38, 38, 38]
+Variable cases: 0
+Identical predictions: True
+Original result match: True
+Mean agreement: 100.00%
+
+Total configurations: 8
+Total repetitions: 24
+Total predictions: 4320
+All configurations stable: True
+All original results matched: True
+DETECTION STABILITY: PASSED
+Saved: results/statistics/detection_stability.csv

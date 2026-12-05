@@ -1,0 +1,7 @@
+=== PILOT-BENCHMARK OVERLAP CHECK ===
+Pilot files: 12
+Benchmark files: 180
+Identical source hashes: 0
+
+No identical source files detected.
+EXACT OVERLAP CHECK: PASSED

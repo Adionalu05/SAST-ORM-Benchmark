@@ -1,0 +1,6 @@
+pilot_file,benchmark_file,similarity_percent
+pilot/java/hibernate/P009_unsafe.java,benchmark/java/hibernate/B121_unsafe.java,85.4
+pilot/java/hibernate/P009_unsafe.java,benchmark/java/hibernate/B125_unsafe.java,83.67
+pilot/java/hibernate/P009_unsafe.java,benchmark/java/hibernate/B129_unsafe.java,83.05
+pilot/java/hibernate/P009_unsafe.java,benchmark/java/hibernate/B123_unsafe.java,80.62
+pilot/java/spring_jdbc/P011_unsafe.java,benchmark/java/spring_jdbc/B151_unsafe.java,80.18

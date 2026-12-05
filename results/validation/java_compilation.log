@@ -1,0 +1,23 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------< [0;36mresearch.sast:orm-benchmark-pilot[0;1m >------------------[m
+[[1;34mINFO[m] [1mBuilding orm-benchmark-pilot 1.0.0[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mclean:3.2.0:clean[m [1m(default-clean)[m @ [36morm-benchmark-pilot[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36morm-benchmark-pilot[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/adiona/SAST-ORM-Benchmark/benchmark/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.13.0:compile[m [1m(default-compile)[m @ [36morm-benchmark-pilot[0;1m ---[m
+[[1;34mINFO[m] Recompiling the module because of [1mchanged source code[m.
+[[1;34mINFO[m] Compiling 60 source files with javac [debug release 21] to target/classes
+[[1;34mINFO[m] /home/adiona/SAST-ORM-Benchmark/benchmark/java/hibernate/B121_unsafe.java: Some input files use or override a deprecated API.
+[[1;34mINFO[m] /home/adiona/SAST-ORM-Benchmark/benchmark/java/hibernate/B121_unsafe.java: Recompile with -Xlint:deprecation for details.
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  4.685 s
+[[1;34mINFO[m] Finished at: 2026-11-29T19:54:46+01:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
